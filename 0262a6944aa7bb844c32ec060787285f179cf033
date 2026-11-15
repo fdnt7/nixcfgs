@@ -1,0 +1,217 @@
+fw16: switch to 0262a69
+
+<<< /nix/store/6wfvcklchb7m4wnfads6w8k4wrfnjgaw-nixos-system-fw16-26.11.20261111.d4f25a3
+>>> /nix/store/l6f5ispsljw26gaqsyx9nd1b2csm8sl9-nixos-system-fw16-26.11.20261113.d5cc683
+
+CHANGED (192)
+[C.] abseil-cpp                   20260817.0 ×4, <unchanged> -> 20260817.0 ×3, <unchanged>, -3.51 MiB
+[C.] alsa-lib                     1.2.16.1 ×3 -> 1.2.16.1 ×2, -1.83 MiB
+[C.] appstream                    1.1.3 ×2 -> 1.1.3, -6.71 MiB
+[D.] at-spi2-core                 2.60.6, <unchanged> -> <unchanged>, -2.30 MiB
+[C.] avahi                        0.8 ×3 -> 0.8 ×2, -1.59 MiB
+[C.] bash                         5.3p20 ×4 -> 5.3p20 ×2, -3.61 MiB
+[C*] bash-interactive             5.3p20 ×6, 5.3p20-man ×3, <unchanged> -> 5.3p20 ×3, 5.3p20-man ×2, <unchanged>, -21.4 MiB
+[C.] binutils                     2.46 ×2, 2.46-lib ×2 -> 2.46, 2.46-lib, -36.2 MiB
+[C*] bluez                        5.87 ×3, <unchanged> -> 5.87 ×2, <unchanged>, -9.74 MiB
+[C.] brotli                       1.2.0, 1.2.0-lib ×2, <unchanged> -> 1.2.1, <unchanged>, -1.83 MiB
+[D.] bubblewrap                   0.12.0, <unchanged> -> <unchanged>, -112 KiB
+[D.] cairo                        1.18.4, <unchanged> -> <unchanged>, -2.11 MiB
+[U.] claude-code                  2.1.321, 2.1.321-fish-completions -> 2.1.322, 2.1.322-fish-completions
+[C.] container-init               <none> ×2 -> <none>, -1.82 MiB
+[C.] coreutils                    9.12 ×4 -> 9.12 ×2, -3.50 MiB
+[C.] cups                         2.4.19 ×2, 2.4.19-lib ×2, 2.4.19-man ×2 -> 2.4.19, 2.4.19-lib, 2.4.19-man, -13.6 MiB
+[D*] curl                         8.22.0 ×3, 8.22.0-bin, 8.22.0-man, 8.23.0-bin, 8.23.0-man, <unchanged> -> 8.23.0-bin ×2, 8.23.0-man ×2, <unchanged>, -3.94 MiB
+[C.] dav1d                        1.5.3 ×3 -> 1.5.3 ×2, -2.53 MiB
+[C.] db                           4.8.30 ×4, <unchanged> -> 4.8.30 ×2, <unchanged>, -7.59 MiB
+[C*] dbus                         1.16.2 ×2, 1.16.2-lib ×4, 1.16.2-man ×2, <unchanged> -> 1.16.2, 1.16.2-lib ×2, 1.16.2-man, <unchanged>, -1.54 MiB
+[D*] dconf                        0.49.0-lib, <unchanged> -> <unchanged>, -332 KiB
+[C*] diffutils                    3.12 ×2, <unchanged> -> 3.12, <unchanged>, -1.56 MiB
+[C.] dnsmasq                      2.93 ×4 -> 2.93 ×2, -1.34 MiB
+[U.] docker                       29.9.2 -> 29.9.3, -25.8 KiB
+[U.] docker-containerd            29.9.2 -> 29.9.3
+[U.] docker-runc                  29.9.2 -> 29.9.3
+[U.] docker-tini                  29.9.2 -> 29.9.3
+[C.] duktape                      2.7.0 ×4 -> 2.7.0 ×2, -2.47 MiB
+[C.] e2fsprogs                    1.47.4 ×2, 1.47.4-bin ×2, <unchanged> -> 1.47.4, 1.47.4-bin, <unchanged>, -6.27 MiB
+[C.] elfutils                     0.195 ×4 -> 0.195 ×2, -8.00 MiB
+[D.] ethtool                      7.1 ×2, <unchanged> -> <unchanged>, -2.17 MiB
+[C.] fdk-aac                      2.0.3 ×3 -> 2.0.3 ×2, -1.57 MiB
+[C.] ffado                        2.5.0 ×3 -> 2.5.0 ×2, -3.39 MiB
+[C.] ffmpeg-headless              9.0.2-data ×3, 9.0.2-lib ×3, <unchanged> -> 9.0.2-data ×2, 9.0.2-lib ×2, <unchanged>, -34.7 MiB
+[C.] fftw-double                  3.3.11 ×3, <unchanged> -> 3.3.11 ×2, <unchanged>, -3.88 MiB
+[C.] fftw-single                  3.3.11 ×3 -> 3.3.11 ×2, -4.11 MiB
+[C.] file                         5.48 ×3, 5.48-man ×2 -> 5.48 ×2, 5.48-man, -10.6 MiB
+[C*] findutils                    4.11.0 ×2, <unchanged> -> 4.11.0, <unchanged>, -1.84 MiB
+[C.] flite                        2.2-lib ×2 -> 2.2-lib, -60.5 MiB
+[C*] fontconfig                   2.18.3 ×3, 2.18.3-bin ×2, 2.18.3-lib ×3, <unchanged> -> 2.18.3 ×2, 2.18.3-bin, 2.18.3-lib ×2, <unchanged>, -1.93 MiB
+[C.] freeglut                     3.8.0 ×2 -> 3.8.0, -1.30 MiB
+[C.] freepats                     20060219 ×2 -> 20060219, -31.8 MiB
+[C.] freetype                     2.14.3 ×3 -> 2.14.3 ×2, -2.21 MiB
+[D.] fribidi                      1.0.17, <unchanged> -> <unchanged>, -165 KiB
+[C.] game-music-emu               0.6.5 ×2 -> 0.6.5, -1.24 MiB
+[C*] gawk                         5.4.1 ×2, 5.4.1-man ×2, <unchanged> -> 5.4.1, 5.4.1-man, <unchanged>, -3.47 MiB
+[C.] gcc                          16.2.0-lib ×4, 16.2.0-libgcc ×4, <unchanged> -> 16.2.0-lib ×2, 16.2.0-libgcc ×2, <unchanged>, -18.0 MiB
+[C.] gdk-pixbuf                   2.44.8 ×2, 2.44.8-man ×2 -> 2.44.8, 2.44.8-man, -2.87 MiB
+[D.] glib                         2.88.3 ×2, 2.88.3-bin, <unchanged> -> <unchanged>, -31.9 MiB
+[C*] glibc                        2.44-57 ×4, 2.44-57-bin ×4, <unchanged> -> 2.44-57 ×2, 2.44-57-bin ×2, <unchanged>, -72.7 MiB
+[C*] glibc-locales                2.44-57 ×3 -> 2.44-57 ×2, -223 MiB
+[C.] glu                          9.0.3 ×2 -> 9.0.3, -1.52 MiB
+[C.] gmp-with-cxx                 6.3.0 ×8 -> 6.3.0 ×4, -2.81 MiB
+[C*] gnused                       4.10 ×4, <unchanged> -> 4.10 ×2, <unchanged>, -1.42 MiB
+[C*] gnutar                       1.35 ×2, <unchanged> -> 1.35, <unchanged>, -2.73 MiB
+[C.] gnutls                       3.8.13 ×4 -> 3.8.13 ×2, -7.34 MiB
+[C.] gobject-introspection        1.86.0 ×2 -> 1.86.0, -1.19 MiB
+[D.] gsettings-desktop-schemas    50.1, <unchanged> -> <unchanged>, -6.18 MiB
+[D.] gst-plugins-bad              1.28.7, <unchanged> -> <unchanged>, -17.3 MiB
+[D.] gst-plugins-base             1.28.7, <unchanged> -> <unchanged>, -9.01 MiB
+[U.] gst-plugins-ugly             1.28.7 -> 1.28.8
+[C.] gstreamer                    1.28.7-bin, 1.28.7, <unchanged> -> 1.28.8-bin, <unchanged>, -6.20 MiB
+[C.] gtk+3                        3.24.52 ×2 -> 3.24.52, -42.0 MiB
+[D.] gtk4                         4.22.4, <unchanged> -> <unchanged>, -30.7 MiB
+[C.] harfbuzz                     14.5.1 ×3 -> 14.5.1 ×2, -4.09 MiB
+[C.] hwdata                       0.412 ×4 -> 0.412 ×2, -20.2 MiB
+[C.] icu4c                        78.3 ×3 -> 78.3 ×2, -39.7 MiB
+[U.] immich                       3.3.6 -> 3.4.1, +34.3 MiB
+[U.] immich-machine-learning      3.3.6 -> 3.4.1, +24.9 KiB
+[C.] index-x86_64-linux           +10.3 MiB
+[C.] iptables                     1.8.13 ×4, 1.8.13-lib ×4 -> 1.8.13 ×2, 1.8.13-lib ×2, -5.20 MiB
+[C.] iso-codes                    4.20.1 ×3 -> 4.20.1 ×2, -22.6 MiB
+[D.] jansson                      2.15.0 ×2, <unchanged> -> <unchanged>, -289 KiB
+[D.] json-c                       0.18 ×2, <unchanged> -> <unchanged>, -475 KiB
+[C.] krb5                         1.22.2-lib ×4, <unchanged> -> 1.22.2-lib ×2, <unchanged>, -5.59 MiB
+[D.] libadwaita                   1.9.3, <unchanged> -> <unchanged>, -3.08 MiB
+[D.] libajantv2                   17.5.0, <unchanged> -> <unchanged>, -13.4 MiB
+[D.] libaom                       3.15.1, <unchanged> -> <unchanged>, -8.43 MiB
+[C.] libarchive                   3.8.9, 3.8.9-lib, <unchanged> -> 3.8.10, <unchanged>, -981 KiB
+[D.] libass                       0.17.4, <unchanged> -> <unchanged>, -257 KiB
+[C.] libbluray                    1.4.1 ×3 -> 1.4.1 ×2, -1.14 MiB
+[C.] libbpf                       1.8.0 ×4 -> 1.8.0 ×2, -4.50 MiB
+[C.] libcamera                    0.7.2 ×3 -> 0.7.2 ×2, -7.28 MiB
+[C*] libcap                       2.78 ×2, 2.78-lib ×4, 2.78-man ×2, <unchanged> -> 2.78, 2.78-lib ×2, 2.78-man, <unchanged>, -2.32 MiB
+[D.] libde265                     1.1.2, <unchanged> -> <unchanged>, -1020 KiB
+[C.] libdrm                       2.4.134 ×4, 2.4.134-bin ×4, 2.4.134-dev ×4 -> 2.4.134 ×2, 2.4.134-bin ×2, 2.4.134-dev ×2, -3.83 MiB
+[C.] libepoxy                     1.5.10 ×2 -> 1.5.10, -1.67 MiB
+[C.] libevent                     2.1.13 ×4 -> 2.1.13 ×2, -1.78 MiB
+[C.] libglvnd                     1.7.0 ×4, <unchanged> -> 1.7.0 ×2, <unchanged>, -4.57 MiB
+[C.] libical                      3.0.20 ×3 -> 3.0.20 ×2, -3.94 MiB
+[C.] libjpeg-turbo                3.2.0 ×3, <unchanged> -> 3.2.0 ×2, <unchanged>, -2.26 MiB
+[D.] libmad                       0.15.1b, <unchanged> -> <unchanged>, -143 KiB
+[C.] libmbim                      1.34.0 ×4 -> 1.34.0 ×2, -3.03 MiB
+[C.] libmpg123                    1.33.7 ×3, <unchanged> -> 1.33.7 ×2, <unchanged>, -1.10 MiB
+[C.] libmysofa                    1.3.5 ×3 -> 1.3.5 ×2, -1.43 MiB
+[C.] libnl                        3.12.0 ×4 -> 3.12.0 ×2, -3.08 MiB
+[C.] libopenmpt                   0.8.9 ×3 -> 0.8.9 ×2, -3.40 MiB
+[C.] libpcap                      1.10.7-lib ×4 -> 1.10.7-lib ×2, -1.69 MiB
+[D.] libpsl                       0.21.5 ×2, <unchanged> -> <unchanged>, -219 KiB
+[C.] libpulseaudio                17.0 ×3 -> 17.0 ×2, -4.72 MiB
+[C.] libqmi                       1.38.0 ×4, <unchanged> -> 1.38.0 ×2, <unchanged>, -15.6 MiB
+[D.] librsvg                      2.62.3, <unchanged> -> <unchanged>, -15.7 MiB
+[C.] libsamplerate                0.2.2 ×3, <unchanged> -> 0.2.2 ×2, <unchanged>, -1.51 MiB
+[D.] libsecret                    0.21.7, <unchanged> -> <unchanged>, -683 KiB
+[C.] libselinux                   3.11 ×4 -> 3.11 ×2, -1.36 MiB
+[C.] libsoup                      3.8.0 ×2 -> 3.8.0, -1.22 MiB
+[C.] libunistring                 1.4.2 ×4 -> 1.4.2 ×2, -3.95 MiB
+[C.] libvmaf                      3.0.0 ×3 -> 3.0.0 ×2, -2.68 MiB
+[C.] libvorbis                    1.3.7 ×3 -> 1.3.7 ×2, -1.08 MiB
+[C.] libvpx                       1.17.0 ×3, <unchanged> -> 1.17.0 ×2, <unchanged>, -8.58 MiB
+[C.] libwebp                      1.6.0 ×6 -> 1.6.0 ×4, -3.42 MiB
+[C.] libx11                       1.8.14 ×4, 1.8.14-man ×2 -> 1.8.14 ×2, 1.8.14-man, -6.14 MiB
+[C.] libxcb                       1.17.0 ×4, 1.17.0-man ×2 -> 1.17.0 ×2, 1.17.0-man, -3.84 MiB
+[C.] libxkbcommon                 1.13.2 ×2 -> 1.13.2, -1.07 MiB
+[C.] libxml2                      2.15.4 ×3 -> 2.15.4 ×2, -1.46 MiB
+[D.] libxtst                      1.2.5, <unchanged> -> <unchanged>, -122 KiB
+[C.] libyuv                       1908 ×3 -> 1908 ×2, -3.88 MiB
+[C*] linux-pam                    1.7.2 ×4, <unchanged> -> 1.7.2 ×2, <unchanged>, -3.67 MiB
+[C.] lttng-ust                    2.15.1 ×3 -> 2.15.1 ×2, -1.84 MiB
+[C.] mbedtls                      3.6.7 ×3 -> 3.6.7 ×2, -12.8 MiB
+[U.] moby                         29.9.2 -> 29.9.3, +44.8 KiB
+[C*] modemmanager                 1.24.2 ×4, <unchanged> -> 1.24.2 ×2, <unchanged>, -27.2 MiB
+[C.] mpg123                       1.33.7 ×3 -> 1.33.7 ×2, -1.15 MiB
+[C*] ncurses                      6.6 ×4, <unchanged> -> 6.6 ×2, <unchanged>, -7.39 MiB
+[C.] nettle                       3.10.2 ×4 -> 3.10.2 ×2, -1.41 MiB
+[C*] networkmanager               1.58.1 ×4, 1.58.1-man ×2, <unchanged> -> 1.58.1 ×2, 1.58.1-man, <unchanged>, -44.3 MiB
+[C*] nftables                     1.1.7 ×4, <unchanged> -> 1.1.7 ×2, <unchanged>, -2.53 MiB
+[D.] ngtcp2                       1.25.0, 1.23.0 ×4, <unchanged> -> 1.23.0 ×2, <unchanged>, -1.65 MiB
+[U.] nixos-system-fw16            26.11.20261111.d4f25a3 -> 26.11.20261113.d5cc683
+[D.] nss                          3.112.5, 3.112.5-man, <unchanged> -> <unchanged>, -4.22 MiB
+[U.] nvidia-modprobe              595.71.05 -> 615.71.09
+[C.] openal-soft                  1.24.3 ×2 -> 1.24.3, -2.91 MiB
+[D.] openexr                      3.5.1, <unchanged> -> <unchanged>, -4.77 MiB
+[C.] openh264                     2.6.0 ×2 -> 2.6.0, -1.30 MiB
+[C.] openjpeg                     2.5.4 ×3 -> 2.5.4 ×2, -1.64 MiB
+[C.] openssl                      3.5.9 ×4, 3.5.9-bin ×2, 3.5.9-man ×2 -> 3.5.9 ×2, 3.5.9-bin, 3.5.9-man, -22.2 MiB
+[C.] orc                          0.4.44 ×3 -> 0.4.44 ×2, -1.35 MiB
+[C.] p11-kit                      0.26.5 ×4, 0.26.5-bin ×2 -> 0.26.5 ×2, 0.26.5-bin, -12.0 MiB
+[D.] pango                        1.57.1, 1.57.1-bin, <unchanged> -> <unchanged>, -1.04 MiB
+[C.] pciutils                     3.15.0 ×2, 3.15.0-man ×2 -> 3.15.0, 3.15.0-man, -2.05 MiB
+[C.] pcre2                        10.49 ×4 -> 10.49 ×2, -4.10 MiB
+[C*] perl                         5.42.3 ×2, 5.42.3-man ×2, <unchanged> -> 5.42.3, 5.42.3-man, <unchanged>, -58.8 MiB
+[D*] pipewire                     1.6.9, 1.6.9-man, <unchanged> -> <unchanged>, -17.0 MiB
+[C*] polkit                       127 ×4, <unchanged> -> 127 ×2, <unchanged>, -1.22 MiB
+[U.] poppler-glib                 26.10.0 -> 26.11.0
+[U.] poppler-qt6                  26.10.0 -> 26.11.0
+[U.] poppler-utils                26.10.0 -> 26.11.0, +31.3 KiB
+[C.] ppp                          2.5.2 ×4 -> 2.5.2 ×2, -1.93 MiB
+[C*] procps                       4.0.7 ×2, <unchanged> -> 4.0.7, <unchanged>, -2.32 MiB
+[U.] pv                           1.12.0 -> 1.12.7
+[D.] python3                      3.14.8, <unchanged> -> <unchanged>, -137 MiB
+[D.] python3.14-aiohttp           3.14.3, <unchanged> -> <unchanged>, -4.66 MiB
+[C.] python3.14-anyio             4.15.1 ×2 -> 4.15.1, -2.28 MiB
+[D.] python3.14-brotli            1.2.0, <unchanged> -> <unchanged>, -48.9 KiB
+[D.] python3.14-certifi           2026.07.22, <unchanged> -> <unchanged>, -483 KiB
+[C.] python3.14-cffi              2.1.1 ×2 -> 2.1.1, -1.48 MiB
+[C.] python3.14-cryptography      50.0.2 ×2 -> 50.0.2, -6.48 MiB
+[C.] python3.14-httpcore          1.0.9 ×2 -> 1.0.9, -1.07 MiB
+[C.] python3.14-httpx             0.28.1 ×2 -> 0.28.1, -1.08 MiB
+[D.] python3.14-idna              3.18, <unchanged> -> <unchanged>, -667 KiB
+[U.] python3.14-immich-model      0-unstable-2026-10-06 -> 0-unstable-2026-10-20
+[C.] python3.14-urllib3           2.7.0 ×2 -> 2.7.0, -1.46 MiB
+[D.] python3.14-yarl              1.24.5, <unchanged> -> <unchanged>, -582 KiB
+[C.] rdma-core                    65.0 ×4 -> 65.0 ×2, -8.64 MiB
+[C.] roc-toolkit                  0.4.0 ×3 -> 0.4.0 ×2, -8.05 MiB
+[C.] sdl3                         3.4.18-lib ×3 -> 3.4.18-lib ×2, -4.82 MiB
+[C*] shadow                       4.20.3 ×2, 4.20.3-man ×2, 4.20.3-su ×2 -> 4.20.3, 4.20.3-man, 4.20.3-su, -5.43 MiB
+[C*] shared-mime-info             2.5.1 ×2, <unchanged> -> 2.5.1, <unchanged>, -9.41 MiB
+[C.] slang                        2.3.3 ×4 -> 2.3.3 ×2, -5.36 MiB
+[D.] sqlite                       3.53.3, <unchanged> -> <unchanged>, -5.90 MiB
+[C.] srt                          1.5.6 ×3 -> 1.5.6 ×2, -6.70 MiB
+[C.] svt-av1                      4.1.0 ×3 -> 4.1.0 ×2, -7.48 MiB
+[C.] systemd-minimal              262 ×4 -> 262 ×2, -40.6 MiB
+[C.] systemd-minimal-libs         262 ×4 -> 262 ×2, -4.71 MiB
+[U*] tailscale                    1.104.5 -> 1.104.6, +12.0 KiB
+[D.] tinysparql                   3.11.1, <unchanged> -> <unchanged>, -4.92 MiB
+[D.] tzdata                       2026e, <unchanged> -> <unchanged>, -2.03 MiB
+[D.] unbound                      1.26.1-lib ×2, <unchanged> -> <unchanged>, -2.47 MiB
+[C.] util-linux-minimal           2.42.4 ×2, 2.42.4-bin ×2, 2.42.4-lib ×4, 2.42.4-login ×4, 2.42.4-man ×2, 2.42.4-mount ×4, 2.42.4-swap ×4 -> 2.42.4, 2.42.4-bin, 2.42.4-lib ×2, 2.42.4-login ×2, 2.42.4-man, 2.42.4-mount ×2, 2.42.4-swap ×2, -14.7 MiB
+[C.] vulkan-loader                1.4.363.0 ×4 -> 1.4.363.0 ×2, -1.56 MiB
+[C.] webrtc-audio-processing      1.3 ×2, 2.1 ×3 -> 1.3, 2.1 ×2, -2.86 MiB
+[C.] x264                         0-unstable-2025-09-10-lib ×3 -> 0-unstable-2025-09-10-lib ×2, -2.38 MiB
+[C.] x265                         4.2 ×3 -> 4.2 ×2, -23.8 MiB
+[D.] xkeyboard-config             2.48, <unchanged> -> <unchanged>, -10.3 MiB
+[C.] xorgproto                    2025.1 ×2 -> 2025.1, -1.64 MiB
+[C*] xz                           5.8.4 ×4, 5.8.4-bin ×2, 5.8.4-man ×2, <unchanged> -> 5.8.4 ×2, 5.8.4-bin, 5.8.4-man, <unchanged>, -2.33 MiB
+[U.] zed-editor                   1.27.0 -> 1.28.1, +1.17 MiB
+[U.] zed-editor-wrapped           1.27.0, 1.27.0-fish-completions -> 1.28.1, 1.28.1-fish-completions
+[C.] zenity                       4.2.2 ×2 -> 4.2.2, -8.88 MiB
+[C*] zstd                         1.5.7 ×4, <unchanged> -> 1.5.7 ×2, <unchanged>, -2.30 MiB
+[D.] zvbi                         0.2.45, <unchanged> -> <unchanged>, -1.04 MiB
+[C.] zxing-cpp                    3.1.1 ×2 -> 3.1.1, -1.90 MiB
+
+ADDED (1)
+[A.] python3.14-pillow-jxl-plugin 1.3.8, +5.68 MiB
+
+REMOVED (1)
+[R.] python3.14-aiocache          0.12.3, -353 KiB
+
+PATHS: 2947 -> 2343 (+190, -794)
+SIZE: 22.2 GiB -> 20.6 GiB (-1.62 GiB)
+
+NOTE: 260 hidden (--full to show)
+
+Host: fw16
+From: ec1ee9b
+Activation: switch
+Restarted: mullvad-vpn-gui.service
+Restarted: tailscale-systray.service
+Generation: /nix/store/l6f5ispsljw26gaqsyx9nd1b2csm8sl9-nixos-system-fw16-26.11.20261113.d5cc683
+Rebuilt-at: 2026-11-16T01:22:59+07:00
