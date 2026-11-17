@@ -20,6 +20,7 @@
     ./tailscale-systray.nix
     ./zathura.nix
     ./touchpad.nix
+    ./upscayl.nix
     ./zed-editor.nix
     ./zen-browser.nix
   ];
