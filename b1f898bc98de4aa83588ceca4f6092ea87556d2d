@@ -1,0 +1,17 @@
+fw16: switch to b1f898b
+
+<<< /nix/store/b56z2i23fws8l19r1kinbfwz2g907kw5-nixos-system-fw16-26.11.20261113.d5cc683
+>>> /nix/store/pgw2bywy0dg3fnhzw000jg8rh64q25ip-nixos-system-fw16-26.11.20261113.d5cc683
+
+ADDED (2)
+[A.] upscayl        2.15.0, 2.15.0-bwrap, 2.15.0-extracted, 2.15.0-fhsenv-profile, 2.15.0-fhsenv-rootfs, 2.15.0-fish-completions, 2.15.0-init, +611 MiB
+[A.] vulkan-headers 1.4.363.0, +40.4 MiB
+
+PATHS: 2346 -> 2354 (+19, -11)
+SIZE: 20.6 GiB -> 21.2 GiB (+651 MiB)
+
+Host: fw16
+From: 76bbd37
+Activation: switch
+Generation: /nix/store/pgw2bywy0dg3fnhzw000jg8rh64q25ip-nixos-system-fw16-26.11.20261113.d5cc683
+Rebuilt-at: 2026-11-18T03:27:26+07:00
