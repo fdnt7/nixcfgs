@@ -19,6 +19,17 @@
 
   xdg.enable = true;
 
+  # The user directories, kept to the ones in use. The desktop is ~ itself,
+  # as nothing here draws desktop icons: programs that save to or list the
+  # desktop dir would otherwise keep making an empty ~/Desktop. Templates
+  # and Public are left unset rather than pointed anywhere.
+  xdg.userDirs = {
+    enable = true;
+    desktop = "/home/f";
+    templates = null;
+    publicShare = null;
+  };
+
   programs.git.settings = {
     user = {
       name = "Fridella Nythell";
