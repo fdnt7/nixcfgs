@@ -1,0 +1,20 @@
+fw16: switch to 76bbd37
+
+<<< /nix/store/l6f5ispsljw26gaqsyx9nd1b2csm8sl9-nixos-system-fw16-26.11.20261113.d5cc683
+>>> /nix/store/b56z2i23fws8l19r1kinbfwz2g907kw5-nixos-system-fw16-26.11.20261113.d5cc683
+
+CHANGED (1)
+[U.] xdg-user-dirs    <unchanged> -> 0.20-fish-completions, <unchanged>
+
+ADDED (2)
+[A.] hm_userdirs.conf <none>
+[A.] hm_userdirs.dirs <none>
+
+PATHS: 2343 -> 2346 (+14, -11)
+SIZE: 20.6 GiB -> 20.6 GiB (+7.82 KiB)
+
+Host: fw16
+From: 0262a69
+Activation: switch
+Generation: /nix/store/b56z2i23fws8l19r1kinbfwz2g907kw5-nixos-system-fw16-26.11.20261113.d5cc683
+Rebuilt-at: 2026-11-18T03:19:27+07:00
