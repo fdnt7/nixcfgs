@@ -1,0 +1,88 @@
+fw16: switch to 66c2bf8
+
+<<< /nix/store/pgw2bywy0dg3fnhzw000jg8rh64q25ip-nixos-system-fw16-26.11.20261113.d5cc683
+>>> /nix/store/2rwwxk4rrprwgibp4iah9sdyh6sgb00k-nixos-system-fw16-26.11.20261115.1a08097
+
+CHANGED (62)
+[U.] attica                  6.31.0 -> 6.32.0
+[U.] baloo                   6.31.0 -> 6.32.0, +228 KiB
+[U.] breeze-icons            6.31.0, 6.31.0-fish-completions -> 6.32.0, 6.32.0-fish-completions, +58.0 KiB
+[U.] claude-code             2.1.322, 2.1.322-fish-completions -> 2.1.325, 2.1.325-fish-completions, +22.8 MiB
+[U.] electron                45.2.3 -> 45.3.2
+[U.] electron-unwrapped      45.2.3 -> 45.3.2, +49.2 KiB
+[U.] fastfetch               2.70.0, 2.70.0-fish-completions, 2.70.0-man -> 2.71.0, 2.71.0-fish-completions, 2.71.0-man
+[U.] fastfetch-unwrapped     2.70.0, 2.70.0-man -> 2.71.0, 2.71.0-man, +48.3 KiB
+[U.] frameworkintegration    6.31.0 -> 6.32.0
+[U.] glycin-loaders          2.2.1 -> 2.2.3
+[U.] gnome-settings-daemon   51.0-gsettings-schemas -> 51.1-gsettings-schemas
+[U.] karchive                6.31.0 -> 6.32.0, +38.7 KiB
+[U.] kauth                   6.31.0 -> 6.32.0
+[U.] kbookmarks              6.31.0 -> 6.32.0
+[U.] kcmutils                6.31.0 -> 6.32.0, -72.3 KiB
+[U.] kcodecs                 6.31.0 -> 6.32.0
+[U.] kcolorscheme            6.31.0 -> 6.32.0
+[U.] kcompletion             6.31.0 -> 6.32.0
+[U.] kconfig                 6.31.0 -> 6.32.0
+[U.] kconfigwidgets          6.31.0 -> 6.32.0, +16.2 KiB
+[U.] kcoreaddons             6.31.0 -> 6.32.0, +63.0 KiB
+[U.] kcrash                  6.31.0 -> 6.32.0
+[U.] kdbusaddons             6.31.0 -> 6.32.0
+[U.] kdnssd                  6.31.0 -> 6.32.0
+[U.] kdoctools               6.31.0 -> 6.32.0
+[U.] kfilemetadata           6.31.0 -> 6.32.0, +32.4 KiB
+[U.] kglobalaccel            6.31.0 -> 6.32.0
+[U.] kguiaddons              6.31.0 -> 6.32.0
+[U.] ki18n                   6.31.0 -> 6.32.0
+[U.] kiconthemes             6.31.0 -> 6.32.0
+[U.] kidletime               6.31.0 -> 6.32.0
+[U.] kimageformats           6.31.0, 6.31.0-fish-completions -> 6.32.0, 6.32.0-fish-completions, +58.5 KiB
+[U.] kio                     6.31.0 -> 6.32.0, +392 KiB
+[U.] kirigami                6.31.0 -> 6.32.0, +118 KiB
+[U.] kitemviews              6.31.0 -> 6.32.0
+[U.] kjobwidgets             6.31.0 -> 6.32.0
+[U.] knewstuff               6.31.0 -> 6.32.0, +76.6 KiB
+[U.] knotifications          6.31.0 -> 6.32.0
+[U.] kpackage                6.31.0 -> 6.32.0
+[U.] kparts                  6.31.0 -> 6.32.0
+[U.] kpty                    6.31.0 -> 6.32.0
+[U.] kservice                6.31.0 -> 6.32.0
+[U.] ktextwidgets            6.31.0 -> 6.32.0
+[U.] kuserfeedback           6.31.0 -> 6.32.0
+[U.] kwallet                 6.31.0 -> 6.32.0, -343 KiB
+[U.] kwidgetsaddons          6.31.0 -> 6.32.0, +40.2 KiB
+[U.] kwindowsystem           6.31.0 -> 6.32.0
+[U.] kxmlgui                 6.31.0 -> 6.32.0, +23.5 KiB
+[U.] libglycin               2.2.1 -> 2.2.3
+[U.] libglycin-gtk4          2.2.1 -> 2.2.3
+[U.] libgsf                  1.14.58 -> 1.14.60
+[U.] nautilus                51.0.1 -> 51.1
+[U.] nh                      4.4.2, 4.4.2-fish-completions -> 4.5.0, 4.5.0-fish-completions, +14.2 MiB
+[U.] nixos-system-fw16       26.11.20261113.d5cc683 -> 26.11.20261115.1a08097
+[U.] openjdk                 8u504-b01, 8u504-b01-jre, <unchanged> -> 8u512-b09, 8u512-b09-jre, <unchanged>, +81.4 KiB
+[U.] osu-lazer-bin           2026.1005.0-lazer ×2, 2026.1005.0-lazer-bwrap, 2026.1005.0-lazer-extracted, 2026.1005.0-lazer-fhsenv-profile, 2026.1005.0-lazer-fhsenv-rootfs, 2026.1005.0-lazer-fish-completions, 2026.1005.0-lazer-init -> 2026.1115.0-lazer ×2, 2026.1115.0-lazer-bwrap, 2026.1115.0-lazer-extracted, 2026.1115.0-lazer-fhsenv-profile, 2026.1115.0-lazer-fhsenv-rootfs, 2026.1115.0-lazer-fish-completions, 2026.1115.0-lazer-init, +4.10 MiB
+[U.] oxygen-icons            6.31.0 -> 6.32.0, +5.46 MiB
+[U.] qqc2-desktop-style      6.31.0 -> 6.32.0
+[U.] solid                   6.31.0 -> 6.32.0
+[U.] sonnet                  6.31.0 -> 6.32.0, +8.86 KiB
+[U.] syndication             6.31.0 -> 6.32.0
+[U.] syntax-highlighting     6.31.0 -> 6.32.0, -28.9 KiB
+
+ADDED (1)
+[A.] immich-ml               3.4.1, +795 KiB
+
+REMOVED (3)
+[R.] immich-machine-learning 3.4.1, -796 KiB
+[R.] nh-unwrapped            4.4.2, -10.3 MiB
+[R.] nix-output-monitor      2.2.0, -5.43 MiB
+
+PATHS: 2354 -> 2352 (+198, -200)
+SIZE: 21.2 GiB -> 21.2 GiB (+32.0 MiB)
+
+NOTE: 4 hidden (--full to show)
+
+Host: fw16
+From: b1f898b
+Activation: switch
+Restarted: mullvad-vpn-gui.service
+Generation: /nix/store/2rwwxk4rrprwgibp4iah9sdyh6sgb00k-nixos-system-fw16-26.11.20261115.1a08097
+Rebuilt-at: 2026-11-18T11:24:51+07:00
