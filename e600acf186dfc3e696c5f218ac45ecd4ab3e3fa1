@@ -1,0 +1,21 @@
+fw16: switch to e600acf
+
+<<< /nix/store/2rwwxk4rrprwgibp4iah9sdyh6sgb00k-nixos-system-fw16-26.11.20261115.1a08097
+>>> /nix/store/vq28jmsr86fa69ikrn4c5954pzdw2ll6-nixos-system-fw16-26.11.20261117.0490633
+
+CHANGED (4)
+[U.] apache-httpd         2.4.69 -> 2.4.71
+[U.] nixos-system-fw16    26.11.20261115.1a08097 -> 26.11.20261117.0490633
+[U.] osu-lazer-bin        2026.1115.0-lazer ×2, 2026.1115.0-lazer-bwrap, 2026.1115.0-lazer-extracted, 2026.1115.0-lazer-fhsenv-profile, 2026.1115.0-lazer-fhsenv-rootfs, 2026.1115.0-lazer-fish-completions, 2026.1115.0-lazer-init -> 2026.1117.0-lazer ×2, 2026.1117.0-lazer-bwrap, 2026.1117.0-lazer-extracted, 2026.1117.0-lazer-fhsenv-profile, 2026.1117.0-lazer-fhsenv-rootfs, 2026.1117.0-lazer-fish-completions, 2026.1117.0-lazer-init
+[U.] python3.14-omegaconf 2.3.0 -> 2.3.1
+
+PATHS: 2352 -> 2352 (+62, -62)
+SIZE: 21.2 GiB -> 21.2 GiB (+172 KiB)
+
+NOTE: 3 hidden (--full to show)
+
+Host: fw16
+From: 66c2bf8
+Activation: switch
+Generation: /nix/store/vq28jmsr86fa69ikrn4c5954pzdw2ll6-nixos-system-fw16-26.11.20261117.0490633
+Rebuilt-at: 2026-11-19T05:11:25+07:00
