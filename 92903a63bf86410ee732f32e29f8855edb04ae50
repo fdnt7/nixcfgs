@@ -1,0 +1,23 @@
+fw16: switch to 92903a6
+
+<<< /nix/store/vq28jmsr86fa69ikrn4c5954pzdw2ll6-nixos-system-fw16-26.11.20261117.0490633
+>>> /nix/store/axw8nl36am1zfzvj0s670i46xgqf4plj-nixos-system-fw16-26.11.20261117.0490633
+
+CHANGED (2)
+[U.] zen-beta                                                           1.24.2b, 1.24.2b-fish-completions -> 1.24.3b, 1.24.3b-fish-completions
+[U.] zen-beta-bin-unwrapped                                             1.24.2b -> 1.24.3b, -320 KiB
+
+ADDED (1)
+[A.] osuinstall-sha256-USt-kLTYpD54laAps2tNGLNLNcD2a0xGP4wqnaN-N+Y=.exe <none>, +4.33 MiB
+
+REMOVED (1)
+[R.] osuinstall-sha256-OtwtABqsztX5K6iuJBIZgNXiP1ZT830Uz0dlvKGr2fk=.exe <none>, -4.33 MiB
+
+PATHS: 2352 -> 2352 (+20, -20)
+SIZE: 21.2 GiB -> 21.2 GiB (-319 KiB)
+
+Host: fw16
+From: e600acf
+Activation: switch
+Generation: /nix/store/axw8nl36am1zfzvj0s670i46xgqf4plj-nixos-system-fw16-26.11.20261117.0490633
+Rebuilt-at: 2026-11-19T15:20:35+07:00
