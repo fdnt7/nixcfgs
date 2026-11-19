@@ -11,6 +11,7 @@
     ./fish.nix
     ./git.nix
     ./go.nix
+    ./gradle.nix
     ./neovim.nix
     ./nh.nix
     ./nix-index.nix
