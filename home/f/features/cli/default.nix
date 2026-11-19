@@ -10,6 +10,7 @@
     ./fastfetch
     ./fish.nix
     ./git.nix
+    ./go.nix
     ./neovim.nix
     ./nh.nix
     ./nix-index.nix
