@@ -1,0 +1,16 @@
+fw16: switch to 98e26db
+
+<<< /nix/store/axw8nl36am1zfzvj0s670i46xgqf4plj-nixos-system-fw16-26.11.20261117.0490633
+>>> /nix/store/8115cah419bz9rd1kkkbas4hh3rip9pk-nixos-system-fw16-26.11.20261117.0490633
+
+ADDED (1)
+[A.] go-env <none>
+
+PATHS: 2352 -> 2353 (+17, -16)
+SIZE: 21.2 GiB -> 21.2 GiB (+784 bytes)
+
+Host: fw16
+From: 92903a6
+Activation: switch
+Generation: /nix/store/8115cah419bz9rd1kkkbas4hh3rip9pk-nixos-system-fw16-26.11.20261117.0490633
+Rebuilt-at: 2026-11-21T04:32:41+07:00
