@@ -1,0 +1,37 @@
+fw16: switch to ddc7bfe
+
+<<< /nix/store/4ph3ymlkfb4gri5bhrh3pdaq92n69w6f-nixos-system-fw16-26.11.20261119.0bb8272
+>>> /nix/store/4db2lmb0i10vlacsmgaz6cwaawv749i9-nixos-system-fw16-26.11.20261121.2786a2a
+
+CHANGED (13)
+[U.] claude-code        2.1.327, 2.1.327-fish-completions -> 2.1.329, 2.1.329-fish-completions, +4.43 MiB
+[U.] claude-desktop     5.11492.5, <unchanged> -> 6.28899.6, <unchanged>, +25.4 MiB
+[U.] delta              0.21.1, 0.21.1-fish-completions -> 0.21.2, 0.21.2-fish-completions
+[U.] docker-compose     5.7.0 -> 5.7.1, +172 KiB
+[D.] gcc                16.2.0, 16.2.0-man, <unchanged> -> <unchanged>, -281 MiB
+[U.] immich             3.4.1 -> 3.4.2, +170 KiB
+[U.] immich-ml          3.4.1 -> 3.4.2
+[C.] index-x86_64-linux +1.86 MiB
+[U.] libnvme            1.16.1 -> 1.16.2
+[U.] nixos-system-fw16  26.11.20261119.0bb8272 -> 26.11.20261121.2786a2a
+[U.] resvg              0.49.0 -> 0.50.0, +478 KiB
+[U.] zed-editor         1.29.1 -> 1.29.3, +8.05 KiB
+[U.] zed-editor-wrapped 1.29.1, 1.29.1-fish-completions -> 1.29.3, 1.29.3-fish-completions
+
+REMOVED (3)
+[R.] gmp                6.3.0, -727 KiB
+[R.] isl                0.20, -2.61 MiB
+[R.] libmpc             1.4.1, -302 KiB
+
+PATHS: 2354 -> 2348 (+160, -166)
+SIZE: 21.3 GiB -> 21.0 GiB (-253 MiB)
+
+NOTE: 8 hidden (--full to show)
+
+Host: fw16
+From: 25883d7
+Activation: switch
+Restarted: mullvad-vpn-gui.service
+Restarted: tailscale-systray.service
+Generation: /nix/store/4db2lmb0i10vlacsmgaz6cwaawv749i9-nixos-system-fw16-26.11.20261121.2786a2a
+Rebuilt-at: 2026-11-23T11:08:38+07:00
