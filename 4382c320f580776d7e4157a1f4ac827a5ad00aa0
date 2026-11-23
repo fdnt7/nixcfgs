@@ -1,0 +1,7 @@
+fw16: 4382c32 builds what's running; nothing to activate
+
+Host: fw16
+From: ddc7bfe
+Activation: none
+Generation: /nix/store/4db2lmb0i10vlacsmgaz6cwaawv749i9-nixos-system-fw16-26.11.20261121.2786a2a
+Rebuilt-at: 2026-11-23T15:01:37+07:00
