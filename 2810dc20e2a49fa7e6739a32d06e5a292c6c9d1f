@@ -1,0 +1,13 @@
+fw16: switch to 2810dc2
+
+<<< /nix/store/4db2lmb0i10vlacsmgaz6cwaawv749i9-nixos-system-fw16-26.11.20261121.2786a2a
+>>> /nix/store/y7gi68yfdxqivrirm767s0x7fw2psq2h-nixos-system-fw16-26.11.20261121.2786a2a
+
+PATHS: 2348 -> 2348 (+13, -13)
+SIZE: 21.0 GiB -> 21.0 GiB (+1.05 KiB)
+
+Host: fw16
+From: 5b2c630
+Activation: switch
+Generation: /nix/store/y7gi68yfdxqivrirm767s0x7fw2psq2h-nixos-system-fw16-26.11.20261121.2786a2a
+Rebuilt-at: 2026-11-26T18:26:48+07:00
