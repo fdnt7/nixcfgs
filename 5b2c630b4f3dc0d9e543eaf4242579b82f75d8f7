@@ -1,0 +1,7 @@
+fw16: 5b2c630 builds what's running; nothing to activate
+
+Host: fw16
+From: d2d7299
+Activation: none
+Generation: /nix/store/4db2lmb0i10vlacsmgaz6cwaawv749i9-nixos-system-fw16-26.11.20261121.2786a2a
+Rebuilt-at: 2026-11-26T10:04:04+07:00
