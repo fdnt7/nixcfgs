@@ -1,0 +1,7 @@
+fw16: 0496e48 builds what's running; nothing to activate
+
+Host: fw16
+From: 89af436
+Activation: none
+Generation: /nix/store/xhmxfp17yli3x2q7c84cahkl8pvcs8h7-nixos-system-fw16-26.11.20261121.2786a2a
+Rebuilt-at: 2026-11-28T12:00:23+07:00
