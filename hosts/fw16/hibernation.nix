@@ -3,8 +3,9 @@
   # from `btrfs inspect-internal map-swapfile -r /swap/swapfile` and changes
   # if the swap file is recreated.
   #
-  # KNOWN ISSUES (last checked 2026-11-04 on Linux 7.3.1, BIOS 04.01): the
-  # image is written, but resume does not complete. Two separate causes:
+  # KNOWN ISSUES (last checked 2026-11-28 on Linux 7.3.6, BIOS 04.01):
+  # resume works only when the memory map matches (1); the hang (2) is
+  # fixed. On 7.3.6 one resume succeeded and the next was refused for (1).
   #
   # 1. Memory map. The kernel refuses the image with "Hibernate inconsistent
   #    memory map detected!" and cold boots, losing the session, whenever
@@ -20,7 +21,10 @@
   #    boot.
   #    https://community.frame.work/t/fw16-hibernation-fails-to-resume-firmware-presenting-different-memory-map-every-boot/83015
   #
-  # 2. Wi-Fi driver. With the memory map matching, the resumed kernel hangs:
+  # 2. Wi-Fi driver (fixed in 7.3.2 by "wifi: mt76: mt7925: fix reset panic
+  #    caused by the WM2 rx irq mask"; 7.3.6 adds the drv_pmctrl check
+  #    below). Up to 7.3.1, with the memory map matching, the resumed
+  #    kernel hung:
   #    mt7925e's reset work (mt7925_mac_reset_work -> mt7925e_mac_reset ->
   #    napi_disable) oopses on a NULL pointer right after wiphy_resume
   #    starts, and wiphy_resume never returns, so userspace stays frozen
@@ -28,15 +32,12 @@
   #    with pm_print_times=1, kernel.sysrq=1 and a forced crash (on
   #    Framework keyboards SysRq is a Fn chord, not Alt+SysRq+C) whose
   #    dmesg tail went to EFI pstore. No upstream report of this exact
-  #    crash found; the mt76 tree has since gained a check of the
-  #    drv_pmctrl return in mt7925e_mac_reset (not in 7.3), which may be
-  #    related. Workaround not taken: unload mt7925e around sleep.
+  #    crash found at the time.
   #
-  # To retest on a newer kernel or BIOS: compare the TPMEventLog= address
-  # across boots in `journalctl -k | grep 'efi: ACPI='`; then hibernate
-  # with the commands above and read the pstore dump. Drop this note once
-  # resume works. Other workarounds for 1, neither taken: hide the TPM in
-  # the BIOS (breaks ./tpm-unlock.nix), or patch
+  # To retest (1) on a newer kernel or BIOS: compare the TPMEventLog=
+  # address across boots in `journalctl -k | grep 'efi: ACPI='`. Drop this
+  # note once resume works across boots. Workarounds for (1), neither
+  # taken: hide the TPM in the BIOS (breaks ./tpm-unlock.nix), or patch
   # drivers/firmware/efi/libstub/tpm.c to allocate the log as
   # EFI_LOADER_DATA (a kernel rebuild on every update).
   boot.resumeDevice = "/dev/mapper/enc";
