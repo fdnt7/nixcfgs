@@ -1,0 +1,19 @@
+fw16: switch to 64de4fc
+
+<<< /nix/store/nk6hiibl1cwlksw1f0n3chsig1ssb3xf-nixos-system-fw16-26.11.20261124.58d0d3e
+>>> /nix/store/zlyl4s62sy5vkbvpin9i7n6rw2p3zdia-nixos-system-fw16-26.11.20261124.58d0d3e
+
+ADDED (1)
+[A.] claude-code-settings.json      <none>
+
+REMOVED (1)
+[R.] claude-code-settings-directory <none>
+
+PATHS: 2952 -> 2952 (+8, -8)
+SIZE: 22.9 GiB -> 22.9 GiB (+4.23 KiB)
+
+Host: fw16
+From: b59bafd
+Activation: switch
+Generation: /nix/store/zlyl4s62sy5vkbvpin9i7n6rw2p3zdia-nixos-system-fw16-26.11.20261124.58d0d3e
+Rebuilt-at: 2026-11-29T16:54:39+07:00
