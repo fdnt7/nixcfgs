@@ -3,6 +3,9 @@
   programs.claude-code = {
     enable = true;
     configDir = "${config.xdg.configHome}/claude";
+    # Claude Code saves its own preferences (model, theme) to settings.json,
+    # so declared settings are merged into that file instead of owning it.
+    mutableSettings = true;
   };
 
   # Its links, such as the one that finishes a login in the browser. The
