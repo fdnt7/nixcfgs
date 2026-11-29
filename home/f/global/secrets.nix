@@ -17,9 +17,17 @@ in
     # with no permissions on public repositories, which lifts GitHub's limit
     # of 60 requests an hour for fetching flake inputs to 5000.
     secrets."nix/access-tokens" = { };
+
+    # Claude Code's sign-in, a year-long token from `claude setup-token`
+    # rather than a /login, which would store the account's profile here.
+    secrets."claude/oauth-token" = { };
   };
 
   # `!include` passes over a missing file, so nix works as before until the
   # secret is decrypted.
   nix.extraOptions = "!include ${token}";
+
+  # Claude Code takes the sign-in token from this command's output when it
+  # needs it, so there is no race with decryption at login.
+  programs.claude-code.settings.apiKeyHelper = "cat ${config.sops.secrets."claude/oauth-token".path}";
 }
