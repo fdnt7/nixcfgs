@@ -1,0 +1,13 @@
+fw16: switch to 31c198e
+
+<<< /nix/store/nm86584lphxx5icc46p7xpfj806jr9py-nixos-system-fw16-27.05.20261127.78cc855
+>>> /nix/store/b2nkhfrsnwr2h6d1krad2w5vkz2lpcsr-nixos-system-fw16-27.05.20261127.78cc855
+
+PATHS: 2315 -> 2315 (+8, -8)
+SIZE: 21.2 GiB -> 21.2 GiB (-24 bytes)
+
+Host: fw16
+From: d4e3e34
+Activation: switch
+Generation: /nix/store/b2nkhfrsnwr2h6d1krad2w5vkz2lpcsr-nixos-system-fw16-27.05.20261127.78cc855
+Rebuilt-at: 2026-11-29T17:26:50+07:00
