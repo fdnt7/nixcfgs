@@ -12,7 +12,9 @@
     enable = true;
     # The wallpaper fades in at login: the shell gives every later change a
     # transition, but showed the first one at once. Built here, as the shell
-    # is one binary with its interface inside.
+    # is one binary with its interface inside. Requested upstream:
+    # https://github.com/duxlabs-dev/dux-shell/issues/3945
+    # (unanswered as of 2026-11-30).
     package = pkgs.dux-shell.overrideAttrs {
       patches = [ ./dux-wallpaper-startup-fade.patch ];
       # The build runs from core/, beside the interface the patch changes,
