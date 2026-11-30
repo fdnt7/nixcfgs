@@ -14,13 +14,7 @@
       "git-firefly"
     ];
     extraPackages = [
-      # nixpkgs' cargo hook stopped crates building the libgit2 they vendor,
-      # and this package was not given nixpkgs' own in its place. To drop
-      # once nixpkgs builds it again.
-      (pkgs.zed-discord-presence.overrideAttrs (old: {
-        nativeBuildInputs = old.nativeBuildInputs ++ [ pkgs.pkg-config ];
-        buildInputs = old.buildInputs ++ [ pkgs.libgit2 ];
-      }))
+      pkgs.zed-discord-presence
       pkgs.zed-wakatime-ls
     ];
 
