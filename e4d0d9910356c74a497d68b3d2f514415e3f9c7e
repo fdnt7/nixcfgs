@@ -1,0 +1,30 @@
+fw16: boot to e4d0d99
+
+<<< /nix/store/jc3kfx690xg9p2j2jpnz9iinc2pqd3ai-nixos-system-fw16-27.05.20261129.e713fda
+>>> /nix/store/q99yv3wdg792a6sf1vcbc4qmdy2z3hml-nixos-system-fw16-27.05.20261201.c555305
+
+CHANGED (10)
+[U.] discord           1.0.168, 1.0.168-bwrap, 1.0.168-fhsenv-profile, 1.0.168-fhsenv-rootfs, 1.0.168-fish-completions, 1.0.168-init -> 1.0.171, 1.0.171-bwrap, 1.0.171-fhsenv-profile, 1.0.171-fhsenv-rootfs, 1.0.171-fish-completions, 1.0.171-init
+[U.] discord-unwrapped 1.0.168 -> 1.0.171, +2.60 MiB
+[U.] flatpak           1.18.4 -> 1.18.6
+[U.] initrd-linux      7.3.6 -> 7.3.7, -31.3 KiB
+[U.] linux             7.3.6, 7.3.6-modules ×2 -> 7.3.7, 7.3.7-modules ×2, +122 KiB
+[U.] nixos-system-fw16 27.05.20261129.e713fda -> 27.05.20261201.c555305
+[U.] nsncd             1.5.3 -> 1.6.0
+[U.] nvidia-open       620.73.04-7.3.6 -> 620.73.04-7.3.7
+[U.] uv                0.13.9 -> 0.13.10, +668 KiB
+[U.] vips              8.18.7 -> 8.18.8
+
+PATHS: 2315 -> 2316 (+113, -112)
+SIZE: 21.2 GiB -> 21.3 GiB (+3.77 MiB)
+
+NOTE: 5 hidden (--full to show)
+
+Host: fw16
+From: e89fc21
+Activation: boot
+Activation-reason: kernel changed
+Activation-reason: initrd changed
+Activation-reason: kernel-modules changed
+Generation: /nix/store/q99yv3wdg792a6sf1vcbc4qmdy2z3hml-nixos-system-fw16-27.05.20261201.c555305
+Rebuilt-at: 2026-12-02T23:40:45+07:00
