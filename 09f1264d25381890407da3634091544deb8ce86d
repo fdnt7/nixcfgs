@@ -1,0 +1,19 @@
+fw16: switch to 09f1264
+
+<<< /nix/store/r0ilpgk9r8n48p9b2v11xgxfdgmrs065-nixos-system-fw16-27.05.20261201.c555305
+>>> /nix/store/vpi3sh9wdbnj7wnxkmv9mgl60klgwf11-nixos-system-fw16-27.05.20261201.c555305
+
+CHANGED (2)
+[U.] zen-beta               1.25b, 1.25b-fish-completions -> 1.25.1b, 1.25.1b-fish-completions
+[U.] zen-beta-bin-unwrapped 1.25b -> 1.25.1b, -519 KiB
+
+PATHS: 2316 -> 2315 (+29, -30)
+SIZE: 21.3 GiB -> 21.3 GiB (-556 KiB)
+
+NOTE: 2 hidden (--full to show)
+
+Host: fw16
+From: eb5ad13
+Activation: switch
+Generation: /nix/store/vpi3sh9wdbnj7wnxkmv9mgl60klgwf11-nixos-system-fw16-27.05.20261201.c555305
+Rebuilt-at: 2026-12-06T18:20:39+07:00
