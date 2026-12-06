@@ -1,0 +1,7 @@
+fw16: 960b82b builds what's running; nothing to activate
+
+Host: fw16
+From: ad6f15b
+Activation: none
+Generation: /nix/store/yf246xpni8j4n6vklcm5zj9hc3c6yghj-nixos-system-fw16-27.05.20261201.c555305
+Rebuilt-at: 2026-12-07T01:47:46+07:00
