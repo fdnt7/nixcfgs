@@ -1,3 +1,4 @@
+{ inputs, ... }:
 {
   nix.settings = {
     # Enable flakes and new 'nix' command
@@ -13,4 +14,6 @@
 
   # Disable if you don't want unfree packages
   nixpkgs.config.allowUnfree = true;
+
+  nixpkgs.overlays = [ inputs.self.overlays.modifications ];
 }
