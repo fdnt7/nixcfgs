@@ -1,0 +1,17 @@
+fw12: switch to d07453f
+
+<<< /nix/store/zxjdrpwqnkmqbd1qz96hqfj4lfd3fhyq-nixos-system-fw12-27.05.20261201.c555305
+>>> /nix/store/v8ql97y3vz1c34rmp7y54ay3awhmskbr-nixos-system-fw12-27.05.20261201.c555305
+
+ADDED (2)
+[A.] tidynames                  <none>
+[A.] tidynames-fish-completions <none>
+
+PATHS: 2389 -> 2391 (+13, -11)
+SIZE: 17.0 GiB -> 17.0 GiB (+7.49 KiB)
+
+Host: fw12
+From: 0b258a0
+Activation: switch
+Generation: /nix/store/v8ql97y3vz1c34rmp7y54ay3awhmskbr-nixos-system-fw12-27.05.20261201.c555305
+Rebuilt-at: 2026-12-08T03:03:19+07:00
