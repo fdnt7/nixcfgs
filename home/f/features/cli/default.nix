@@ -22,6 +22,7 @@
     ./ssh.nix
     ./ssh-tpm-agent.nix
     ./starship.nix
+    ./tidynames.nix
     ./yazi
     ./zoxide.nix
   ];
