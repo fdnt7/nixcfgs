@@ -1,0 +1,17 @@
+fw16: switch to d07453f
+
+<<< /nix/store/6kd5782k14i64zqy73k3y5gd26cy7l1k-nixos-system-fw16-27.05.20261201.c555305
+>>> /nix/store/isv23cg3wwvhmrh55xk1cq8587krhyvg-nixos-system-fw16-27.05.20261201.c555305
+
+ADDED (2)
+[A.] tidynames                  <none>
+[A.] tidynames-fish-completions <none>
+
+PATHS: 2318 -> 2320 (+13, -11)
+SIZE: 21.3 GiB -> 21.3 GiB (+7.48 KiB)
+
+Host: fw16
+From: 0958df0
+Activation: switch
+Generation: /nix/store/isv23cg3wwvhmrh55xk1cq8587krhyvg-nixos-system-fw16-27.05.20261201.c555305
+Rebuilt-at: 2026-12-08T03:05:03+07:00
