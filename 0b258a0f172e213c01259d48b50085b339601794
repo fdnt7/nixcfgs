@@ -1,0 +1,40 @@
+fw12: boot to 0b258a0
+
+<<< /nix/store/lzhy06vhhbbsxkvgwwfmc7fdcd5bc9pz-nixos-system-fw12-27.05.20261129.e713fda
+>>> /nix/store/zxjdrpwqnkmqbd1qz96hqfj4lfd3fhyq-nixos-system-fw12-27.05.20261201.c555305
+
+CHANGED (13)
+[U.] claude-desktop              6.28899.6, <unchanged> -> 18.35363.2, <unchanged>, +17.8 MiB
+[U.] discord                     1.0.168, 1.0.168-bwrap, 1.0.168-fhsenv-profile, 1.0.168-fhsenv-rootfs, 1.0.168-fish-completions, 1.0.168-init -> 1.0.171, 1.0.171-bwrap, 1.0.171-fhsenv-profile, 1.0.171-fhsenv-rootfs, 1.0.171-fish-completions, 1.0.171-init
+[U.] discord-unwrapped           1.0.168 -> 1.0.171, +2.60 MiB
+[U.] flatpak                     1.18.4 -> 1.18.6
+[U.] initrd-linux                7.3.6 -> 7.3.7, +24.2 KiB
+[U.] linux                       7.3.6, 7.3.6-modules ×2 -> 7.3.7, 7.3.7-modules ×2, +122 KiB
+[U.] nixos-system-fw12           27.05.20261129.e713fda -> 27.05.20261201.c555305
+[U.] nsncd                       1.5.3 -> 1.6.0
+[U.] uv                          0.13.9 -> 0.13.10, +668 KiB
+[U.] vips                        8.18.7 -> 8.18.8
+[U.] wl-clipboard                <unchanged> -> 2.3.0-fish-completions, <unchanged>
+[U.] zen-beta                    1.25b, 1.25b-fish-completions -> 1.25.1b, 1.25.1b-fish-completions
+[U.] zen-beta-bin-unwrapped      1.25b -> 1.25.1b, -519 KiB
+
+ADDED (1)
+[A.] unit-var-lib-fwupd.mount    <none>
+
+REMOVED (2)
+[R.] disable-breaking-updates.py <none>
+[R.] discord-stage-modules       <none>
+
+PATHS: 2389 -> 2389 (+131, -131)
+SIZE: 17.0 GiB -> 17.0 GiB (+21.1 MiB)
+
+NOTE: 2 hidden (--full to show)
+
+Host: fw12
+From: 1f4d183
+Activation: boot
+Activation-reason: kernel changed
+Activation-reason: initrd changed
+Activation-reason: kernel-modules changed
+Generation: /nix/store/zxjdrpwqnkmqbd1qz96hqfj4lfd3fhyq-nixos-system-fw12-27.05.20261201.c555305
+Rebuilt-at: 2026-12-08T02:54:03+07:00
