@@ -19,6 +19,7 @@
 
     ./features/desktop/fonts-thai-cjk.nix
     ./features/desktop/haruna.nix
+    ./features/desktop/libreoffice.nix
     ./features/desktop/line.nix
     ./features/desktop/obs-studio.nix
     ./features/desktop/okular.nix
