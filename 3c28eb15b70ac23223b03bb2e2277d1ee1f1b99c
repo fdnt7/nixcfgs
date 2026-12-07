@@ -1,0 +1,13 @@
+fw12: switch to 3c28eb1
+
+<<< /nix/store/v8ql97y3vz1c34rmp7y54ay3awhmskbr-nixos-system-fw12-27.05.20261201.c555305
+>>> /nix/store/2biy5nnd0ij588nazziwnch44433p8ca-nixos-system-fw12-27.05.20261201.c555305
+
+PATHS: 2391 -> 2391 (+22, -22)
+SIZE: 17.0 GiB -> 17.0 GiB (+832 bytes)
+
+Host: fw12
+From: d07453f
+Activation: switch
+Generation: /nix/store/2biy5nnd0ij588nazziwnch44433p8ca-nixos-system-fw12-27.05.20261201.c555305
+Rebuilt-at: 2026-12-08T03:45:09+07:00
