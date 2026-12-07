@@ -1,4 +1,9 @@
-{ config, inputs, ... }:
+{
+  config,
+  inputs,
+  lib,
+  ...
+}:
 {
   imports = [ inputs.self.nixosModules.impermanence ];
 
@@ -9,7 +14,10 @@
       # impermanence recommends it
       "/var/lib/nixos"
       "/var/lib/systemd/coredump"
-    ];
+    ]
+    # fwupd's history and the record of a firmware update waiting for the
+    # reboot that applies it; without them the update's result is lost.
+    ++ lib.optional config.services.fwupd.enable "/var/lib/fwupd";
     files = [
       "/etc/machine-id"
       "/etc/ssh/ssh_host_ed25519_key"
