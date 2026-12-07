@@ -1,0 +1,71 @@
+fw12: switch to a917892
+
+<<< /nix/store/2biy5nnd0ij588nazziwnch44433p8ca-nixos-system-fw12-27.05.20261201.c555305
+>>> /nix/store/yw8189pyr4csamw08grydc3j6l2rnv4n-nixos-system-fw12-27.05.20261201.c555305
+
+CHANGED (3)
+[U.] boost                        <unchanged> -> 1.88.0, <unchanged>, +15.6 MiB
+[C.] libxml2                      2.15.4 ×2 -> 2.15.4 ×3, +1.46 MiB
+[C.] openjdk-minimal-jre          21.0.13.1+2 -> 21.0.13.1+2 ×2, +90.4 MiB
+
+ADDED (49)
+[A.] antlr-runtime-cpp            4.13.2, +4.64 MiB
+[A.] clucene-core                 2.3.3.4, +4.49 MiB
+[A.] coinmp                       1.8.4, +14.0 MiB
+[A.] harfbuzz-icu                 14.5.1, +2.44 MiB
+[A.] libabw                       0.1.4, +2.98 MiB
+[A.] libargon2                    20190702, +136 KiB
+[A.] libcdr                       0.1.9, +967 KiB
+[A.] libcmis                      0.6.3, +2.50 MiB
+[A.] libe-book                    0.1.3, +1019 KiB
+[A.] libepubgen                   0.1.1, +667 KiB
+[A.] libetonyek                   0.1.13, +5.03 MiB
+[A.] libexttextcat                3.4.8, +546 KiB
+[A.] libfreehand                  0.1.3, +6.09 MiB
+[A.] libixion                     0.20.0, +1.84 MiB
+[A.] liblangtag                   0.6.8, +3.38 MiB
+[A.] libmwaw                      0.3.23, +11.0 MiB
+[A.] libodfgen                    0.1.8, +1.13 MiB
+[A.] liborcus                     0.21.0, +5.23 MiB
+[A.] libpng                       1.6.59, +264 KiB
+[A.] libreoffice                  26.8.3.1, 26.8.3.1-wrapped, 26.8.3.1-wrapped-fish-completions, +1.45 GiB
+[A.] libreoffice-kde-dependencies 26.8.3.1, +2.03 MiB
+[A.] librevenge                   0.0.6, +1.09 MiB
+[A.] libvisio                     0.1.11, +957 KiB
+[A.] libwpd                       0.10.3, +1014 KiB
+[A.] libwpg                       0.3.4, +222 KiB
+[A.] libwps                       0.4.14, +3.36 MiB
+[A.] libzmf                       0.0.2, +2.14 MiB
+[A.] lp_solve                     5.5.2.14, +1.72 MiB
+[A.] mythes                       1.2.4, +31.8 KiB
+[A.] python3.14-afdko             5.0.1, +10.7 MiB
+[A.] python3.14-booleanoperations 0.10.0, +209 KiB
+[A.] python3.14-brotli            1.2.1, +48.9 KiB
+[A.] python3.14-defcon            0.12.2, +2.52 MiB
+[A.] python3.14-fontmath          0.9.4, +555 KiB
+[A.] python3.14-fontparts         1.0.0, +4.77 MiB
+[A.] python3.14-fontpens          0.4.0, +242 KiB
+[A.] python3.14-fonttools         4.63.0, +15.0 MiB
+[A.] python3.14-lxml              6.1.3, +6.91 MiB
+[A.] python3.14-mutatormath       3.0.1, +362 KiB
+[A.] python3.14-pyclipper         1.4.0, +405 KiB
+[A.] python3.14-tqdm              4.70.0, +684 KiB
+[A.] python3.14-ufonormalizer     0.6.2, +195 KiB
+[A.] python3.14-ufoprocessor      1.14.1, +466 KiB
+[A.] python3.14-unicodedata2      18.0.0, +1.43 MiB
+[A.] python3.14-zopfli            0.4.3, +68.4 KiB
+[A.] rasqal                       0.9.33, +748 KiB
+[A.] redland                      1.0.17, +636 KiB
+[A.] xmlsec                       1.3.12, +3.66 MiB
+[A.] zopfli                       1.0.3-lib, +365 KiB
+
+PATHS: 2391 -> 2450 (+70, -11)
+SIZE: 17.0 GiB -> 18.7 GiB (+1.69 GiB)
+
+NOTE: 7 hidden (--full to show)
+
+Host: fw12
+From: 3c28eb1
+Activation: switch
+Generation: /nix/store/yw8189pyr4csamw08grydc3j6l2rnv4n-nixos-system-fw12-27.05.20261201.c555305
+Rebuilt-at: 2026-12-08T04:07:30+07:00
