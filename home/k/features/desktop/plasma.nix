@@ -1,4 +1,9 @@
-{ config, inputs, ... }:
+{
+  config,
+  inputs,
+  pkgs,
+  ...
+}:
 {
   # Plasma's settings, declared. Only what is set here is written; anything
   # else changed in System Settings stays as it is.
@@ -115,4 +120,9 @@
   # login. Its writer is believed to follow this variable when it names a
   # single file. If ~/.gtkrc-2.0 still comes back, take this out again.
   home.sessionVariables.GTK2_RC_FILES = "${config.xdg.configHome}/gtk-2.0/gtkrc";
+
+  # Klipper holds the clipboard, but Plasma has no command to read it.
+  # `wl-copy` and `wl-paste` are for programs that shell out to them, such
+  # as Claude Code pasting an image.
+  home.packages = [ pkgs.wl-clipboard ];
 }
