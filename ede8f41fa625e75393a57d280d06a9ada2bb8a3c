@@ -1,0 +1,7 @@
+fw16: ede8f41 builds what's running; nothing to activate
+
+Host: fw16
+From: 3c28eb1
+Activation: none
+Generation: /nix/store/d92y3fbncg91m6c8hgk3c3y5db685cvj-nixos-system-fw16-27.05.20261201.c555305
+Rebuilt-at: 2026-12-08T03:47:39+07:00
