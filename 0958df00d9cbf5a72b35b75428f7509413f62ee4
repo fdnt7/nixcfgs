@@ -1,0 +1,16 @@
+fw16: switch to 0958df0
+
+<<< /nix/store/xrl5giwwwds4y20qsrzn6m9fq0dc6403-nixos-system-fw16-27.05.20261201.c555305
+>>> /nix/store/6kd5782k14i64zqy73k3y5gd26cy7l1k-nixos-system-fw16-27.05.20261201.c555305
+
+ADDED (1)
+[A.] unit-var-lib-fwupd.mount <none>
+
+PATHS: 2317 -> 2318 (+5, -4)
+SIZE: 21.3 GiB -> 21.3 GiB (+1.09 KiB)
+
+Host: fw16
+From: 7bd6a32
+Activation: switch
+Generation: /nix/store/6kd5782k14i64zqy73k3y5gd26cy7l1k-nixos-system-fw16-27.05.20261201.c555305
+Rebuilt-at: 2026-12-08T01:35:45+07:00
