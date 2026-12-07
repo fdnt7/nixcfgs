@@ -3,7 +3,8 @@
   # from `btrfs inspect-internal map-swapfile -r /swap/swapfile` and changes
   # if the swap file is recreated.
   #
-  # KNOWN ISSUES (last checked 2026-11-28 on Linux 7.3.6, BIOS 04.01):
+  # KNOWN ISSUES (last checked 2026-11-28 on Linux 7.3.6, BIOS 04.01; to
+  # retest on BIOS 04.02):
   # resume works only when the memory map matches (1); the hang (2) is
   # fixed. On 7.3.6 one resume succeeded and the next was refused for (1).
   #
@@ -15,10 +16,12 @@
   #    initrd, and the firmware's choice varies: either just below the
   #    initrd (0x642...) or higher up (0x69ef... to 0x69f0...). The
   #    resume check in arch/x86/power/hibernate.c needs the whole map to be
-  #    identical. Since 2026-11-02 the low address has held on 7 of 8
-  #    boots (0x642b8018 throughout 7.3.1), for no cause found: not the
-  #    BIOS, bootloader, kernel, initrd or USB devices. It can revert on any
-  #    boot.
+  #    identical. The low address held through 7.3.1 (0x642b8018), for no
+  #    cause found: not the BIOS, bootloader, kernel, initrd or USB devices.
+  #    From 2026-11-10 it was mostly high, and different from one boot to
+  #    the next: only 2 of 17 consecutive pairs up to 2026-12-04 matched.
+  #    The first boot on BIOS 04.02 (2026-12-08) had it low again, at
+  #    0x642b2018; whether it holds there is not known yet.
   #    https://community.frame.work/t/fw16-hibernation-fails-to-resume-firmware-presenting-different-memory-map-every-boot/83015
   #
   # 2. Wi-Fi driver (fixed in 7.3.2 by "wifi: mt76: mt7925: fix reset panic
