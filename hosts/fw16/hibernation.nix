@@ -3,10 +3,10 @@
   # from `btrfs inspect-internal map-swapfile -r /swap/swapfile` and changes
   # if the swap file is recreated.
   #
-  # KNOWN ISSUES (last checked 2026-11-28 on Linux 7.3.6, BIOS 04.01; to
-  # retest on BIOS 04.02):
+  # KNOWN ISSUES (last checked 2026-12-08 on Linux 7.3.7, BIOS 04.02):
   # resume works only when the memory map matches (1); the hang (2) is
-  # fixed. On 7.3.6 one resume succeeded and the next was refused for (1).
+  # fixed. On 7.3.6 one resume succeeded and the next was refused for (1);
+  # on 04.02 the first try was refused for (1).
   #
   # 1. Memory map. The kernel refuses the image with "Hibernate inconsistent
   #    memory map detected!" and cold boots, losing the session, whenever
@@ -14,14 +14,14 @@
   #    boot. The EFI stub asks the firmware to allocate the log (as ACPI
   #    reclaim memory, so it shows in the memory map) before it loads the
   #    initrd, and the firmware's choice varies: either just below the
-  #    initrd (0x642...) or higher up (0x69ef... to 0x69f0...). The
+  #    initrd (0x642...) or higher up (0x69eb... to 0x69f0...). The
   #    resume check in arch/x86/power/hibernate.c needs the whole map to be
   #    identical. The low address held through 7.3.1 (0x642b8018), for no
   #    cause found: not the BIOS, bootloader, kernel, initrd or USB devices.
   #    From 2026-11-10 it was mostly high, and different from one boot to
   #    the next: only 2 of 17 consecutive pairs up to 2026-12-04 matched.
-  #    The first boot on BIOS 04.02 (2026-12-08) had it low again, at
-  #    0x642b2018; whether it holds there is not known yet.
+  #    BIOS 04.02 (2026-12-08) did not fix it: the log was at 0x642b2018
+  #    when hibernating and 0x69eb5018, a new high address, on resuming.
   #    https://community.frame.work/t/fw16-hibernation-fails-to-resume-firmware-presenting-different-memory-map-every-boot/83015
   #
   # 2. Wi-Fi driver (fixed in 7.3.2 by "wifi: mt76: mt7925: fix reset panic
