@@ -1,0 +1,13 @@
+fw16: switch to 2ba3e39
+
+<<< /nix/store/yf246xpni8j4n6vklcm5zj9hc3c6yghj-nixos-system-fw16-27.05.20261201.c555305
+>>> /nix/store/5ky1k5nvq0mciddy48l1cvgw80vcrq36-nixos-system-fw16-27.05.20261201.c555305
+
+PATHS: 2313 -> 2313 (+8, -8)
+SIZE: 21.3 GiB -> 21.3 GiB (+440 bytes)
+
+Host: fw16
+From: 960b82b
+Activation: switch
+Generation: /nix/store/5ky1k5nvq0mciddy48l1cvgw80vcrq36-nixos-system-fw16-27.05.20261201.c555305
+Rebuilt-at: 2026-12-07T21:20:40+07:00
