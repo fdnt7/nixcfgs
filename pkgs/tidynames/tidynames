@@ -1,0 +1,190 @@
+#!/usr/bin/env bash
+# tidynames - recursively clean up file and directory names.
+#
+#   1. Replaces awkward characters (spaces -> _, & -> n, see sanitise below).
+#   2. In each directory, zero-pads leading numbers to a common width so that
+#      plain lexicographic order matches numeric order (1, 2, 10 -> 01, 02, 10).
+#
+# Usage: tidynames [-n] [-f] [DIR...]  (default DIR is the current directory)
+#        tidynames -s NAME...
+#   -n  dry run: print what would be renamed, change nothing
+#   -f  also work inside git repositories
+#   -s  print each NAME as it would be renamed, one per line, touching no
+#       files: for programs that name what they write the same way. Only
+#       step 1 applies, as padding depends on a directory's other entries.
+#       The names printed hold no newline (control characters are replaced).
+#
+# Without -f it refuses to start in a directory that is inside a git
+# repository, and skips (does not rename or enter) any repository it meets.
+#
+# Hidden entries (dotfiles, .git, ...) are neither renamed nor descended into.
+# Symlinks are renamed but not followed. The DIR arguments themselves are kept.
+# A rename whose target already exists is skipped with a warning.
+
+set -u
+shopt -s nullglob extglob
+
+dry_run=0
+force=0
+names_only=0
+renamed=0
+skipped=0
+repos=0
+
+# Brackets mark a group boundary and become "__".
+brackets='[][(){}<>]'
+# Other characters replaced by "_" (besides whitespace and control characters).
+bad='[|\\:;,?*!$#]'
+
+# sanitise NAME -> result in $REPLY
+#
+# Two levels of separator: "_" between words, "__" between groups. Brackets
+# and " - " are group boundaries: "A a (B b) C" -> "A_a__B_b__C",
+# "A - B c" -> "A__B_c". So a "-" in the result was a hyphen in the original.
+#
+# Replaced characters first become a marker that cannot be in the name at
+# that point: "/" for a word separator, \x01 for a group separator (control
+# characters have already been replaced by then). The tidying below therefore
+# only ever touches separators this script introduced. Underscores already in
+# the name (__init__.py, _redirects, a__b) are kept.
+sanitise() {
+    local s=$1 w=/ g=$'\x01'
+    local sep="[$w$g]"
+    s=${s//&/n}
+    s=${s//[\'\"\`]/}                    # quotes: drop
+    s=${s//[[:space:][:cntrl:]]/$w}
+    s=${s//$bad/$w}
+    s=${s//$brackets/$g}
+    s=${s//+(.)$w/$w}                    # "1. Name" -> "1_Name"
+    s=${s//+(.)$g/$g}
+    s=${s//*($sep)$g*($sep)/$g}          # a run with a bracket is one group mark
+    s=${s//+($w)/$w}                     # collapse runs of word separators
+    s=${s//$sep-$sep/$g}                 # "a - b" -> "a__b"
+    s=${s//$sep+$sep/+}                  # "a + b" -> "a+b"
+    s=${s//$sep./.}                      # "name .ext" -> "name.ext"
+    s=${s##+([-$w$g])}                   # no leading - or new separator
+    s=${s%%+($sep)}                      # no trailing new separator
+    s=${s//__$g/__}                      # existing __ already marks the group
+    s=${s//${g}__/__}
+    s=${s//_$g/$g}                       # a single existing _ is widened to __
+    s=${s//${g}_/$g}
+    s=${s//${w}_/_}                      # merge into an adjacent existing _
+    s=${s//_$w/_}
+    s=${s//$w/_}
+    s=${s//$g/__}
+    # Never produce an empty name or accidentally create a hidden file.
+    [[ -z $s || $s == .* ]] && s="_$s"
+    REPLY=$s
+}
+
+# in_git_repo DIR: true if DIR is, or is inside, a git working tree.
+in_git_repo() {
+    local d
+    d=$(cd -- "$1" && pwd -P) || return 1
+    while :; do
+        [[ -e $d/.git ]] && return 0
+        [[ -z $d || $d == / ]] && return 1
+        d=${d%/*}
+    done
+}
+
+# is_repo_root PATH: true if PATH is a real directory holding a .git entry.
+is_repo_root() {
+    [[ ! -L $1 && -e $1/.git ]]
+}
+
+process_dir() {
+    local dir=$1 entry name i width=0
+    local -a entries=() names=()
+
+    # Children first, so the paths we hold stay valid while renaming.
+    for entry in "$dir"/*/; do
+        entry=${entry%/}
+        [[ -L $entry ]] && continue
+        if (( ! force )) && is_repo_root "$entry"; then
+            printf 'SKIP (git repo, use -f to include): %q\n' "$entry" >&2
+            repos=$((repos + 1))
+            continue
+        fi
+        process_dir "$entry"
+    done
+
+    for entry in "$dir"/*; do
+        # A skipped repository keeps its own name too.
+        if (( ! force )) && is_repo_root "$entry"; then
+            continue
+        fi
+        sanitise "${entry##*/}"
+        entries+=("$entry")
+        names+=("$REPLY")
+        if [[ $REPLY =~ ^[0-9]+ ]] && (( ${#BASH_REMATCH[0]} > width )); then
+            width=${#BASH_REMATCH[0]}
+        fi
+    done
+
+    for i in "${!entries[@]}"; do
+        entry=${entries[i]}
+        name=${names[i]}
+        if [[ $name =~ ^[0-9]+ ]]; then
+            local digits=${BASH_REMATCH[0]} rest=${name:${#BASH_REMATCH[0]}}
+            while (( ${#digits} < width )); do digits=0$digits; done
+            name=$digits$rest
+        fi
+
+        [[ $name == "${entry##*/}" ]] && continue
+
+        if [[ -e $dir/$name || -L $dir/$name ]]; then
+            printf 'SKIP (target exists): %q -> %q\n' "$entry" "$name" >&2
+            skipped=$((skipped + 1))
+            continue
+        fi
+
+        printf '%q -> %q\n' "$entry" "$name"
+        renamed=$((renamed + 1))
+        if (( ! dry_run )); then
+            mv -- "$entry" "$dir/$name"
+        fi
+    done
+}
+
+while getopts ':nfsh' opt; do
+    case $opt in
+        n) dry_run=1 ;;
+        f) force=1 ;;
+        s) names_only=1 ;;
+        h) sed -n '2,/^$/s/^# \{0,1\}//p' "$0"; exit 0 ;;
+        *) echo "usage: ${0##*/} [-n] [-f] [DIR...] | ${0##*/} -s NAME..." >&2; exit 2 ;;
+    esac
+done
+shift $((OPTIND - 1))
+
+if (( names_only )); then
+    for name in "$@"; do
+        sanitise "$name"
+        printf '%s\n' "$REPLY"
+    done
+    exit 0
+fi
+(( $# )) || set -- .
+
+# Check every argument before touching anything.
+for root in "$@"; do
+    if [[ ! -d $root ]]; then
+        echo "${0##*/}: not a directory: $root" >&2
+        exit 1
+    fi
+    if (( ! force )) && in_git_repo "$root"; then
+        echo "${0##*/}: $root is inside a git repository; use -f to rename there anyway" >&2
+        exit 1
+    fi
+done
+
+for root in "$@"; do
+    process_dir "${root%/}"
+done
+
+if (( dry_run )); then
+    echo "dry run: $renamed would be renamed, $skipped skipped, $repos git repos left alone"
+else
+    echo "$renamed renamed, $skipped skipped, $repos git repos left alone"
+fi
