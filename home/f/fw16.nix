@@ -29,9 +29,20 @@
   home.sessionVariables.CUDA_CACHE_PATH = "${config.xdg.cacheHome}/nv";
 
   wayland.windowManager.niri.extraConfig = ''
-    // The built-in 2560x1600 panel.
+    // The built-in 2560x1600 panel. Its variable refresh comes through the
+    // iGPU's adaptive sync; on demand, so only the windows below turn it on
+    // and the desktop keeps a fixed 165 Hz.
     output "eDP-1" {
         scale 1.25
+        variable-refresh-rate on-demand=true
+    }
+
+    // Games rarely hold 165 fps; with a fixed refresh their frames land
+    // unevenly. Steam games are "steam_app_<id>".
+    window-rule {
+        match app-id=r#"^com\.mojang\.minecraft$"#
+        match app-id=r#"^steam_app_\d+$"#
+        variable-refresh-rate true
     }
 
     // Render on the AMD iGPU, which drives the panel. Left to itself niri
