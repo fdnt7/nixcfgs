@@ -52,6 +52,17 @@ sanitise() {
     local sep="[$w$g]"
     s=${s//&/n}
     s=${s//[\'\"\`]/}                    # quotes: drop
+    # Unicode spaces as UTF-8 bytes: [[:space:]] misses them when the locale
+    # is C or bash finds no locale data. They also match as one character in
+    # a UTF-8 locale.
+    local u                              # U+00A0, 2000-200A, 202F, 205F, 3000
+    for u in $'\xc2\xa0' \
+             $'\xe2\x80\x80' $'\xe2\x80\x81' $'\xe2\x80\x82' $'\xe2\x80\x83' \
+             $'\xe2\x80\x84' $'\xe2\x80\x85' $'\xe2\x80\x86' $'\xe2\x80\x87' \
+             $'\xe2\x80\x88' $'\xe2\x80\x89' $'\xe2\x80\x8a' $'\xe2\x80\xaf' \
+             $'\xe2\x81\x9f' $'\xe3\x80\x80'; do
+        s=${s//"$u"/$w}
+    done
     s=${s//[[:space:][:cntrl:]]/$w}
     s=${s//$bad/$w}
     s=${s//$brackets/$g}
