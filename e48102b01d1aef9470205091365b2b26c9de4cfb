@@ -1,0 +1,13 @@
+fw12: switch to e48102b
+
+<<< /nix/store/yw8189pyr4csamw08grydc3j6l2rnv4n-nixos-system-fw12-27.05.20261201.c555305
+>>> /nix/store/zmrka7ifmf8b1xvffr0vj06h43i73x0s-nixos-system-fw12-27.05.20261201.c555305
+
+PATHS: 2450 -> 2450 (+13, -13)
+SIZE: 18.7 GiB -> 18.7 GiB (+600 bytes)
+
+Host: fw12
+From: a917892
+Activation: switch
+Generation: /nix/store/zmrka7ifmf8b1xvffr0vj06h43i73x0s-nixos-system-fw12-27.05.20261201.c555305
+Rebuilt-at: 2026-12-08T11:17:23+07:00
