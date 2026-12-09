@@ -1,0 +1,7 @@
+fw16: 2b7d134 builds what's running; nothing to activate
+
+Host: fw16
+From: 0bd3e1f
+Activation: none
+Generation: /nix/store/w3r3c92rc9nx5apiabmb20d2xkwr6npv-nixos-system-fw16-27.05.20261206.f13cc22
+Rebuilt-at: 2026-12-10T04:31:38+07:00
