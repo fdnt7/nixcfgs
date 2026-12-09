@@ -1,0 +1,15 @@
+fw16: switch to 4584b20
+
+<<< /nix/store/a7prc0hc0iy1lzwd2m3al69igs7jp0sq-nixos-system-fw16-27.05.20261206.f13cc22
+>>> /nix/store/088np3nlfglggzh36ziw1vndnqcfdqmf-nixos-system-fw16-27.05.20261206.f13cc22
+
+PATHS: 2324 -> 2324 (+13, -13)
+SIZE: 21.3 GiB -> 21.3 GiB (+104 KiB)
+
+NOTE: 1 hidden (--full to show)
+
+Host: fw16
+From: e392c5e
+Activation: switch
+Generation: /nix/store/088np3nlfglggzh36ziw1vndnqcfdqmf-nixos-system-fw16-27.05.20261206.f13cc22
+Rebuilt-at: 2026-12-10T03:32:10+07:00
