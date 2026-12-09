@@ -1,0 +1,60 @@
+fw16: boot to 133f2fc
+
+<<< /nix/store/msj44a7xi2lbkw9d35q98lp5zfzig92z-nixos-system-fw16-27.05.20261201.c555305
+>>> /nix/store/y4vv28m7y1y6k3l1h0khc79bpfmzkg11-nixos-system-fw16-27.05.20261206.f13cc22
+
+CHANGED (37)
+[U.] breeze                             6.8.3, 6.8.3-fish-completions -> 6.8.4, 6.8.4-fish-completions
+[U.] claude-code                        2.1.332, 2.1.332-fish-completions -> 2.1.336, 2.1.336-fish-completions, +22.5 MiB
+[U.] docker                             29.9.3, 29.9.3-man -> 29.10.1, 29.10.1-man, +189 KiB
+[U.] docker-containerd                  29.9.3 -> 29.10.1
+[U.] docker-runc                        29.9.3 -> 29.10.1
+[U.] docker-tini                        29.9.3 -> 29.10.1
+[U.] initrd-linux                       7.3.7 -> 7.3.8, +420 KiB
+[U.] kactivitymanagerd                  6.8.3 -> 6.8.4
+[U.] kdecoration                        6.8.3 -> 6.8.4
+[U.] libcloudproviders                  0.4.1 -> 0.4.2
+[U.] libslirp                           4.9.7 -> 4.9.8
+[U.] linux                              7.3.7, 7.3.7-modules ×2 -> 7.3.8, 7.3.8-modules ×2, +88.9 KiB
+[U.] matio                              1.5.30 -> 1.6.0, -21.3 KiB
+[U.] moby                               29.9.3 -> 29.10.1, +1.75 MiB
+[U*] neovim                             0.12.6 ×2, 0.12.6-fish-completions, 0.12.6_fish-completions -> 0.12.7 ×2, 0.12.7-fish-completions, 0.12.7_fish-completions
+[U.] neovim-unwrapped                   0.12.6 -> 0.12.7
+[U.] nixos-system-fw16                  27.05.20261201.c555305 -> 27.05.20261206.f13cc22
+[U.] noto-fonts                         2026.11.01, 2026.11.01-fish-completions -> 2026.12.01, 2026.12.01-fish-completions
+[U.] nvidia-open                        620.73.04-7.3.7 -> 620.73.04-7.3.8
+[U.] plasma-activities                  6.8.3 -> 6.8.4
+[U.] plasma-activities-stats            6.8.3 -> 6.8.4
+[U.] prismlauncher                      11.1.1, 11.1.1-fish-completions -> 12.0.0, 12.0.0-fish-completions
+[U.] prismlauncher-unwrapped            11.1.1 -> 12.0.0, -870 KiB
+[U.] rootlesskit                        2.3.6 -> 3.4.0, +7.36 MiB
+[U.] slirp4netns                        1.3.7 -> 1.3.8
+[U*] tailscale                          1.104.7 -> 1.106.3, +769 KiB
+[U.] tree-sitter-c-neovim               0.12.6 -> 0.12.7
+[U.] tree-sitter-lua-neovim             0.12.6 -> 0.12.7
+[U.] tree-sitter-markdown-neovim        0.12.6 -> 0.12.7
+[U.] tree-sitter-markdown_inline-neovim 0.12.6 -> 0.12.7
+[U.] tree-sitter-query-neovim           0.12.6 -> 0.12.7
+[U.] tree-sitter-vim-neovim             0.12.6 -> 0.12.7
+[U.] tree-sitter-vimdoc-neovim          0.12.6 -> 0.12.7
+[U.] unifont                            18.0.01, 18.0.01-bin, 18.0.01-man -> 18.0.02, 18.0.02-bin, 18.0.02-man, +824 KiB
+[U.] zed-editor                         1.30.2 -> 1.31.0, +4.97 MiB
+[U.] zed-editor-wrapped                 1.30.2, 1.30.2-fish-completions -> 1.31.0, 1.31.0-fish-completions
+[U.] zoxide                             0.10.0, 0.10.0-fish-completions -> 0.11.0, 0.11.0-fish-completions, +49.7 KiB
+
+ADDED (1)
+[A.] qmk-udev-rules                     0.1.23, +19.3 KiB
+
+PATHS: 2320 -> 2322 (+192, -190)
+SIZE: 21.3 GiB -> 21.3 GiB (+39.0 MiB)
+
+NOTE: 5 hidden (--full to show)
+
+Host: fw16
+From: 6ebcec2
+Activation: boot
+Activation-reason: kernel changed
+Activation-reason: initrd changed
+Activation-reason: kernel-modules changed
+Generation: /nix/store/y4vv28m7y1y6k3l1h0khc79bpfmzkg11-nixos-system-fw16-27.05.20261206.f13cc22
+Rebuilt-at: 2026-12-09T18:07:50+07:00
