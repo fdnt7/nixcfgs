@@ -17,11 +17,13 @@
 # reconnecting, and PipeWire then adopts it over the restored level (seen
 # 2026-12-09; not every time). So the XM6's first report after a connect
 # (or within 10 s) is checked: if it is louder than the synced level, it is
-# lowered back and a notification says so; if quieter, it is raised back
-# silently. PipeWire only sends the volume to the headphones when playback
+# lowered at once and a notification says so; if quieter, it is raised in
+# even dB steps over 3 s, so a stream that is already playing does not jump
+# up. PipeWire only sends the volume to the headphones when playback
 # starts, ~180 ms before the first sound, so with playback paused the
-# corrected level is what gets used. Apps that keep a stream open while
-# switching (games) can still hear the old level briefly.
+# corrected level is what gets used. This can't be made atomic: apps that
+# keep a stream open while switching (games) may still hear the old level
+# briefly, though six test reconnects never did.
 #
 # Hooks into WirePlumber 0.5's route restore (device/apply-route-props,
 # device/apply-routes); check it still works after WirePlumber updates.
@@ -146,6 +148,40 @@
       local bt_reconnecting = false
       local bt_connects = 0
 
+      -- raising the XM6 back up after a quieter report, in even dB steps
+      local RAMP_STEPS = 15
+      local RAMP_STEP_MS = 200
+      local ramp = nil
+      local ramps = 0
+
+      local function bound (device)
+        return (device:get_active_features () & Feature.Proxy.BOUND) ~= 0
+      end
+
+      local function start_ramp (device, r, from, to)
+        local _, n = route_volume (r)
+        from = math.max (from, to * 1e-3)
+        ramps = ramps + 1
+        local this_ramp = ramps
+        ramp = { step = 0, last = from }
+        Core.timeout_add (RAMP_STEP_MS, function ()
+          if not ramp or ramps ~= this_ramp or not bound (device) then
+            return false
+          end
+          ramp.step = ramp.step + 1
+          local f = ramp.step / RAMP_STEPS
+          local v = ramp.step >= RAMP_STEPS and to or
+              math.exp (math.log (from) + f * (math.log (to) - math.log (from)))
+          ramp.last = v
+          set_route_volume (device, r, v, n)
+          if ramp.step >= RAMP_STEPS then
+            ramp = nil
+            return false
+          end
+          return true
+        end)
+      end
+
       local devices_om = nil
       local function devices ()
         devices_om = devices_om or Plugin.find ("standard-event-source")
@@ -175,7 +211,21 @@
           local r = k and output_route (device, k)
           local v = r and route_volume (r)
           -- in sync already, including the echo of our own change
-          if not v or (level and in_sync (k, v)) then
+          if not v then
+            return
+          end
+
+          -- a ramp step coming back from the XM6; anything else stops the
+          -- ramp and counts as a change of its own
+          if k == "bt" and ramp then
+            if math.abs (avrcp (v) - avrcp (ramp.last)) < 1 then
+              return
+            end
+            log:info ("ramp stopped by another change")
+            ramp = nil
+          end
+
+          if level and in_sync (k, v) then
             return
           end
 
@@ -184,13 +234,16 @@
           if k == "bt" and bt_reconnecting then
             bt_reconnecting = false
             local t = target (k)
-            local _, n = route_volume (r)
-            log:info (string.format ("XM6 reported %.4f, back to %.4f", v, t))
-            set_route_volume (device, r, t, n)
             if v > t then
+              local _, n = route_volume (r)
+              log:info (string.format ("XM6 reported %.4f, lowered to %.4f", v, t))
+              set_route_volume (device, r, t, n)
               notify ("WH-1000XM6 volume lowered",
                   string.format ("It reconnected at %d %%, louder than wired; set back to %d %%.",
                       percent (v), percent (t)))
+            else
+              log:info (string.format ("XM6 reported %.4f, ramping to %.4f", v, t))
+              start_ramp (device, r, v, t)
             end
             return
           end
