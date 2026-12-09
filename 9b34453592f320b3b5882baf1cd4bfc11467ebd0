@@ -1,0 +1,7 @@
+fw16: 9b34453 builds what's running; nothing to activate
+
+Host: fw16
+From: 133f2fc
+Activation: none
+Generation: /nix/store/y4vv28m7y1y6k3l1h0khc79bpfmzkg11-nixos-system-fw16-27.05.20261206.f13cc22
+Rebuilt-at: 2026-12-09T18:14:45+07:00
