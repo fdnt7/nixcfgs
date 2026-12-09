@@ -25,6 +25,7 @@
     ./compute.nix
     ./filesystems.nix
     ./graphics.nix
+    ./headphones.nix
     ./hibernation.nix
     ./power.nix
     ./ssh.nix
