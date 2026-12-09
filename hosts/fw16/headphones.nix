@@ -17,9 +17,10 @@
 # reconnecting, and PipeWire then adopts it over the restored level (seen
 # 2026-12-09; not every time). So the XM6's first report after a connect
 # (or within 10 s) is checked: if it is louder than the synced level, it is
-# lowered at once and a notification says so; if quieter, it is raised in
-# even dB steps over 3 s, so a stream that is already playing does not jump
-# up. PipeWire only sends the volume to the headphones when playback
+# lowered at once and a notification says so; if quieter and a stream is
+# playing, it is raised in even dB steps over 3 s so the sound does not
+# jump up (with nothing playing it is set at once). PipeWire only sends the
+# volume to the headphones when playback
 # starts, ~180 ms before the first sound, so with playback paused the
 # corrected level is what gets used. This can't be made atomic: apps that
 # keep a stream open while switching (games) may still hear the old level
@@ -189,6 +190,18 @@
         return devices_om
       end
 
+      local nodes_om = nil
+      -- whether a stream is playing through the device's output right now
+      local function playing (device)
+        nodes_om = nodes_om or Plugin.find ("standard-event-source")
+            :call ("get-object-manager", "node")
+        local node = nodes_om:lookup {
+          Constraint { "device.id", "=", tostring (device ["bound-id"]) },
+          Constraint { "media.class", "=", "Audio/Sink" },
+        }
+        return node ~= nil and node ["state"] == "running"
+      end
+
       -- a volume change on one route: remember it, move the other along
       SimpleEventHook {
         name = "custom/xm6-volume-sync/follow",
@@ -241,9 +254,15 @@
               notify ("WH-1000XM6 volume lowered",
                   string.format ("It reconnected at %d %%, louder than wired; set back to %d %%.",
                       percent (v), percent (t)))
-            else
+            elseif playing (device) then
               log:info (string.format ("XM6 reported %.4f, ramping to %.4f", v, t))
               start_ramp (device, r, v, t)
+            else
+              -- nothing plays, so nothing reaches the headphones until
+              -- playback starts; no need to ramp
+              local _, n = route_volume (r)
+              log:info (string.format ("XM6 reported %.4f, idle, set to %.4f", v, t))
+              set_route_volume (device, r, t, n)
             end
             return
           end
