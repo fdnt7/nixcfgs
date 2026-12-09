@@ -78,11 +78,12 @@
       end
 
       -- v is what k should be at the current level; Bluetooth is only as
-      -- precise as the XM6's own steps, which it echoes back rounded
+      -- precise as the XM6's own steps (~30, so ~4.2 AVRCP steps each),
+      -- and it reports volumes back rounded to them (95 came back as 93)
       local function in_sync (k, v)
         local t = target (k)
         if k == "bt" then
-          return math.abs (avrcp (v) - avrcp (t)) < 1
+          return math.abs (avrcp (v) - avrcp (t)) < 2.5
         end
         return math.abs (v - t) <= 1e-4 * math.max (v, t) + 1e-9
       end
@@ -231,7 +232,7 @@
           -- a ramp step coming back from the XM6; anything else stops the
           -- ramp and counts as a change of its own
           if k == "bt" and ramp then
-            if math.abs (avrcp (v) - avrcp (ramp.last)) < 1 then
+            if math.abs (avrcp (v) - avrcp (ramp.last)) < 2.5 then
               return
             end
             log:info ("ramp stopped by another change")
