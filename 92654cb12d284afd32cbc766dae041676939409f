@@ -1,0 +1,13 @@
+fw16: switch to 92654cb
+
+<<< /nix/store/qp9szy0crbrkkdpfsv6j15ysvgvl3nji-nixos-system-fw16-27.05.20261206.f13cc22
+>>> /nix/store/dxga9mb23dg1hzk7x1hcf1m20x73wmrh-nixos-system-fw16-27.05.20261206.f13cc22
+
+PATHS: 2324 -> 2324 (+8, -8)
+SIZE: 21.3 GiB -> 21.3 GiB (+40 bytes)
+
+Host: fw16
+From: 8d328ec
+Activation: switch
+Generation: /nix/store/dxga9mb23dg1hzk7x1hcf1m20x73wmrh-nixos-system-fw16-27.05.20261206.f13cc22
+Rebuilt-at: 2026-12-11T00:16:26+07:00
