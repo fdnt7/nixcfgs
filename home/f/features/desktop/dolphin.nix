@@ -23,4 +23,9 @@
     pkgs.kdePackages.kdegraphics-thumbnailers
     pkgs.kdePackages.kimageformats
   ];
+
+  # Folders open here. Kitty, Zed, Yazi and Zathura's comic reader all
+  # claim them too, and without a declared default "open in folder" landed
+  # in a terminal or the editor. Dolphin's entry claims folders only.
+  xdg.mimeApps.defaultApplicationPackages = [ pkgs.kdePackages.dolphin ];
 }
