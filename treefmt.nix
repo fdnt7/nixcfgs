@@ -14,6 +14,8 @@
   ];
 
   programs = {
+    # The README's footnote, which mdformat would escape without it
+    mdformat.plugins = ps: [ ps.mdformat-footnote ];
     oxfmt = {
       enable = true;
       includes = [ "*.jsonc" ];

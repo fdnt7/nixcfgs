@@ -2,6 +2,7 @@
 
 [![Built with Nix](https://img.shields.io/static/v1?logo=nixos&logoColor=white&label=&message=Built%20with%20Nix&color=41439a)](https://builtwithnix.org)
 ![License](https://img.shields.io/github/license/fdnt7/nixcfgs)
+[![AI:W WRITE](https://img.shields.io/badge/AI-WRITE-grey?style=flat&logoSize=auto&labelColor=13171f)](https://0rwx.com)[^ai]
 
 My NixOS configurations.
 
@@ -57,3 +58,8 @@ Before installation, this file must be present:
   heavily inspired the structure of my own configuration.
 - [@NotAShelf](https://github.com/notashelf)'s guide on
   [Full Disk Encryption and Impermanence on NixOS](https://notashelf.dev/posts/impermanence).
+
+[^ai]: Commits disclose AI use from
+    [`e519a91`](https://github.com/fdnt7/nixcfgs/commit/e519a91) on, by
+    [ai-disclosure](https://github.com/fdnt7/devshell#ai-disclosure); earlier
+    ones don't say.
