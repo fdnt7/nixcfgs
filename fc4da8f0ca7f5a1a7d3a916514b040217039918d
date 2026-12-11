@@ -1,0 +1,16 @@
+fw16: switch to fc4da8f
+
+<<< /nix/store/0pfzdasd0ysma7kq59aj324clyc5phyz-nixos-system-fw16-27.05.20261206.f13cc22
+>>> /nix/store/hz56sxi6vvmkd8vn87w1ywp1nc54ngn9-nixos-system-fw16-27.05.20261206.f13cc22
+
+CHANGED (1)
+[U.] claude-desktop 18.57950.1, <unchanged> -> 19.9903.0, <unchanged>, +4.37 MiB
+
+PATHS: 2324 -> 2324 (+17, -17)
+SIZE: 21.3 GiB -> 21.3 GiB (+4.37 MiB)
+
+Host: fw16
+From: aca4c0a
+Activation: switch
+Generation: /nix/store/hz56sxi6vvmkd8vn87w1ywp1nc54ngn9-nixos-system-fw16-27.05.20261206.f13cc22
+Rebuilt-at: 2026-12-11T11:36:24+07:00
