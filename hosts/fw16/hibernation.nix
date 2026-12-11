@@ -3,10 +3,13 @@
   # from `btrfs inspect-internal map-swapfile -r /swap/swapfile` and changes
   # if the swap file is recreated.
   #
-  # KNOWN ISSUES (last checked 2026-12-08 on Linux 7.3.7, BIOS 04.02):
+  # KNOWN ISSUES (last checked 2026-12-12 on Linux 7.3.8, BIOS 04.02):
   # resume works only when the memory map matches (1); the hang (2) is
   # fixed. On 7.3.6 one resume succeeded and the next was refused for (1);
-  # on 04.02 the first try was refused for (1).
+  # on 04.02 the first try was refused for (1). On 7.3.8 one resume
+  # succeeded (2026-12-12, log at 0x69eb6018), but the log still moves
+  # every boot (0x69eba018, 0x64245018, 0x69eb6018 on the last three), so
+  # that was a lucky match, not a fix.
   #
   # 1. Memory map. The kernel refuses the image with "Hibernate inconsistent
   #    memory map detected!" and cold boots, losing the session, whenever
