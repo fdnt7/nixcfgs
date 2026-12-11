@@ -1,0 +1,38 @@
+fw16: boot to 69cb7d8
+
+<<< /nix/store/hz56sxi6vvmkd8vn87w1ywp1nc54ngn9-nixos-system-fw16-27.05.20261206.f13cc22
+>>> /nix/store/q45g0xg86xilafdx8kyffx58fcr6lsg8-nixos-system-fw16-27.05.20261209.a349d4b
+
+CHANGED (18)
+[U.] claude-code         2.1.336, 2.1.336-fish-completions -> 2.1.337, 2.1.337-fish-completions, +2.28 MiB
+[U.] docker-compose      5.8.0 -> 5.8.1, -576 KiB
+[U.] fastfetch           2.71.0, 2.71.0-fish-completions, 2.71.0-man -> 2.72.0, 2.72.0-fish-completions, 2.72.0-man
+[U.] fastfetch-unwrapped 2.71.0, 2.71.0-man -> 2.72.0, 2.72.0-man, +8.14 KiB
+[U.] mesa                26.3.1 ×2 -> 26.3.2 ×2, +83.5 KiB
+[U.] nixos-system-fw16   27.05.20261206.f13cc22 -> 27.05.20261209.a349d4b
+[U.] nss                 3.133, <unchanged> -> 3.134, <unchanged>
+[U.] ntfs3g              2026.9.28 -> 2026.11.30
+[U.] nvidia-open         620.73.04-7.3.8 -> 620.85.02-7.3.8, +12.9 KiB
+[U*] nvidia-settings     620.73.04, 620.73.04_fish-completions -> 620.85.02, 620.85.02_fish-completions
+[U*] nvidia-x11          620.73.04, 620.73.04-bin, 620.73.04-firmware, 620.73.04_fish-completions, 620.73.04-lib32 -> 620.85.02, 620.85.02-bin, 620.85.02-firmware, 620.85.02_fish-completions, 620.85.02-lib32, +2.79 MiB
+[U*] redis               8.10.3 -> 8.12.1, +898 KiB
+[U.] resvg               0.50.0 -> 0.51.0, +1.34 MiB
+[C.] source              -3.04 MiB
+[U*] tailscale           1.106.3 -> 1.106.4
+[U.] tomlplusplus        3.4.0 -> 3.5.1, +49.6 KiB
+[U.] vips                8.18.8 -> 8.19.0, +130 KiB
+[U*] wireplumber         0.5.19, 0.5.19-doc, 0.5.19_fish-completions -> 0.5.20, 0.5.20-doc, 0.5.20_fish-completions, +21.7 KiB
+
+PATHS: 2324 -> 2324 (+164, -164)
+SIZE: 21.3 GiB -> 21.3 GiB (+3.69 MiB)
+
+NOTE: 3 hidden (--full to show)
+
+Host: fw16
+From: fc4da8f
+Activation: boot
+Activation-reason: initrd changed
+Activation-reason: kernel-modules changed
+Activation-reason: firmware changed
+Generation: /nix/store/q45g0xg86xilafdx8kyffx58fcr6lsg8-nixos-system-fw16-27.05.20261209.a349d4b
+Rebuilt-at: 2026-12-11T22:45:10+07:00
