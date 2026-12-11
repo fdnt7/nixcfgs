@@ -1,0 +1,107 @@
+fw12: boot to fc4da8f
+
+<<< /nix/store/zmrka7ifmf8b1xvffr0vj06h43i73x0s-nixos-system-fw12-27.05.20261201.c555305
+>>> /nix/store/bmcslvapsb218m1y4zjdiwaq4116c3fd-nixos-system-fw12-27.05.20261206.f13cc22
+
+CHANGED (87)
+[U*] age                                1.3.2, 1.3.2_fish-completions -> 1.4.0, 1.4.0_fish-completions, +36.3 KiB
+[U*] aurorae                            6.8.3 -> 6.8.4
+[U*] bluedevil                          6.8.3 -> 6.8.4, +16.7 KiB
+[U*] breeze                             6.8.3, 6.8.3-qt5 -> 6.8.4, 6.8.4-qt5
+[U*] breeze-gtk                         6.8.3 -> 6.8.4
+[U.] claude-code                        2.1.332, 2.1.332-fish-completions -> 2.1.336, 2.1.336-fish-completions, +22.5 MiB
+[U.] claude-desktop                     18.35363.2, <unchanged> -> 19.9903.0, <unchanged>, +32.4 MiB
+[U*] discover                           6.8.3 -> 6.8.4, +16.4 KiB
+[U.] docker                             29.9.3, 29.9.3-man -> 29.10.1, 29.10.1-man, +189 KiB
+[U.] docker-containerd                  29.9.3 -> 29.10.1
+[U.] docker-runc                        29.9.3 -> 29.10.1
+[U.] docker-tini                        29.9.3 -> 29.10.1
+[U*] drkonqi                            6.8.3 -> 6.8.4
+[U.] initrd-linux                       7.3.7 -> 7.3.8, +55.0 KiB
+[U*] kactivitymanagerd                  6.8.3 -> 6.8.4
+[U*] kde-cli-tools                      6.8.3, 6.8.3_fish-completions -> 6.8.4, 6.8.4_fish-completions, +46.1 KiB
+[U*] kde-gtk-config                     6.8.3 -> 6.8.4
+[U.] kdecoration                        6.8.3 -> 6.8.4
+[U*] kdeplasma-addons                   6.8.3 -> 6.8.4
+[U*] kglobalacceld                      6.8.3 -> 6.8.4, +16.8 KiB
+[U*] kinfocenter                        6.8.3 -> 6.8.4, +52.7 KiB
+[U.] kirigami-addons                    1.16.1 -> 1.16.2, +103 KiB
+[U*] kmenuedit                          6.8.3 -> 6.8.4, +41.7 KiB
+[U*] knighttime                         6.8.3 -> 6.8.4
+[U.] kpipewire                          6.8.3 -> 6.8.4
+[U*] krdp                               6.8.3 -> 6.8.4
+[U*] kscreen                            6.8.3 -> 6.8.4
+[U*] kscreenlocker                      6.8.3 -> 6.8.4
+[U*] ksystemstats                       6.8.3 -> 6.8.4
+[U*] kwallet-pam                        6.8.3 -> 6.8.4
+[U.] kwayland                           6.8.3, <unchanged> -> 6.8.4, <unchanged>
+[U*] kwayland-integration               6.8.3 -> 6.8.4
+[U*] kwin                               6.8.3 -> 6.8.4, +216 KiB
+[U*] kwrited                            6.8.3 -> 6.8.4
+[U.] layer-shell-qt                     6.8.3 -> 6.8.4
+[U.] libdatachannel                     0.24.7 -> 0.25.0, +210 KiB
+[U*] libkscreen                         6.8.3 -> 6.8.4, -24.3 KiB
+[U*] libksysguard                       6.8.3 -> 6.8.4, +8.07 KiB
+[U*] libplasma                          6.8.3 -> 6.8.4
+[U.] libslirp                           4.9.7 -> 4.9.8
+[U.] linux                              7.3.7, 7.3.7-modules ×2 -> 7.3.8, 7.3.8-modules ×2, +88.9 KiB
+[U.] matio                              1.5.30 -> 1.6.0, -21.3 KiB
+[U*] milou                              6.8.3 -> 6.8.4
+[U.] moby                               29.9.3 -> 29.10.1, +1.75 MiB
+[U*] neovim                             0.12.6 ×2, 0.12.6-fish-completions, 0.12.6_fish-completions -> 0.12.7 ×2, 0.12.7-fish-completions, 0.12.7_fish-completions
+[U.] neovim-unwrapped                   0.12.6 -> 0.12.7
+[U.] nixos-system-fw12                  27.05.20261201.c555305 -> 27.05.20261206.f13cc22
+[U.] noto-fonts                         2026.11.01, 2026.11.01-fish-completions -> 2026.12.01, 2026.12.01-fish-completions
+[U*] ocean-sound-theme                  6.8.3 -> 6.8.4
+[U*] plasma-activities                  6.8.3 -> 6.8.4
+[U.] plasma-activities-stats            6.8.3 -> 6.8.4
+[U*] plasma-browser-integration         6.8.3 -> 6.8.4
+[U*] plasma-desktop                     6.8.3 -> 6.8.4, +369 KiB
+[U*] plasma-integration                 6.8.3, 6.8.3-qt5 -> 6.8.4, 6.8.4-qt5
+[U*] plasma-keyboard                    6.8.3 -> 6.8.4
+[U*] plasma-login-manager               6.8.3 -> 6.8.4
+[U.] plasma-nano                        6.8.3 -> 6.8.4, +8.12 KiB
+[U*] plasma-nm                          6.8.3 -> 6.8.4, +148 KiB
+[U*] plasma-pa                          6.8.3 -> 6.8.4, +13.7 KiB
+[U.] plasma-sdk                         6.8.3 -> 6.8.4
+[U*] plasma-systemmonitor               6.8.3 -> 6.8.4
+[U*] plasma-workspace                   6.8.3, 6.8.3-sessions -> 6.8.4, 6.8.4-sessions, +188 KiB
+[U*] plasma-workspace-wallpapers        6.8.3 -> 6.8.4
+[U.] plasma5support                     6.8.3 -> 6.8.4
+[U*] polkit-kde-agent                   1-6.8.3 -> 1-6.8.4
+[U*] powerdevil                         6.8.3 -> 6.8.4, +49.0 KiB
+[U*] qqc2-breeze-style                  6.8.3 -> 6.8.4
+[U.] rootlesskit                        2.3.6 -> 3.4.0, +7.36 MiB
+[U.] slirp4netns                        1.3.7 -> 1.3.8
+[U*] spectacle                          6.8.3, 6.8.3_fish-completions -> 6.8.4, 6.8.4_fish-completions, +51.4 KiB
+[U*] systemsettings                     6.8.3 -> 6.8.4, +22.5 KiB
+[U*] tailscale                          1.104.7 -> 1.106.3, +769 KiB
+[U.] tree-sitter-c-neovim               0.12.6 -> 0.12.7
+[U.] tree-sitter-lua-neovim             0.12.6 -> 0.12.7
+[U.] tree-sitter-markdown-neovim        0.12.6 -> 0.12.7
+[U.] tree-sitter-markdown_inline-neovim 0.12.6 -> 0.12.7
+[U.] tree-sitter-query-neovim           0.12.6 -> 0.12.7
+[U.] tree-sitter-vim-neovim             0.12.6 -> 0.12.7
+[U.] tree-sitter-vimdoc-neovim          0.12.6 -> 0.12.7
+[U.] unifont                            18.0.01 -> 18.0.02, +824 KiB
+[U*] union                              6.8.3 -> 6.8.4, +28.6 KiB
+[U*] xdg-desktop-portal-kde             6.8.3 -> 6.8.4
+[U.] zed-editor                         1.30.2 -> 1.31.0, +4.97 MiB
+[U.] zed-editor-wrapped                 1.30.2, 1.30.2-fish-completions -> 1.31.0, 1.31.0-fish-completions
+[D.] zen-beta                           1.25.1b, 1.25.1b-fish-completions -> 1.26b, 1.26b-fish-completions
+[D.] zen-beta-bin-unwrapped             1.25.1b -> 1.26b, +3.63 MiB
+[U.] zoxide                             0.10.0, 0.10.0-fish-completions -> 0.11.0, 0.11.0-fish-completions, +49.7 KiB
+
+PATHS: 2450 -> 2450 (+282, -282)
+SIZE: 18.7 GiB -> 18.8 GiB (+77.2 MiB)
+
+NOTE: 6 hidden (--full to show)
+
+Host: fw12
+From: e48102b
+Activation: boot
+Activation-reason: kernel changed
+Activation-reason: initrd changed
+Activation-reason: kernel-modules changed
+Generation: /nix/store/bmcslvapsb218m1y4zjdiwaq4116c3fd-nixos-system-fw12-27.05.20261206.f13cc22
+Rebuilt-at: 2026-12-11T12:47:38+07:00
