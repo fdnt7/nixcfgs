@@ -9,7 +9,11 @@
   # on 04.02 the first try was refused for (1). On 7.3.8 one resume
   # succeeded (2026-12-12, log at 0x69eb6018), but the log still moves
   # every boot (0x69eba018, 0x64245018, 0x69eb6018 on the last three), so
-  # that was a lucky match, not a fix.
+  # that was a lucky match, not a fix. After that resume the XM6 stayed
+  # unconnected: the Bluetooth controller came back as a new adapter
+  # (hci0 -> hci1, firmware reloaded), so BlueZ's ResumeDelay reconnect
+  # did not apply, and bluetooth-reconnect only runs at login. Left as is
+  # while resume itself is unreliable.
   #
   # 1. Memory map. The kernel refuses the image with "Hibernate inconsistent
   #    memory map detected!" and cold boots, losing the session, whenever
