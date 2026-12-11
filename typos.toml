@@ -67,3 +67,9 @@ extend-ignore-re = [
   # Ignore "color" in kitty's options: option names, first on their line
   '(?m)^(color\d+|cursor_text_color|url_color)\s',
 ]
+
+[type.md]
+extend-ignore-re = [
+  # Ignore "enroll" in sbctl's subcommand
+  '\bsbctl enroll-keys\b',
+]
