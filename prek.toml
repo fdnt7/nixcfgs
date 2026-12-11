@@ -3,7 +3,7 @@ default_stages = ["pre-commit"]
 
 [[repos]]
 repo = "https://github.com/fdnt7/devshell"
-rev = "24ac05369f92aa48c9df0aa157cc16ee1d0ee0a0"
+rev = "b71b00af64cfc405803b96c072f940ce610fdd1f"
 hooks = [
   { id = "ai-disclosure" },
   { id = "ascii-only" },
