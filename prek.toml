@@ -3,7 +3,7 @@ default_stages = ["pre-commit"]
 
 [[repos]]
 repo = "https://github.com/fdnt7/devshell"
-rev = "a7e2c2129d30d3114118f45144e3ef34590e0526"
+rev = "7823949c9488cef2c384231601c5954681fb403b"
 hooks = [
   { id = "ascii-only" },
   { id = "cog-verify" },
