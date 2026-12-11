@@ -3,12 +3,12 @@ default_stages = ["pre-commit"]
 
 [[repos]]
 repo = "https://github.com/fdnt7/devshell"
-rev = "7823949c9488cef2c384231601c5954681fb403b"
+rev = "24ac05369f92aa48c9df0aa157cc16ee1d0ee0a0"
 hooks = [
+  { id = "ai-disclosure" },
   { id = "ascii-only" },
   { id = "cog-verify" },
   { id = "commit-msg-length" },
-  { id = "no-co-authors" },
   { id = "treefmt" },
   { id = "typos" },
   { id = "typos-commit-msg" },
