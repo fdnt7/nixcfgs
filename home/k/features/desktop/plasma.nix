@@ -114,6 +114,13 @@
     # service that writes them stays off, as its switch in System Settings
     # would leave it. Plasma 6 still reads this from kded5rc.
     configFile.kded5rc."Module-browserintegrationflatpakintegrator".autoload = false;
+
+    # The on-screen keyboard, which KWin shows by itself when the screen
+    # is folded back into tablet mode. Set only in System Settings it was
+    # once found unset after a while, so it is declared here and written
+    # back at every activation. Left mutable on purpose: picking None and
+    # then Plasma Keyboard again in System Settings restarts it.
+    configFile.kwinrc.Wayland.InputMethod = "${pkgs.kdePackages.plasma-keyboard}/share/applications/org.kde.plasma.keyboard.desktop";
   };
 
   # On trial: Plasma copies its GTK settings to ~/.gtkrc-2.0 at every
