@@ -1,0 +1,7 @@
+fw16: 9c8bad6 builds what's running; nothing to activate
+
+Host: fw16
+From: 96dc018
+Activation: none
+Generation: /nix/store/56x4irm2kavcr194dfk2fqsldf4dm4ir-nixos-system-fw16-27.05.20261209.a349d4b
+Rebuilt-at: 2026-12-14T20:36:03+07:00
