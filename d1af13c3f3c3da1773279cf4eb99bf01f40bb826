@@ -1,0 +1,13 @@
+fw12: switch to d1af13c
+
+<<< /nix/store/774pcqx3dv5zls4adz1pwi718gmxdsy7-nixos-system-fw12-27.05.20261209.a349d4b
+>>> /nix/store/36wniq1nv2vfv4qhv4dmn9rg8qiglpci-nixos-system-fw12-27.05.20261209.a349d4b
+
+PATHS: 2450 -> 2450 (+7, -7)
+SIZE: 18.8 GiB -> 18.8 GiB (+256 bytes)
+
+Host: fw12
+From: 9c8bad6
+Activation: switch
+Generation: /nix/store/36wniq1nv2vfv4qhv4dmn9rg8qiglpci-nixos-system-fw12-27.05.20261209.a349d4b
+Rebuilt-at: 2026-12-14T21:18:10+07:00
