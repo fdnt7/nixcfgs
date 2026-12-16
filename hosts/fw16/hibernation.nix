@@ -3,13 +3,17 @@
   # from `btrfs inspect-internal map-swapfile -r /swap/swapfile` and changes
   # if the swap file is recreated.
   #
-  # KNOWN ISSUES (last checked 2026-12-12 on Linux 7.3.8, BIOS 04.02):
+  # KNOWN ISSUES (last checked 2026-12-16 on Linux 7.3.9, BIOS 04.02):
   # resume works only when the memory map matches (1); the hang (2) is
   # fixed. On 7.3.6 one resume succeeded and the next was refused for (1);
   # on 04.02 the first try was refused for (1). On 7.3.8 one resume
   # succeeded (2026-12-12, log at 0x69eb6018), but the log still moves
   # every boot (0x69eba018, 0x64245018, 0x69eb6018 on the last three), so
-  # that was a lucky match, not a fix. After that resume the XM6 stayed
+  # that was a lucky match, not a fix. On 7.3.9 one resume succeeded too
+  # (2026-12-16, first boot on 7.3.9, log low at 0x6428e018); the boots
+  # before it were 0x69eb6018 and 0x69eb8018, so again no sign the log
+  # stays put. 7.3.9 is not expected to matter: the address is the
+  # firmware's choice. After both resumes the XM6 stayed
   # unconnected: the Bluetooth controller came back as a new adapter
   # (hci0 -> hci1, firmware reloaded), so BlueZ's ResumeDelay reconnect
   # did not apply, and bluetooth-reconnect only runs at login. Left as is
