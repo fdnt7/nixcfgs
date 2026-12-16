@@ -1,13 +1,251 @@
-fw12: switch to d1af13c
+fw12: boot to 3eff6b6
 
-<<< /nix/store/774pcqx3dv5zls4adz1pwi718gmxdsy7-nixos-system-fw12-27.05.20261209.a349d4b
->>> /nix/store/36wniq1nv2vfv4qhv4dmn9rg8qiglpci-nixos-system-fw12-27.05.20261209.a349d4b
+<<< /nix/store/36wniq1nv2vfv4qhv4dmn9rg8qiglpci-nixos-system-fw12-27.05.20261209.a349d4b
+>>> /nix/store/qhy4i0jqx82fh31rski3j1kcdd7995i3-nixos-system-fw12-27.05.20261215.0e38b80
 
-PATHS: 2450 -> 2450 (+7, -7)
-SIZE: 18.8 GiB -> 18.8 GiB (+256 bytes)
+CHANGED (217)
+[U.] ada                                4.0.0 -> 4.1.1, +286 KiB
+[U*] akonadi                            26.08.3 -> 26.12.0, -46.0 KiB
+[U.] akonadi-calendar                   26.08.3 -> 26.12.0, +77.7 KiB
+[U*] akonadi-contacts                   26.08.3 -> 26.12.0, -13.6 KiB
+[U*] akonadi-import-wizard              26.08.3 -> 26.12.0
+[U.] akonadi-mime                       26.08.3 -> 26.12.0
+[U*] akonadi-search                     26.08.3 -> 26.12.0, +24.1 KiB
+[U*] akonadiconsole                     26.08.3 -> 26.12.0, -37.9 KiB
+[U.] akregator                          26.08.3 -> 26.12.0, +1.07 MiB
+[U*] ark                                26.08.3, 26.08.3_fish-completions -> 26.12.0, 26.12.0_fish-completions, +29.7 KiB
+[U.] attica                             6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] aws-lc                             5.14.0 -> 5.15.0
+[U*] baloo                              6.32.0 -> 6.33.0, +10.1 KiB
+[U*] baloo-widgets                      26.08.3 -> 26.12.0, -8.16 KiB
+[U*] bluez-qt                           6.32.0 -> 6.33.0, -12.0 KiB
+[U.] boost                              1.89.0, <unchanged> -> 1.93.0, <unchanged>, -378 KiB
+[U*] breeze-icons                       6.32.0, <unchanged> -> 6.33.0, <unchanged>, +66.9 KiB
+[U.] calendarsupport                    26.08.3 -> 26.12.0, +228 KiB
+[U.] claude-code                        2.1.337, 2.1.337-fish-completions -> 2.1.346, 2.1.346-fish-completions, -117 MiB
+[U.] claude-desktop                     19.9903.1, <unchanged> -> 19.28495.1, <unchanged>, -23.4 MiB
+[U.] dhcpcd                             10.5.2 -> 10.5.3
+[U.] discord                            1.0.171, 1.0.171-bwrap, 1.0.171-fhsenv-profile, 1.0.171-fhsenv-rootfs, 1.0.171-fish-completions, 1.0.171-init -> 1.0.173, 1.0.173-bwrap, 1.0.173-fhsenv-profile, 1.0.173-fhsenv-rootfs, 1.0.173-fish-completions, 1.0.173-init
+[U.] discord-unwrapped                  1.0.171 -> 1.0.173, -1.30 MiB
+[U*] dolphin                            26.08.3 -> 26.12.0, +2.39 MiB
+[U*] dolphin-plugins                    26.08.3 -> 26.12.0, +26.0 KiB
+[U*] elisa                              26.08.3 -> 26.12.0, -115 KiB
+[U.] eventviews                         26.08.3 -> 26.12.0, -142 KiB
+[U.] expat                              2.10.0 ×2 -> 2.11.0 ×2, +28.5 KiB
+[U*] ffmpegthumbs                       26.08.3 -> 26.12.0
+[U*] fontconfig                         2.18.3 ×2, 2.18.3-bin, 2.18.3_fish-completions, 2.18.3-lib ×2 -> 2.18.4 ×2, 2.18.4-bin, 2.18.4_fish-completions, 2.18.4-lib ×2, +8.14 KiB
+[U*] frameworkintegration               6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] fzf                                0.75.0 -> 0.76.0, +150 KiB
+[U*] getent-glibc                       2.44-57 -> 2.44-79
+[U*] glibc                              2.44-57 ×2, 2.44-57-bin, 2.44-57-dev, 2.44-57-getent, <unchanged> -> 2.44-79 ×2, 2.44-79-bin, 2.44-79-dev, 2.44-79-getent, <unchanged>
+[U*] glibc-locales                      2.44-57 ×2 -> 2.44-79 ×2
+[U.] gnutls                             3.8.13 ×2 -> 3.8.14 ×2, +150 KiB
+[U.] grantleetheme                      26.08.3 -> 26.12.0
+[U*] gwenview                           26.08.3 -> 26.12.0, +64.6 KiB
+[U.] hdrhistogram_c                     0.11.10 -> 0.12.1, +360 KiB
+[U.] imagemagick                        7.1.2-36 -> 7.1.2-37, +155 KiB
+[U.] incidenceeditor                    26.08.3 -> 26.12.0, -76.8 KiB
+[U.] initrd-linux                       7.3.8 -> 7.3.9, +119 KiB
+[U.] kaccounts-integration              26.08.3 -> 26.12.0
+[U.] kaddressbook                       26.08.3 -> 26.12.0, +194 KiB
+[U.] karchive                           6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U*] kate                               26.08.3, 26.08.3_fish-completions -> 26.12.0, 26.12.0_fish-completions, +2.18 MiB
+[U*] kauth                              6.32.0, <unchanged> -> 6.33.0, <unchanged>, -12.1 KiB
+[U.] kbookmarks                         6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] kcalendarcore                      6.32.0 -> 6.33.0
+[U*] kcmutils                           6.32.0 -> 6.33.0, -18.9 KiB
+[U.] kcodecs                            6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] kcolorscheme                       6.32.0 -> 6.33.0
+[U.] kcompletion                        6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U*] kconfig                            6.32.0, <unchanged> -> 6.33.0, <unchanged>, +55.5 KiB
+[U.] kconfigwidgets                     6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U*] kcontacts                          6.32.0 -> 6.33.0
+[U*] kcoreaddons                        6.32.0, <unchanged> -> 6.33.0, <unchanged>, +10.4 KiB
+[U.] kcrash                             6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] kdav                               6.32.0 -> 6.33.0
+[U.] kdbusaddons                        6.32.0, <unchanged> -> 6.33.0, <unchanged>, -11.1 KiB
+[U*] kde-inotify-survey                 26.08.3 -> 26.12.0
+[U.] kdeclarative                       6.32.0 -> 6.33.0
+[U*] kded                               6.32.0, 6.32.0_fish-completions -> 6.33.0, 6.33.0_fish-completions
+[U.] kdegraphics-mobipocket             26.08.3 -> 26.12.0
+[U*] kdegraphics-thumbnailers           26.08.3 -> 26.12.0
+[U*] kdepim-runtime                     26.08.3 -> 26.12.0, +1.16 MiB
+[U.] kdesu                              6.32.0 -> 6.33.0
+[U.] kdnssd                             6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] kdoctools                          6.32.0, <unchanged> -> 6.33.0, <unchanged>, -69.3 KiB
+[U*] kfilemetadata                      6.32.0 -> 6.33.0, +65.6 KiB
+[U.] kglobalaccel                       6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U*] kguiaddons                         6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U*] khelpcenter                        26.08.3 -> 26.12.0, +326 KiB
+[U.] kholidays                          6.32.0 -> 6.33.0, +32.3 KiB
+[U.] ki18n                              6.32.0, <unchanged> -> 6.33.0, <unchanged>, -17.4 KiB
+[U*] kiconthemes                        6.32.0, <unchanged> -> 6.33.0, <unchanged>, +8.71 KiB
+[U.] kidentitymanagement                26.08.3 -> 26.12.0, +29.0 KiB
+[U.] kidletime                          6.32.0 -> 6.33.0
+[U*] kimageformats                      6.32.0 -> 6.33.0, -12.2 KiB
+[U.] kimap                              26.08.3 -> 26.12.0, +8.32 KiB
+[U*] kio                                6.32.0, <unchanged> -> 6.33.0, <unchanged>, +221 KiB
+[U*] kio-admin                          26.08.3 -> 26.12.0
+[U*] kio-extras                         26.08.3 -> 26.12.0, -913 KiB
+[U.] kirigami                           6.32.0 -> 6.33.0, +158 KiB
+[U.] kitemmodels                        6.32.0 -> 6.33.0
+[U.] kitemviews                         6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] kitty-themes                       0-unstable-2026-11-05 -> 0-unstable-2026-12-11, +91.5 KiB
+[U.] kjobwidgets                        6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] kldap                              26.08.3 -> 26.12.0
+[U*] kmail                              26.08.3 -> 26.12.0, +1.23 MiB
+[U*] kmail-account-wizard               26.08.3 -> 26.12.0, -36.7 KiB
+[U.] kmailtransport                     26.08.3 -> 26.12.0, -9.41 KiB
+[U.] kmbox                              26.08.3 -> 26.12.0
+[U.] kmime                              6.32.0 -> 6.33.0
+[U.] knewstuff                          6.32.0, <unchanged> -> 6.33.0, <unchanged>, -17.0 KiB
+[U.] knotifications                     6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] knotifyconfig                      6.32.0 -> 6.33.0
+[U*] konsole                            26.08.3 -> 26.12.0, +33.6 KiB
+[U*] kontact                            26.08.3 -> 26.12.0, +29.6 KiB
+[U.] kontactinterface                   26.08.3 -> 26.12.0
+[U.] korganizer                         26.08.3 -> 26.12.0, -135 KiB
+[U*] kpackage                           6.32.0, 6.32.0_fish-completions, <unchanged> -> 6.33.0, 6.33.0_fish-completions, <unchanged>
+[U.] kparts                             6.32.0 -> 6.33.0
+[U.] kpimtextedit                       26.08.3 -> 26.12.0, +39.5 KiB
+[U.] kpty                               6.32.0 -> 6.33.0
+[U.] kquickcharts                       6.32.0 -> 6.33.0, -12.1 KiB
+[U.] krunner                            6.32.0 -> 6.33.0, -11.8 KiB
+[U*] kservice                           6.32.0, 6.32.0_fish-completions, <unchanged> -> 6.33.0, 6.33.0_fish-completions, <unchanged>, +13.0 KiB
+[U.] ksmtp                              26.08.3 -> 26.12.0
+[U.] kstatusnotifieritem                6.32.0 -> 6.33.0
+[U.] ksvg                               6.32.0 -> 6.33.0, -22.9 KiB
+[U*] ktexteditor                        6.32.0 -> 6.33.0, -45.7 KiB
+[U.] ktexttemplate                      6.32.0 -> 6.33.0, -28.0 KiB
+[U.] ktextwidgets                       6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] ktnef                              26.08.3 -> 26.12.0, -27.3 KiB
+[U*] kunifiedpush                       26.08.3 -> 26.12.0, +14.8 KiB
+[U.] kunitconversion                    6.32.0 -> 6.33.0, +30.2 KiB
+[U.] kuserfeedback                      6.32.0 -> 6.33.0, -11.8 KiB
+[U*] kwallet                            6.32.0, 6.32.0_fish-completions, <unchanged> -> 6.33.0, 6.33.0_fish-completions, <unchanged>, +34.0 KiB
+[U*] kwalletmanager                     26.08.3 -> 26.12.0, -271 KiB
+[U.] kwidgetsaddons                     6.32.0, <unchanged> -> 6.33.0, <unchanged>, -12.1 KiB
+[U.] kwindowsystem                      6.32.0, <unchanged> -> 6.33.0, <unchanged>, -20.0 KiB
+[U.] kxmlgui                            6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] libffi                             3.8.0 ×2, 3.8.0-dev -> 3.8.1 ×2, 3.8.1-dev, -8.90 KiB
+[U.] libfontenc                         1.1.9 -> 1.1.10
+[U.] libgravatar                        26.08.3 -> 26.12.0
+[U.] libinput                           1.31.3 -> 1.32.0
+[U.] libkdcraw                          26.08.3 -> 26.12.0
+[U.] libkdepim                          26.08.3 -> 26.12.0
+[U.] libkexiv2                          26.08.3 -> 26.12.0
+[U.] libkgapi                           26.08.3 -> 26.12.0
+[U.] libkleo                            26.08.3 -> 26.12.0, +268 KiB
+[U.] libksieve                          26.08.3 -> 26.12.0, -72.6 KiB
+[U.] libseccomp                         2.6.1-lib -> 2.6.2-lib
+[U.] libxfont_2                         2.0.9 -> 2.0.10
+[U.] libyaml                            0.2.5 ×2 -> 0.2.6 ×2
+[U.] linux                              7.3.8, 7.3.8-modules ×2 -> 7.3.9, 7.3.9-modules ×2
+[U*] linux-pam                          1.7.2 ×2, 1.7.2-doc, 1.7.2-man -> 1.7.3 ×2, 1.7.3-doc, 1.7.3-man, +30.8 KiB
+[U.] mailcommon                         26.08.3 -> 26.12.0
+[U.] mailimporter                       26.08.3 -> 26.12.0
+[U*] merkuro                            26.08.3 -> 26.12.0, +1.82 MiB
+[U.] messagelib                         26.08.3 -> 26.12.0, +85.8 KiB
+[U.] mimetreeparser                     26.08.3 -> 26.12.0, +122 KiB
+[U.] modemmanager-qt                    6.32.0 -> 6.33.0
+[U.] nbytes                             0.1.4 -> 0.1.5
+[U*] neovim                             0.12.7 ×2, 0.12.7-fish-completions, 0.12.7_fish-completions -> 0.13.0 ×2, 0.13.0-fish-completions, 0.13.0_fish-completions, +60.3 KiB
+[U.] neovim-unwrapped                   0.12.7 -> 0.13.0, +1.62 MiB
+[U.] networkmanager-qt                  6.32.0 -> 6.33.0, -32.1 KiB
+[U.] nix-cmd                            2.36.0, <unchanged> -> 2.36.1, <unchanged>, +9.00 KiB
+[U.] nix-expr                           2.36.0, <unchanged> -> 2.36.1, <unchanged>
+[U.] nix-fetchers                       2.36.0, <unchanged> -> 2.36.1, <unchanged>
+[U.] nix-flake                          2.36.0, <unchanged> -> 2.36.1, <unchanged>
+[U.] nix-main                           2.36.0, <unchanged> -> 2.36.1, <unchanged>
+[U.] nix-store                          2.36.0, <unchanged> -> 2.36.1, <unchanged>, +22.8 KiB
+[U.] nix-util                           2.36.0, <unchanged> -> 2.36.1, <unchanged>, +344 KiB
+[U.] nixos-system-fw12                  27.05.20261209.a349d4b -> 27.05.20261215.0e38b80
+[U*] okular                             26.08.3, 26.08.3_fish-completions -> 26.12.0, 26.12.0_fish-completions, +424 KiB
+[U.] openexr                            3.5.2 ×2 -> 3.5.4 ×2, +97.0 KiB
+[U.] oxygen-icons                       6.32.0 -> 6.33.0, +7.64 MiB
+[U.] pimcommon                          26.08.3 -> 26.12.0, -28.7 KiB
+[U*] pipewire                           1.6.11 ×2, 1.6.11-dev, 1.6.11-doc, 1.6.11-man -> 1.6.12 ×2, 1.6.12-dev, 1.6.12-doc, 1.6.12-man, +24.3 KiB
+[U.] prison                             6.32.0 -> 6.33.0
+[U.] purpose                            6.32.0 -> 6.33.0, +15.8 KiB
+[U.] python3.14-dnspython               2.9.0 ×2 -> 2.9.2 ×2, +101 KiB
+[U*] qqc2-desktop-style                 6.32.0 -> 6.33.0
+[U*] qrca                               26.08.3 -> 26.12.0, +103 KiB
+[U.] qt5compat                          6.12.0 -> 6.12.1, +38.4 KiB
+[U*] qtbase                             6.12.0, 6.12.0-only-plugins-qml, <unchanged> -> 6.12.1, 6.12.1-only-plugins-qml, <unchanged>, +234 KiB
+[U.] qtdeclarative                      6.12.0, <unchanged> -> 6.12.1, <unchanged>, +1.20 MiB
+[U.] qtgraphs                           6.12.0 -> 6.12.1, +81.0 KiB
+[U*] qtimageformats                     6.12.0 -> 6.12.1
+[U.] qtlocation                         6.12.0 -> 6.12.1
+[U.] qtmultimedia                       6.12.0 -> 6.12.1, +300 KiB
+[U.] qtnetworkauth                      6.12.0 -> 6.12.1
+[U.] qtpositioning                      6.12.0 -> 6.12.1
+[U.] qtquick3d                          6.12.0 -> 6.12.1, +41.6 KiB
+[U.] qtquicktimeline                    6.12.0 -> 6.12.1
+[U*] qtsensors                          6.12.0 -> 6.12.1
+[U.] qtserialport                       6.12.0 -> 6.12.1
+[U.] qtshadertools                      6.12.0 -> 6.12.1
+[U.] qtspeech                           6.12.0 -> 6.12.1
+[U*] qtsvg                              6.12.0, <unchanged> -> 6.12.1, <unchanged>, +18.5 KiB
+[U*] qttools                            6.12.0, <unchanged> -> 6.12.1, <unchanged>, +95.3 KiB
+[U.] qttranslations                     6.12.0, <unchanged> -> 6.12.1, <unchanged>, +181 KiB
+[U*] qtvirtualkeyboard                  6.12.0 -> 6.12.1
+[U*] qtwayland                          6.12.0, <unchanged> -> 6.12.1, <unchanged>, -8.13 KiB
+[U.] qtwebchannel                       6.12.0 -> 6.12.1
+[U.] qtwebsockets                       6.12.0 -> 6.12.1, +12.6 KiB
+[U.] qtwebview                          6.12.0 -> 6.12.1
+[U.] rdma-core                          65.0 ×2 -> 66.0 ×2, +30.6 KiB
+[U.] s2n-tls                            1.7.12 -> 1.7.14, +9.33 KiB
+[U*] shadow                             4.20.3, 4.20.3-man, 4.20.3-su -> 4.20.4, 4.20.4-man, 4.20.4-su
+[U*] solid                              6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] sonnet                             6.32.0, <unchanged> -> 6.33.0, <unchanged>
+[U.] sqlite                             3.54.0 ×2 -> 3.54.1 ×2, +14.4 KiB
+[U.] starship                           1.27.0, 1.27.0-fish-completions -> 1.28.0, 1.28.0-fish-completions, -442 KiB
+[U.] syndication                        6.32.0, <unchanged> -> 6.33.0, <unchanged>, -16.0 KiB
+[U.] syntax-highlighting                6.32.0, <unchanged> -> 6.33.0, <unchanged>, +40.7 KiB
+[C.] system-path                        +1.46 MiB
+[U*] tailscale                          1.106.4 -> 1.106.5, +16.1 KiB
+[U.] tesseract                          5.5.4 -> 5.5.5, +120 KiB
+[U.] threadweaver                       6.32.0 -> 6.33.0
+[U.] tree-sitter-c-neovim               0.12.7 -> 0.13.0
+[U.] tree-sitter-lua-neovim             0.12.7 -> 0.13.0
+[U.] tree-sitter-markdown-neovim        0.12.7 -> 0.13.0, -28.0 KiB
+[U.] tree-sitter-markdown_inline-neovim 0.12.7 -> 0.13.0, -40.0 KiB
+[U.] tree-sitter-query-neovim           0.12.7 -> 0.13.0
+[U.] tree-sitter-vim-neovim             0.12.7 -> 0.13.0
+[U.] tree-sitter-vimdoc-neovim          0.12.7 -> 0.13.0, +8.53 KiB
+[U*] upower                             1.91.5, 1.91.5_fish-completions -> 1.91.6, 1.91.6_fish-completions, +18.5 KiB
+[U.] uv                                 0.13.10 -> 0.13.13, +508 KiB
+[U*] wireplumber                        0.5.20, 0.5.20-doc, 0.5.20_fish-completions -> 0.5.21, 0.5.21-doc, 0.5.21_fish-completions
+[U*] wpa_supplicant                     2.12 -> 2.12.2
+[U.] zanshin                            26.08.3 -> 26.12.0, -40.6 KiB
+[U.] zed-editor                         1.31.0 -> 1.32.0, +655 KiB
+[U.] zed-editor-wrapped                 1.31.0, 1.31.0-fish-completions -> 1.32.0, 1.32.0-fish-completions
+[U*] zstd                               1.5.7 ×2, 1.5.7-bin, 1.5.7-man -> 1.6.0 ×2, 1.6.0-bin, 1.6.0-man, +54.3 KiB
+
+ADDED (7)
+[A.] dragon-media-backend               0.90.1, +1.09 MiB
+[A.] kissfft-float                      131.2.0, +37.0 KiB
+[A.] libkcddb                           26.12.0, +1.64 MiB
+[A.] libmusicbrainz                     5.1.0-unstable-2025-07-12, +1.30 MiB
+[A+] nixos-rebuild                      27.05, 27.05_fish-completions, +418 KiB
+[A.] tree-sitter-diff-neovim            0.13.0, +59.1 KiB
+[A.] unit-systemd-coredumpd.service     <none>
+
+REMOVED (2)
+[R.] kcalutils                          26.08.3, -2.14 MiB
+[R-] nixos-rebuild-ng                   27.05, 27.05_fish-completions, -419 KiB
+
+PATHS: 2450 -> 2455 (+2412, -2407)
+SIZE: 18.8 GiB -> 18.7 GiB (-115 MiB)
+
+NOTE: 55 hidden (--full to show)
 
 Host: fw12
-From: 9c8bad6
-Activation: switch
-Generation: /nix/store/36wniq1nv2vfv4qhv4dmn9rg8qiglpci-nixos-system-fw12-27.05.20261209.a349d4b
-Rebuilt-at: 2026-12-14T21:18:10+07:00
+From: d1af13c
+Activation: boot
+Activation-reason: kernel changed
+Activation-reason: initrd changed
+Activation-reason: kernel-modules changed
+Activation-reason: firmware changed
+Generation: /nix/store/qhy4i0jqx82fh31rski3j1kcdd7995i3-nixos-system-fw12-27.05.20261215.0e38b80
+Rebuilt-at: 2026-12-16T22:50:32+07:00
