@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797214862,
-        "narHash": "sha256-LxhMenpmheleB+pRnyeA4tmMPniKH63f4JSyAc+VZUw=",
+        "lastModified": 1797408847,
+        "narHash": "sha256-tyFjVnG6gCa5m/HvpzdSoHLnLalyZbKzSnAnVak8/oA=",
         "owner": "aaddrick",
         "repo": "claude-desktop-debian",
-        "rev": "3b76a6b4b1d6e5ee47f0598ee78256e0f9f80b4e",
+        "rev": "6bcaad03207304e882ac9c830d85116259503bed",
         "type": "github"
       },
       "original": {
@@ -199,11 +199,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797319809,
-        "narHash": "sha256-T/W6s4fheYYbXMl5tEBDze285vLfC+EenwV7xyW8bRU=",
+        "lastModified": 1797414674,
+        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e2161c597c8ffcb518c28dd47bbd16db28a7cc9c",
+        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
         "type": "github"
       },
       "original": {
@@ -731,11 +731,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797369373,
-        "narHash": "sha256-jLONJM47QgKXDOUU8MfTeBO0j4ilMSEM7tOV0RRseTc=",
+        "lastModified": 1797404252,
+        "narHash": "sha256-MjWVhhPcmJ4XR01ZtWt2qhhk7b/wcNjwQWZZK71N4Xk=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "bfaa6483e0a88b3f71ad888bb90301eb44a83e4e",
+        "rev": "4e50f8583c504ec76f270d7ad481f6e63ada0b30",
         "type": "github"
       },
       "original": {
