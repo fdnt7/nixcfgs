@@ -1,0 +1,35 @@
+fw16: boot to 5648836
+
+<<< /nix/store/wakfq1ffpks708nwjgp9blfkndrnjyng-nixos-system-fw16-27.05.20261213.39b5f66
+>>> /nix/store/nsjnwf3afvjb54bzq7vh6jrj80x88v64-nixos-system-fw16-27.05.20261215.0e38b80
+
+CHANGED (12)
+[U.] boost                          1.89.0, <unchanged> -> 1.93.0, <unchanged>, -378 KiB
+[U.] claude-code                    2.1.345, 2.1.345-fish-completions -> 2.1.346, 2.1.346-fish-completions, +1.46 MiB
+[U.] fzf                            0.75.0 -> 0.76.0, +150 KiB
+[U.] initrd-linux                   7.3.8 -> 7.3.9, +134 KiB
+[U.] linux                          7.3.8, 7.3.8-modules ×2 -> 7.3.9, 7.3.9-modules ×2
+[U.] nixos-system-fw16              27.05.20261213.39b5f66 -> 27.05.20261215.0e38b80
+[U.] nvidia-open                    620.85.02-7.3.8 -> 620.85.02-7.3.9
+[U.] python3.14-onnx-ir             1.1.0 -> 1.2.0, +662 KiB
+[U.] python3.14-yt-dlp-ejs          0.8.0 -> 0.9.0
+[U*] upower                         1.91.5, 1.91.5_fish-completions -> 1.91.6, 1.91.6_fish-completions, +18.5 KiB
+[U*] wpa_supplicant                 2.12 -> 2.12.2
+[U.] yt-dlp                         2026.11.23 -> 2026.12.12, +128 KiB
+
+ADDED (1)
+[A.] unit-systemd-coredumpd.service <none>
+
+PATHS: 2891 -> 2892 (+160, -159)
+SIZE: 22.8 GiB -> 22.8 GiB (+2.61 MiB)
+
+NOTE: 2 hidden (--full to show)
+
+Host: fw16
+From: a8557c8
+Activation: boot
+Activation-reason: kernel changed
+Activation-reason: initrd changed
+Activation-reason: kernel-modules changed
+Generation: /nix/store/nsjnwf3afvjb54bzq7vh6jrj80x88v64-nixos-system-fw16-27.05.20261215.0e38b80
+Rebuilt-at: 2026-12-16T21:29:45+07:00
