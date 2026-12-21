@@ -1,0 +1,16 @@
+fw16: switch to f55ab44
+
+<<< /nix/store/gvmvm8hbbndd1wqkdrzjqqqdhzfxi5ij-nixos-system-fw16-27.05.20261216.23bf328
+>>> /nix/store/8d1pbdncbfjww40m90mkzq9wn4xp7b4z-nixos-system-fw16-27.05.20261216.23bf328
+
+ADDED (1)
+[A.] tetrio-desktop 10, 10-fish-completions, +20.2 MiB
+
+PATHS: 2326 -> 2328 (+14, -12)
+SIZE: 21.2 GiB -> 21.3 GiB (+20.2 MiB)
+
+Host: fw16
+From: 61cf96a
+Activation: switch
+Generation: /nix/store/8d1pbdncbfjww40m90mkzq9wn4xp7b4z-nixos-system-fw16-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-21T19:14:04+07:00
