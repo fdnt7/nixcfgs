@@ -99,6 +99,7 @@ window-rule {
     match app-id=r#"^org\.prismlauncher\.PrismLauncher$"#
     match app-id="(?i)minecraft"
     match app-id="^osu!"
+    match app-id="^tetrio-desktop$"
     open-on-workspace "games"
 }
 
