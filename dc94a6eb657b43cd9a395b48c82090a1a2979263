@@ -1,0 +1,7 @@
+fw12: dc94a6e builds what's running; nothing to activate
+
+Host: fw12
+From: 83f7ac8
+Activation: none
+Generation: /nix/store/3zfjcj9xiy7z9vvsin7ib73c0cfpg7iv-nixos-system-fw12-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-22T20:25:21+07:00
