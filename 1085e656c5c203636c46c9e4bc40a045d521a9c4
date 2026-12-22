@@ -1,0 +1,7 @@
+fw16: 1085e65 builds what's running; nothing to activate
+
+Host: fw16
+From: de1b819
+Activation: none
+Generation: /nix/store/ip21ghmnzlypngm6fh6s7g7v35n8hm5z-nixos-system-fw16-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-23T02:15:26+07:00
