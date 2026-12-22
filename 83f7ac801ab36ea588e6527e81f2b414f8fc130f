@@ -1,0 +1,22 @@
+fw16: switch to 83f7ac8
+
+<<< /nix/store/vjq3xp63cllbpi362818bl69hya50v17-nixos-system-fw16-27.05.20261216.23bf328
+>>> /nix/store/ip21ghmnzlypngm6fh6s7g7v35n8hm5z-nixos-system-fw16-27.05.20261216.23bf328
+
+CHANGED (1)
+[U.] claude-desktop                                                     19.39161.4, <unchanged> -> 19.39161.7, <unchanged>, +285 KiB
+
+ADDED (1)
+[A.] osuinstall-sha256-ja3NsJC7d9jaUzBR4BBVrPX9fr7PTDubXvvTLQ6zi4o=.exe <none>, +4.33 MiB
+
+REMOVED (1)
+[R.] osuinstall-sha256-USt-kLTYpD54laAps2tNGLNLNcD2a0xGP4wqnaN-N+Y=.exe <none>, -4.33 MiB
+
+PATHS: 2326 -> 2326 (+24, -24)
+SIZE: 21.2 GiB -> 21.2 GiB (+285 KiB)
+
+Host: fw16
+From: 2ac668a
+Activation: switch
+Generation: /nix/store/ip21ghmnzlypngm6fh6s7g7v35n8hm5z-nixos-system-fw16-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-22T14:37:47+07:00
