@@ -1,6 +1,11 @@
 { inputs, ... }:
 {
   # LINE has no Linux client; this runs the Windows one under Wine.
-  imports = [ inputs.line-nix.homeManagerModules.default ];
-  programs.line-messenger.enable = true;
+  imports = [ inputs.line-desktop-nix.homeModules.default ];
+  programs.line-desktop = {
+    enable = true;
+    # Spaces Thai evenly, at the cost of a file of LINE's no longer matching its
+    # signature.
+    patchQt = true;
+  };
 }
