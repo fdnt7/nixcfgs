@@ -38,9 +38,6 @@
     # do not override nixpkgs via follows -- wine must remain the locked revision
     line-desktop-nix.url = "github:krtchnt/line-desktop-nix";
 
-    # do not override nixpkgs via follows -- wine must remain the locked revision
-    line-nix.url = "github:fdnt7/line-nix";
-
     lanzaboote = {
       url = "github:nix-community/lanzaboote/v1.2.0";
 
