@@ -1,0 +1,15 @@
+fw12: switch to 2c32451
+
+<<< /nix/store/6265rp7dzbgiphslkvsivdzfw1grcnda-nixos-system-fw12-27.05.20261216.23bf328
+>>> /nix/store/csa1sjzgc23irgd4dnkg5p5358k9n784-nixos-system-fw12-27.05.20261216.23bf328
+
+PATHS: 2470 -> 2470 (+17, -17)
+SIZE: 18.6 GiB -> 18.6 GiB (+11.6 KiB)
+
+NOTE: 1 hidden (--full to show)
+
+Host: fw12
+From: c4409fe
+Activation: switch
+Generation: /nix/store/csa1sjzgc23irgd4dnkg5p5358k9n784-nixos-system-fw12-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-24T01:31:28+07:00
