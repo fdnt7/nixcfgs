@@ -327,11 +327,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798048420,
-        "narHash": "sha256-N4TbyTRNH6XXiX3SV5XSrtXwez2LnG8u1p2/RwYYmI8=",
+        "lastModified": 1798050451,
+        "narHash": "sha256-UGeQHoNZ6+KZQSaai22qBx7h1uQflRXkQ8JRyI5OqW4=",
         "owner": "krtchnt",
         "repo": "line-chat-archive",
-        "rev": "a6656bbca2a950c9a48e1a473be7f38630be746c",
+        "rev": "72c2c79d8483d65fcbc1bb068abfdba848c620a3",
         "type": "github"
       },
       "original": {
