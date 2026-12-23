@@ -30,6 +30,11 @@
 
     impermanence.url = "github:nix-community/impermanence"; # no nixpkgs
 
+    line-chat-archive = {
+      url = "github:krtchnt/line-chat-archive";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # do not override nixpkgs via follows -- wine must remain the locked revision
     line-nix.url = "github:fdnt7/line-nix";
 
