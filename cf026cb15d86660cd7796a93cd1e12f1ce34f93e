@@ -1,0 +1,16 @@
+fw16: switch to cf026cb
+
+<<< /nix/store/ip21ghmnzlypngm6fh6s7g7v35n8hm5z-nixos-system-fw16-27.05.20261216.23bf328
+>>> /nix/store/khi0kfi2sdcfldi81k9j3mi6y9hj2gpy-nixos-system-fw16-27.05.20261216.23bf328
+
+CHANGED (1)
+[U.] claude-desktop 19.39161.7, <unchanged> -> 19.56994.1, <unchanged>, -53.5 MiB
+
+PATHS: 2326 -> 2326 (+17, -17)
+SIZE: 21.2 GiB -> 21.2 GiB (-53.5 MiB)
+
+Host: fw16
+From: 1085e65
+Activation: switch
+Generation: /nix/store/khi0kfi2sdcfldi81k9j3mi6y9hj2gpy-nixos-system-fw16-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-23T09:21:59+07:00
