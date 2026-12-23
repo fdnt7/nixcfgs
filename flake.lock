@@ -60,10 +60,32 @@
     "devshell_2": {
       "inputs": {
         "nixpkgs": [
+          "line-chat-archive",
+          "nixpkgs"
+        ],
+        "treefmt-nix": "treefmt-nix_2"
+      },
+      "locked": {
+        "lastModified": 1797030801,
+        "narHash": "sha256-pMZyPsq9JX0yuflPMjyTBp23LF/B9aWbrFApzbiS0Gc=",
+        "owner": "fdnt7",
+        "repo": "devshell",
+        "rev": "b71b00af64cfc405803b96c072f940ce610fdd1f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "fdnt7",
+        "repo": "devshell",
+        "type": "github"
+      }
+    },
+    "devshell_3": {
+      "inputs": {
+        "nixpkgs": [
           "rbld",
           "nixpkgs"
         ],
-        "treefmt-nix": "treefmt-nix_3"
+        "treefmt-nix": "treefmt-nix_4"
       },
       "locked": {
         "lastModified": 1797027600,
@@ -297,10 +319,31 @@
         "type": "github"
       }
     },
+    "line-chat-archive": {
+      "inputs": {
+        "devshell": "devshell_2",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798048420,
+        "narHash": "sha256-N4TbyTRNH6XXiX3SV5XSrtXwez2LnG8u1p2/RwYYmI8=",
+        "owner": "krtchnt",
+        "repo": "line-chat-archive",
+        "rev": "a6656bbca2a950c9a48e1a473be7f38630be746c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "krtchnt",
+        "repo": "line-chat-archive",
+        "type": "github"
+      }
+    },
     "line-nix": {
       "inputs": {
         "nixpkgs": "nixpkgs_2",
-        "treefmt-nix": "treefmt-nix_2"
+        "treefmt-nix": "treefmt-nix_3"
       },
       "locked": {
         "lastModified": 1780341821,
@@ -546,7 +589,7 @@
     },
     "rbld": {
       "inputs": {
-        "devshell": "devshell_2",
+        "devshell": "devshell_3",
         "nixpkgs": [
           "nixpkgs"
         ]
@@ -573,6 +616,7 @@
         "home-manager": "home-manager",
         "impermanence": "impermanence",
         "lanzaboote": "lanzaboote",
+        "line-chat-archive": "line-chat-archive",
         "line-nix": "line-nix",
         "nix-gaming": "nix-gaming",
         "nix-index-database": "nix-index-database",
@@ -685,6 +729,28 @@
     },
     "treefmt-nix_2": {
       "inputs": {
+        "nixpkgs": [
+          "line-chat-archive",
+          "devshell",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791885023,
+        "narHash": "sha256-C3alQ2MEt0zVrUSho5NUDo3jmhbff72++bfwoqT9Omo=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "0d6d739a833ba9a9c93034862e4a7b061a062a1c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_3": {
+      "inputs": {
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
@@ -701,7 +767,7 @@
         "type": "github"
       }
     },
-    "treefmt-nix_3": {
+    "treefmt-nix_4": {
       "inputs": {
         "nixpkgs": [
           "rbld",
