@@ -1,34 +1,16 @@
-fw12: boot to 8d09e21
+fw12: switch to 611a770
 
-<<< /nix/store/3zfjcj9xiy7z9vvsin7ib73c0cfpg7iv-nixos-system-fw12-27.05.20261216.23bf328
->>> /nix/store/8da1ik93h00ac0vl6j428s32aw39jms7-nixos-system-fw12-27.05.20261216.23bf328
+<<< /nix/store/8da1ik93h00ac0vl6j428s32aw39jms7-nixos-system-fw12-27.05.20261216.23bf328
+>>> /nix/store/ac4nj1mprmq4nsb1qgi4wrrdrf51dwg8-nixos-system-fw12-27.05.20261216.23bf328
 
 CHANGED (1)
-[U.] python3.14-dbus-python          <unchanged> -> 1.4.0-dev, <unchanged>
+[U.] claude-desktop 19.39161.7, <unchanged> -> 19.56994.1, <unchanged>, -53.5 MiB
 
-ADDED (13)
-[A.] etc-lxc-default.conf            <none>
-[A.] etc-lxc-lxc-net                 <none>
-[A.] etc-lxc-lxc-usernet             <none>
-[A.] etc-lxc-lxc.conf                <none>
-[A.] libgbinder                      1.1.45, +175 KiB
-[A.] libglibutil                     1.0.83, +87.2 KiB
-[A+] lxc                             7.0.0, +10.6 MiB
-[A.] python3.14-gbinder-python       1.3.1, +603 KiB
-[A.] python3.14-pyclip               0.7.0, +138 KiB
-[A.] unit-var-lib-waydroid.mount     <none>
-[A.] unit-waydroid-container.service <none>
-[A+] waydroid                        1.6.3, +428 KiB
-[A.] waydroid.conf                   <none>
-
-PATHS: 2455 -> 2469 (+38, -24)
-SIZE: 18.6 GiB -> 18.7 GiB (+12.0 MiB)
-
-NOTE: 2 hidden (--full to show)
+PATHS: 2469 -> 2469 (+17, -17)
+SIZE: 18.7 GiB -> 18.6 GiB (-53.5 MiB)
 
 Host: fw12
-From: 9128a0c
-Activation: boot
-Activation-reason: kernel-params changed
-Generation: /nix/store/8da1ik93h00ac0vl6j428s32aw39jms7-nixos-system-fw12-27.05.20261216.23bf328
-Rebuilt-at: 2026-12-23T23:16:53+07:00
+From: 8d09e21
+Activation: switch
+Generation: /nix/store/ac4nj1mprmq4nsb1qgi4wrrdrf51dwg8-nixos-system-fw12-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-24T01:01:30+07:00
