@@ -1,0 +1,13 @@
+fw12: switch to e74bb42
+
+<<< /nix/store/lqvfp1lkwwmss9x1rcpylayk37pvqirc-nixos-system-fw12-27.05.20261216.23bf328
+>>> /nix/store/8nibg945ajx085c033s860dr7c4hfggh-nixos-system-fw12-27.05.20261216.23bf328
+
+PATHS: 2143 -> 2143 (+13, -13)
+SIZE: 17.7 GiB -> 17.7 GiB (+224 bytes)
+
+Host: fw12
+From: c3ac5c2
+Activation: switch
+Generation: /nix/store/8nibg945ajx085c033s860dr7c4hfggh-nixos-system-fw12-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-24T14:27:52+07:00
