@@ -13,7 +13,7 @@
 
   # Waydroid puts Android's apps in the menu, but hides those on a list of its
   # own. Hide all: LINE is there for the archive only, and the rest is not used.
-  virtualisation.waydroid.package = pkgs.waydroid.overrideAttrs (old: {
+  virtualisation.waydroid.package = pkgs.waydroid-nftables.overrideAttrs (old: {
     postPatch = (old.postPatch or "") + ''
       substituteInPlace tools/services/user_manager.py --replace-fail \
         'if packageName in system_apps and not' 'if not'
