@@ -1,0 +1,20 @@
+fw16: switch to 8dd12da
+
+<<< /nix/store/khi0kfi2sdcfldi81k9j3mi6y9hj2gpy-nixos-system-fw16-27.05.20261216.23bf328
+>>> /nix/store/di8vwalf9xkd70hxd9blva4fnd3mfs56-nixos-system-fw16-27.05.20261216.23bf328
+
+CHANGED (2)
+[D.] zen-beta               1.27.1b, 1.27.1b-fish-completions -> 1.28b, 1.28b-fish-completions
+[D.] zen-beta-bin-unwrapped 1.27.1b -> 1.28b, +173 KiB
+
+ADDED (1)
+[A.] hm_claudecode.md       <none>
+
+PATHS: 2326 -> 2327 (+18, -17)
+SIZE: 21.2 GiB -> 21.2 GiB (+180 KiB)
+
+Host: fw16
+From: 0ca7e93
+Activation: switch
+Generation: /nix/store/di8vwalf9xkd70hxd9blva4fnd3mfs56-nixos-system-fw16-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-24T08:27:37+07:00
