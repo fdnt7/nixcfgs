@@ -1,0 +1,16 @@
+fw12: switch to 82d190b
+
+<<< /nix/store/2p8kfbsah7mb3x6850xsw23qykna89cs-nixos-system-fw12-27.05.20261216.23bf328
+>>> /nix/store/iv5clxv40iw8f48r8v7k16dchr0nyd05-nixos-system-fw12-27.05.20261216.23bf328
+
+ADDED (1)
+[A.] hm_claudecode.md <none>
+
+PATHS: 2142 -> 2143 (+8, -7)
+SIZE: 17.7 GiB -> 17.7 GiB (+4.51 KiB)
+
+Host: fw12
+From: 22bf975
+Activation: switch
+Generation: /nix/store/iv5clxv40iw8f48r8v7k16dchr0nyd05-nixos-system-fw12-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-24T08:32:37+07:00
