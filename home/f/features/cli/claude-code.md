@@ -20,6 +20,10 @@ specific to that one project.
   failure time, diff the code from those to the current versions, and retry on
   current versions with any workaround lifted. Report only what still
   reproduces.
+- When a download, login or fetch fails (auth wall, rate limit, slow link), stop
+  after the first failure and ask me to do it by hand, saying exactly what is
+  needed. Don't quietly retry another way, and don't lower the goal and call the
+  result enough.
 - Interactive prompts with consequential choices: lettered options and no
   default (unknown keys re-ask, as `git add -p` does), each choice explained in
   the prompt. No `[y/N]`, no "any key".
