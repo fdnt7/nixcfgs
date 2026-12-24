@@ -1,0 +1,14 @@
+fw12: switch to 36f4ad7
+
+<<< /nix/store/76gniimxknqxk6kiwk4r4nddsc4xqnmc-nixos-system-fw12-27.05.20261216.23bf328
+>>> /nix/store/04yarfv0bgfw0chi1n0wm5618ahkp4ds-nixos-system-fw12-27.05.20261216.23bf328
+
+PATHS: 2142 -> 2142 (+18, -18)
+SIZE: 17.7 GiB -> 17.7 GiB (0 bytes)
+
+Host: fw12
+From: 3ae4d6f
+Activation: switch
+Activation-reason: asked for with --switch
+Generation: /nix/store/04yarfv0bgfw0chi1n0wm5618ahkp4ds-nixos-system-fw12-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-24T07:06:39+07:00
