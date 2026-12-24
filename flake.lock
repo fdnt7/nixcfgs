@@ -368,11 +368,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1798069164,
-        "narHash": "sha256-KKb61AlaH50k/IbdVM9WIU1U7v05wxdSryM/QT4cW7U=",
+        "lastModified": 1798097227,
+        "narHash": "sha256-lohIw7oq8NxeprSMNjk9mT4K5haeuvmHgyRFDA42ANg=",
         "owner": "krtchnt",
         "repo": "line-desktop-nix",
-        "rev": "8b4349790a700997faabc1eca8fdf59eec852790",
+        "rev": "25efc40ac9724c07c16cf9c87e24b69def68939b",
         "type": "github"
       },
       "original": {
