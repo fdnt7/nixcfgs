@@ -1,0 +1,17 @@
+fw12: switch to 22bf975
+
+<<< /nix/store/04yarfv0bgfw0chi1n0wm5618ahkp4ds-nixos-system-fw12-27.05.20261216.23bf328
+>>> /nix/store/2p8kfbsah7mb3x6850xsw23qykna89cs-nixos-system-fw12-27.05.20261216.23bf328
+
+CHANGED (2)
+[D.] zen-beta               1.27.1b, 1.27.1b-fish-completions -> 1.28b, 1.28b-fish-completions
+[D.] zen-beta-bin-unwrapped 1.27.1b -> 1.28b, +173 KiB
+
+PATHS: 2142 -> 2142 (+16, -16)
+SIZE: 17.7 GiB -> 17.7 GiB (+176 KiB)
+
+Host: fw12
+From: 36f4ad7
+Activation: switch
+Generation: /nix/store/2p8kfbsah7mb3x6850xsw23qykna89cs-nixos-system-fw12-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-24T07:18:09+07:00
