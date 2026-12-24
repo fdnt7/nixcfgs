@@ -6,6 +6,8 @@
     # Claude Code saves its own preferences (model, theme) to settings.json,
     # so declared settings are merged into that file instead of owning it.
     mutableSettings = true;
+    # The user-level CLAUDE.md, the same for every user and host.
+    context = ./claude-code.md;
   };
 
   # Its links, such as the one that finishes a login in the browser. The
