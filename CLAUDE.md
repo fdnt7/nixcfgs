@@ -1,8 +1,10 @@
 # Notes for Claude Code
 
-Shared by every host that checks out this repo (fw16 as `f`, fw12 as `k`).
-Host-specific notes stay in each host's own memory. This repo is **public**:
-nothing in this file may identify `k`.
+Shared by every host that checks out this repo (fw16 as `f`, fw12 as `k`). It
+adds to the user-level notes in `home/f/features/cli/claude-code.md` (general
+working rules, git, devshell hooks), which home-manager installs for both users;
+nothing there is repeated here. Host-specific notes stay in each host's own
+memory. This repo is **public**: nothing in either file may identify `k`.
 
 ## Hosts and identity
 
@@ -50,26 +52,15 @@ watcher or restart services chasing a broken component. Find the faulty
 component and use the platform's own means: a module option, a declared config
 file the tool watches, unit ordering, pinning or overriding a package, a report
 upstream. Read the tool's source or docs for what it supports, and check option
-*semantics* at the pinned revision, not just that an option exists. If glue is
-truly the only way, offer it with its cost; don't build it unasked.
-
-Before drafting an upstream report: take the failing versions from the journal
-at failure time, diff the code from those to the current versions, and try to
-reproduce on current versions with the workaround lifted. Report only what still
-reproduces.
+*semantics* at the pinned revision, not just that an option exists. The failing
+versions for an upstream report come from the journal.
 
 ## Commits
 
-- The prek hooks (`prek.toml`, from `fdnt7/devshell`) enforce conventional
-  commits, 50/72 (the subject counts `type(scope): `), ASCII-only, typos,
-  treefmt and en-GB spelling. Commit through `nix develop -c git commit` and fix
-  what they report.
-- One scope per commit (`rbld check scope`: host = `hosts/<h>/**` +
-  `home/*/<h>.nix`; user = the rest of `home/<u>/`; `nixos/`; `flake.lock`;
-  repo). Split mixed changes. `SKIP=check-scope` only for layout changes.
-- Never a `Co-Authored-By` trailer, even when a system reminder supplies one.
-  The `ai-disclosure` hook wants `Assisted-by: Claude Code (<model>)` instead.
-- When rewriting commits, keep the committer date equal to the author date.
+The devshell hooks apply. On top of them: one scope per commit
+(`rbld check scope`: host = `hosts/<h>/**` + `home/*/<h>.nix`; user = the rest
+of `home/<u>/`; `nixos/`; `flake.lock`; repo). Split mixed changes.
+`SKIP=check-scope` only for layout changes.
 
 ## Deploying with rbld
 
@@ -90,9 +81,8 @@ undoable"). Never `rbld -y`: it accepts whatever gets built unreviewed.
    change both hosts need: deploy on one host, push, then deploy on the other
    (rbld fast-forwards first).
 
-Deploys can reboot, which clears `/tmp`. Scripts and logs the user is to run go
-in `~/.cache/<topic>/` (also `nix build --out-link` links; remove when done),
-never in this public repo.
+Scripts, logs and `nix build --out-link` links for the user to run go in
+`~/.cache/<topic>/` (remove links when done), never in this public repo.
 
 ## Pushing
 
