@@ -1,0 +1,13 @@
+fw16: switch to 82d190b
+
+<<< /nix/store/di8vwalf9xkd70hxd9blva4fnd3mfs56-nixos-system-fw16-27.05.20261216.23bf328
+>>> /nix/store/j63axww3dzwn7l2vsdjbab94bs4rcr2k-nixos-system-fw16-27.05.20261216.23bf328
+
+PATHS: 2327 -> 2327 (+8, -8)
+SIZE: 21.2 GiB -> 21.2 GiB (+256 bytes)
+
+Host: fw16
+From: 8dd12da
+Activation: switch
+Generation: /nix/store/j63axww3dzwn7l2vsdjbab94bs4rcr2k-nixos-system-fw16-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-24T08:29:07+07:00
