@@ -365,14 +365,15 @@
     "line-desktop-nix": {
       "inputs": {
         "devshell": "devshell_3",
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs_2",
+        "nixpkgs-wine": "nixpkgs-wine"
       },
       "locked": {
-        "lastModified": 1798097227,
-        "narHash": "sha256-lohIw7oq8NxeprSMNjk9mT4K5haeuvmHgyRFDA42ANg=",
+        "lastModified": 1798174390,
+        "narHash": "sha256-JplqtCydYNvCycjrWyg47Y4V5DPrAGsEzlmd5zDLvjk=",
         "owner": "krtchnt",
         "repo": "line-desktop-nix",
-        "rev": "25efc40ac9724c07c16cf9c87e24b69def68939b",
+        "rev": "b8ef4376748d506aeee916826a42332be960cfff",
         "type": "github"
       },
       "original": {
@@ -484,6 +485,22 @@
       "original": {
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-wine": {
+      "locked": {
+        "lastModified": 1767313136,
+        "narHash": "sha256-16KkgfdYqjaeRGBaYsNrhPRRENs0qzkQVUooNHtoy2w=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "ac62194c3917d5f474c1a844b6fd6da2db95077d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "ac62194c3917d5f474c1a844b6fd6da2db95077d",
         "type": "github"
       }
     },
