@@ -1,0 +1,13 @@
+fw12: switch to ca743e9
+
+<<< /nix/store/cbysciiyxn84y7jhqarzr6m2cd1y5q5h-nixos-system-fw12-27.05.20261216.23bf328
+>>> /nix/store/bmsba13f7mm2ahfcl56qplaqnax3h6n1-nixos-system-fw12-27.05.20261216.23bf328
+
+PATHS: 2477 -> 2477 (+13, -13)
+SIZE: 18.6 GiB -> 18.6 GiB (+704 bytes)
+
+Host: fw12
+From: e97548c
+Activation: switch
+Generation: /nix/store/bmsba13f7mm2ahfcl56qplaqnax3h6n1-nixos-system-fw12-27.05.20261216.23bf328
+Rebuilt-at: 2026-12-25T12:01:43+07:00
