@@ -369,11 +369,11 @@
         "nixpkgs-wine": "nixpkgs-wine"
       },
       "locked": {
-        "lastModified": 1798178679,
-        "narHash": "sha256-tEAFCdh+TzQWON6ovDHgA8R2UMzAq6UpQlVFlJMQN1Q=",
+        "lastModified": 1798188522,
+        "narHash": "sha256-xogYbaLSz+pMqE+cIjC8V/5EyEUV7B5ihbX+qmZsmpQ=",
         "owner": "krtchnt",
         "repo": "line-desktop-nix",
-        "rev": "4fa26ae53b7afc63d83328002bc444b8c1519184",
+        "rev": "f2b2c307a6450c0ca9e7d4ec6d4bfd00851c6fad",
         "type": "github"
       },
       "original": {
