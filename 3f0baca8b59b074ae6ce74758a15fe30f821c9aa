@@ -1,0 +1,13 @@
+fw12: switch to 3f0baca
+
+<<< /nix/store/xlknp77h1h6f50y7lmc143m7xq8m774q-nixos-system-fw12-27.05.20261224.cdaea04
+>>> /nix/store/gwlrm7v3x65grayg7mpazay6m3saincf-nixos-system-fw12-27.05.20261224.cdaea04
+
+PATHS: 2457 -> 2457 (+16, -16)
+SIZE: 18.7 GiB -> 18.7 GiB (0 bytes)
+
+Host: fw12
+From: db92b10
+Activation: switch
+Generation: /nix/store/gwlrm7v3x65grayg7mpazay6m3saincf-nixos-system-fw12-27.05.20261224.cdaea04
+Rebuilt-at: 2026-12-26T19:59:21+07:00
