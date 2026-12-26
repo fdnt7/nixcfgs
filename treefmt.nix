@@ -14,11 +14,15 @@
   ];
 
   programs = {
-    # The README's footnote, which mdformat would escape without it. 0.1.3
-    # needs flit 3 (its pyproject.toml says <4) but nixpkgs builds it with 4;
-    # drop the override once nixpkgs uses flit-core_3 or a newer release.
+    # The README's footnote, which mdformat would escape without it. The package
+    # comes from the nixpkgs PR that builds it with flit 3, as nixpkgs' flit 4
+    # cannot. Once that is in flake.lock, use `ps.mdformat-footnote` again.
+    # Refs: https://github.com/NixOS/nixpkgs/pull/607625
     mdformat.plugins = ps: [
-      (ps.mdformat-footnote.override { flit-core = ps.flit-core_3; })
+      (ps.callPackage (builtins.fetchurl {
+        url = "https://raw.githubusercontent.com/NixOS/nixpkgs/a86ebbbfd11f1bdf5555bec173f8181dd54dc603/pkgs/development/python-modules/mdformat-footnote/default.nix";
+        sha256 = "sha256-8vsbmKMw4Fg4Douxoqni5yHn+nMx6eOuq/b/+e002j0=";
+      }) { })
     ];
     oxfmt = {
       enable = true;
