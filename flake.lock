@@ -382,6 +382,27 @@
         "type": "github"
       }
     },
+    "niri": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798273882,
+        "narHash": "sha256-3dE25CEdFAAsIRWzXVuBWksS0KT3WayBxN9K+RAfC+8=",
+        "owner": "niri-wm",
+        "repo": "niri",
+        "rev": "1a827e215bc08026bbaa038e35155ba3441e28ce",
+        "type": "github"
+      },
+      "original": {
+        "owner": "niri-wm",
+        "repo": "niri",
+        "rev": "1a827e215bc08026bbaa038e35155ba3441e28ce",
+        "type": "github"
+      }
+    },
     "nix-gaming": {
       "inputs": {
         "flake-compat": "flake-compat_2",
@@ -641,6 +662,7 @@
         "lanzaboote": "lanzaboote",
         "line-chat-archive": "line-chat-archive",
         "line-desktop-nix": "line-desktop-nix",
+        "niri": "niri",
         "nix-gaming": "nix-gaming",
         "nix-index-database": "nix-index-database",
         "nixos-hardware": "nixos-hardware",
