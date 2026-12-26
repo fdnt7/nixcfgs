@@ -157,8 +157,8 @@ binds {
     XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "10%-"; }
 
     // The Framework key (F12), which has no function of its own, sends
-    // this: ./touchpad.nix.
-    XF86Tools hotkey-overlay-title="Toggle the Touchpad" { spawn "toggle-touchpad"; }
+    // this. The touchpad is always on again after a login.
+    XF86Tools repeat=false hotkey-overlay-title="Toggle the Touchpad" { toggle-touchpad; }
 
     // Windows and columns.
     Mod+W repeat=false { close-window; }
@@ -305,7 +305,3 @@ binds {
     Mod+Ctrl+Shift+WheelScrollDown { move-column-right; }
     Mod+Ctrl+Shift+WheelScrollUp   { move-column-left; }
 }
-
-// Written by toggle-touchpad to switch the touchpad off: ./touchpad.nix.
-// Last, because a later touchpad section replaces the one above.
-include optional=true "~/.local/state/niri/touchpad.kdl"

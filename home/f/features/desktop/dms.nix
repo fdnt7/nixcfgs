@@ -70,8 +70,7 @@ in
 
       # Notifications at the bottom right (3). Repeats are shown: by
       # default one identical to another from the last five seconds is
-      # dropped, which swallows the touchpad toggle's when it is pressed
-      # twice.
+      # dropped.
       notificationPopupPosition = 3;
       notificationDedupeEnabled = false;
 
