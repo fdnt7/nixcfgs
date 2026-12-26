@@ -14,8 +14,12 @@
   ];
 
   programs = {
-    # The README's footnote, which mdformat would escape without it
-    mdformat.plugins = ps: [ ps.mdformat-footnote ];
+    # The README's footnote, which mdformat would escape without it. 0.1.3
+    # needs flit 3 (its pyproject.toml says <4) but nixpkgs builds it with 4;
+    # drop the override once nixpkgs uses flit-core_3 or a newer release.
+    mdformat.plugins = ps: [
+      (ps.mdformat-footnote.override { flit-core = ps.flit-core_3; })
+    ];
     oxfmt = {
       enable = true;
       includes = [ "*.jsonc" ];
