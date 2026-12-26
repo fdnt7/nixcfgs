@@ -38,12 +38,6 @@ in
       networkPreference = "wifi";
       osdPowerProfileEnabled = true;
 
-      # Off until niri has a release after 26.04. With it on, locking and
-      # turning the screen off leaks a frame of graphics memory a second,
-      # until memory runs out; niri fixed its side in a5920c9.
-      # https://github.com/duxlabs-dev/dux-shell/issues/4705
-      renderControlEnabled = false;
-
       # Animations at the shortest step, 250 ms; the default is 500.
       motionDuration = 0;
 
