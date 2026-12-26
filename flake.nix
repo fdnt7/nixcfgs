@@ -52,6 +52,14 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # From git until there is a release after 26.04, for a memory leak while
+    # the screen is off: https://github.com/niri-wm/niri/issues/3295
+    # The commit is fixed here, as every update compiles niri.
+    niri = {
+      url = "github:niri-wm/niri/1a827e215bc08026bbaa038e35155ba3441e28ce";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # nixd.url = "github:nix-community/nixd"; # using binary cache
 
     nixos-hardware.url = "github:NixOS/nixos-hardware/master"; # no nixpkgs
