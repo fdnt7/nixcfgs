@@ -1,0 +1,17 @@
+fw16: switch to c227c63
+
+<<< /nix/store/3gzbiycq5slgbi86773d67ll16kbccfs-nixos-system-fw16-27.05.20261224.cdaea04
+>>> /nix/store/4ms2rr8s0xcgabn3whrclca174css7dn-nixos-system-fw16-27.05.20261224.cdaea04
+
+REMOVED (2)
+[R.] toggle-touchpad                  <none>
+[R.] toggle-touchpad-fish-completions <none>
+
+PATHS: 2896 -> 2894 (+12, -14)
+SIZE: 22.9 GiB -> 22.9 GiB (-2.22 KiB)
+
+Host: fw16
+From: 384063e
+Activation: switch
+Generation: /nix/store/4ms2rr8s0xcgabn3whrclca174css7dn-nixos-system-fw16-27.05.20261224.cdaea04
+Rebuilt-at: 2026-12-26T18:00:26+07:00
