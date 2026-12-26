@@ -1,3 +1,17 @@
+let
+  # A system monitor in the bar showing one value, opening the process list.
+  sysmon = device: value: {
+    id = "sysmon";
+    enabled = true;
+    metrics = [
+      {
+        inherit device;
+        vals = [ value ];
+      }
+    ];
+    popout = "processes";
+  };
+in
 {
   # Settings for Dux Shell (formerly DankMaterialShell, and still `dms` on
   # the command line), which is enabled system-wide:
@@ -14,8 +28,8 @@
     text = builtins.toJSON {
       # The format version. A lower one is migrated at every start and the
       # result never saved, the file being read-only, so this stays at the
-      # shell's own: 42 for 2.0.
-      configVersion = 42;
+      # shell's own: 52 for 2.2.
+      configVersion = 52;
 
       clockFormat = "24h";
       # How rounded corners are, replacing a radius in pixels; 38 is what
@@ -23,6 +37,17 @@
       radiusStrength = 38;
       networkPreference = "wifi";
       osdPowerProfileEnabled = true;
+
+      # Animations at the shortest step, 250 ms; the default is 500.
+      motionDuration = 0;
+
+      # No dock. The shell enables one unless told otherwise.
+      dockConfigs = [
+        {
+          id = "dock";
+          enabled = false;
+        }
+      ];
 
       # The shell writes a niri rule floating its own windows, once per
       # compositor, and notes here that it has; noted already, it does not
@@ -88,8 +113,8 @@
             "systemTray"
             "clipboard"
             "weather"
-            "cpuUsage"
-            "memUsage"
+            (sysmon "cpu" "usage")
+            (sysmon "memory" "used")
             "notificationButton"
             "battery"
             {
@@ -142,7 +167,7 @@
           # spellchecker:off
 
           # ignore "color"
-          batteryColorMode = "theme";
+          batteryColorMode = "lowcharging";
           borderColor = "surfaceText";
           shadowColorMode = "default";
           shadowCustomColor = "#000000";
