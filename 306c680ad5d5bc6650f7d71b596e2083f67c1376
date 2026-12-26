@@ -1,0 +1,7 @@
+fw12: 306c680 builds what's running; nothing to activate
+
+Host: fw12
+From: c0015ea
+Activation: none
+Generation: /nix/store/qyh0xg4g84b39yz3ff2fbcrgzqmp0ydd-nixos-system-fw12-27.05.20261224.cdaea04
+Rebuilt-at: 2026-12-26T12:32:22+07:00
