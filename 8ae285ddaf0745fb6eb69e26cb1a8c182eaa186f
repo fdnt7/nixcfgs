@@ -1,0 +1,13 @@
+fw16: switch to 8ae285d
+
+<<< /nix/store/4xvkhknbgzyxj742hpqlzpkfv0n4m2vn-nixos-system-fw16-27.05.20261224.cdaea04
+>>> /nix/store/7yscbdl99x575xqz0kf29d2ybgfprjyb-nixos-system-fw16-27.05.20261224.cdaea04
+
+PATHS: 2898 -> 2898 (+13, -13)
+SIZE: 22.9 GiB -> 22.9 GiB (0 bytes)
+
+Host: fw16
+From: 86b4f9b
+Activation: switch
+Generation: /nix/store/7yscbdl99x575xqz0kf29d2ybgfprjyb-nixos-system-fw16-27.05.20261224.cdaea04
+Rebuilt-at: 2026-12-26T16:21:43+07:00
