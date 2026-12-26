@@ -1,0 +1,247 @@
+fw12: switch to db92b10
+
+<<< /nix/store/qyh0xg4g84b39yz3ff2fbcrgzqmp0ydd-nixos-system-fw12-27.05.20261224.cdaea04
+>>> /nix/store/xlknp77h1h6f50y7lmc143m7xq8m774q-nixos-system-fw12-27.05.20261224.cdaea04
+
+CHANGED (214)
+[D.] abseil-cpp                20250814.0, 20260817.0 ×2 -> 20260817.0 ×3, -3.90 MiB
+[D*] acl                       2.3.2, <unchanged> -> <unchanged>, -125 KiB
+[D.] alsa-lib                  1.2.14, 1.2.16.1 -> 1.2.16.1 ×2, +157 KiB
+[D.] alsa-ucm-conf             1.2.14, 1.2.16.1 -> 1.2.16.1 ×2, +170 KiB
+[D.] appstream                 1.0.4, <unchanged> -> <unchanged>, -5.90 MiB
+[D*] at-spi2-core              2.56.2, 2.62.1 -> 2.62.1 ×2, +78.1 KiB
+[D*] attr                      2.5.2, <unchanged> -> <unchanged>, -90.5 KiB
+[D.] audit                     4.1.2-unstable-2025-09-06-lib, <unchanged> -> <unchanged>, -400 KiB
+[D.] bash                      5.3p3, <unchanged> -> <unchanged>, -1.76 MiB
+[D*] bash-interactive          5.3p3, 5.3p20 ×2, <unchanged> -> 5.3p20 ×3, <unchanged>, +36.1 KiB
+[D*] bluez                     5.83, 5.87, <unchanged> -> 5.87 ×2, <unchanged>, -47.3 KiB
+[D.] brotli                    1.1.0-lib, <unchanged> -> <unchanged>, -934 KiB
+[D.] cairo                     1.18.4, 1.18.6 -> 1.18.6 ×2, +131 KiB
+[D.] chromaprint               1.6.0, 1.6.1 -> 1.6.1 ×2
+[D.] coreutils                 9.7, <unchanged> -> <unchanged>, -1.54 MiB
+[D.] cracklib                  2.10.3, <unchanged> -> <unchanged>, -803 KiB
+[D*] cryptsetup                2.8.1, <unchanged> -> <unchanged>, -2.67 MiB
+[U.] cups                      2.4.14-lib, <unchanged> -> 2.4.20-lib, <unchanged>
+[U*] curl                      8.16.0, <unchanged> -> 8.23.0, <unchanged>, +153 KiB
+[D.] dav1d                     1.5.1, 1.5.3 -> 1.5.3 ×2
+[C.] db                        4.8.30 ×3, <unchanged> -> 4.8.30 ×2, <unchanged>, -3.53 MiB
+[U*] dbus                      1.14.10-lib, <unchanged> -> 1.16.4-lib, <unchanged>, +19.7 KiB
+[D*] dconf                     0.40.0-lib, 51.0-lib, <unchanged> -> 51.0-lib ×2, <unchanged>, +33.5 KiB
+[U.] elfutils                  0.193, <unchanged> -> 0.195, <unchanged>, +120 KiB
+[D.] ell                       0.79, 0.83 -> 0.83 ×2, +27.9 KiB
+[D.] expat                     2.7.2, <unchanged> -> <unchanged>, -294 KiB
+[D.] faad2                     2.11.2, 2.11.4 -> 2.11.4 ×2, +40.4 KiB
+[D.] ffado                     2.4.9, 2.5.0 -> 2.5.0 ×2, +282 KiB
+[U.] ffmpeg-headless           7.1.1-data, 7.1.1-lib, <unchanged> -> 9.0.2-data, 9.0.2-lib, <unchanged>, +6.27 MiB
+[C.] fftw-double               3.3.11, 3.3.11-dev -> 3.3.11 ×2, 3.3.11-dev ×2, +4.09 MiB
+[D.] fftw-single               3.3.10, 3.3.11 -> 3.3.11 ×2, +15.9 KiB
+[D.] file                      5.45, 5.48 -> 5.48 ×2, +2.20 MiB
+[U.] fluidsynth                2.4.8, <unchanged> -> 2.5.6, <unchanged>, +191 KiB
+[D*] fontconfig                2.17.1, 2.17.1-lib, <unchanged> -> <unchanged>, -1.62 MiB
+[D.] freetype                  2.13.3, <unchanged> -> <unchanged>, -2.06 MiB
+[D.] fribidi                   1.0.16, 1.0.18 -> 1.0.18 ×2
+[D.] game-music-emu            0.6.4, 0.6.5 -> 0.6.5 ×2, +24.7 KiB
+[D.] gcc                       14.3.0-lib, 14.3.0-libgcc, <unchanged> -> <unchanged>, -9.71 MiB
+[D.] gdk-pixbuf                2.42.12, 2.44.8, <unchanged> -> 2.44.8 ×2, <unchanged>, +86.0 KiB
+[D*] getent-glibc              2.40-66, <unchanged> -> <unchanged>
+[D.] giflib                    5.2.2, 6.1.3 -> 6.1.3 ×2, +82.3 KiB
+[D.] glib                      2.84.4, <unchanged> -> <unchanged>, -14.9 MiB
+[D*] glibc                     2.40-66, 2.40-66-getent, <unchanged> -> <unchanged>, -28.8 MiB
+[D.] gnum4                     1.4.20, <unchanged> -> <unchanged>, -1.04 MiB
+[D.] gnupg                     2.4.8, <unchanged> -> <unchanged>, -1.22 MiB
+[C*] gnutar                    1.35 ×2, <unchanged> -> 1.35, <unchanged>, -2.72 MiB
+[D.] gnutls                    3.8.10, 3.8.14 -> 3.8.14 ×2, +407 KiB
+[D.] gobject-introspection     1.84.0, 1.86.0 -> 1.86.0 ×2, +18.6 KiB
+[D.] graphite2                 1.3.14, <unchanged> -> <unchanged>, -228 KiB
+[D.] gsettings-desktop-schemas 48.0, 51.0 -> 51.0 ×2, +1.26 MiB
+[D.] gsm                       1.0.23, 1.0.24 -> 1.0.24 ×2
+[D.] gssdp                     1.6.4, 1.6.6 -> 1.6.6 ×2
+[D.] gst-plugins-bad           1.26.5, 1.28.9 -> 1.28.9 ×2, +1.11 MiB
+[D.] gst-plugins-base          1.26.5, 1.28.9 -> 1.28.9 ×2, +311 KiB
+[D.] gstreamer                 1.26.5, 1.28.9 -> 1.28.9 ×2, +262 KiB
+[D.] gtest                     1.17.0, 1.18.0 -> 1.18.0 ×2, +15.4 KiB
+[D.] gtk+3                     3.24.49, 3.24.52 -> 3.24.52 ×2, +168 KiB
+[D.] gtk4                      4.18.6, 4.24.1 -> 4.24.1 ×2, +3.20 MiB
+[D.] gupnp                     1.6.9, 1.6.10 -> 1.6.10 ×2, +8.14 KiB
+[D*] gzip                      1.14, 1.15, <unchanged> -> 1.15 ×2, <unchanged>, +21.6 KiB
+[D.] harfbuzz                  11.2.1, <unchanged> -> <unchanged>, -3.44 MiB
+[U.] hwdata                    0.399, <unchanged> -> 0.413, <unchanged>, +579 KiB
+[D.] icu4c                     76.1, 78.3 -> 78.3 ×2, +1.51 MiB
+[D.] imath                     3.2.1, 3.2.3 -> 3.2.3 ×2, +13.8 KiB
+[D.] iso-codes                 4.18.0, 4.20.1 -> 4.20.1 ×2, +921 KiB
+[D.] json-c                    0.18, 0.19 -> 0.19 ×2, +9.73 KiB
+[C*] kbd                       2.9.0 ×3, <unchanged> -> 2.9.0, <unchanged>, -5.41 MiB
+[D*] kexec-tools               2.0.31, <unchanged> -> <unchanged>, -263 KiB
+[D.] krb5                      1.22.1-lib, 1.22.3-lib -> 1.22.3-lib ×2, +80.4 KiB
+[D.] lame                      3.100-lib, 4.0-lib -> 4.0-lib ×2, +42.8 KiB
+[D.] lcms2                     2.17, 2.19.1 -> 2.19.1 ×2, +34.3 KiB
+[U.] lerc                      4.0.0, <unchanged> -> 4.3.0, <unchanged>
+[D.] libadwaita                1.7.6, 1.10.0 -> 1.10.0 ×2, +101 KiB
+[D.] libajantv2                17.5.0, 18.0.0 -> 18.0.0 ×2, +612 KiB
+[U.] libaom                    3.12.1, <unchanged> -> 3.15.2, <unchanged>, +630 KiB
+[D.] libapparmor               4.1.2, <unchanged> -> <unchanged>, -589 KiB
+[D.] libarchive                3.8.1-lib, <unchanged> -> <unchanged>, -946 KiB
+[D.] libass                    0.17.4, 0.17.5 -> 0.17.5 ×2, +14.3 KiB
+[D.] libavif                   1.3.0, 1.4.2 -> 1.4.2 ×2, +143 KiB
+[D.] libbluray                 1.3.4, 1.4.1 ×2 -> 1.4.1 ×3, +661 KiB
+[D.] libbpf                    1.6.2, <unchanged> -> <unchanged>, -1.97 MiB
+[D.] libcamera                 0.5.2, 0.8.0 -> 0.8.0 ×2, +1.52 MiB
+[D*] libcap                    2.76-lib ×2, 2.78-lib, <unchanged> -> 2.78-lib ×2, <unchanged>, -69.4 KiB
+[D.] libcap-ng                 0.8.5, <unchanged> -> <unchanged>, -125 KiB
+[D.] libcbor                   0.13.0, <unchanged> -> <unchanged>, -83.6 KiB
+[D.] libconfig                 1.8, 1.8.2 -> 1.8.2 ×2, +8.51 KiB
+[D.] libde265                  1.0.16, 1.1.3 -> 1.1.3 ×2, -241 KiB
+[D.] libdecor                  0.2.3, 0.2.5 -> 0.2.5 ×2
+[U.] libdeflate                1.24, <unchanged> -> 1.26, <unchanged>, +17.5 KiB
+[D.] libdrm                    2.4.125, 2.4.125-bin, 2.4.125-dev, 2.4.134, 2.4.134-bin, 2.4.134-dev -> 2.4.134 ×2, 2.4.134-bin ×2, 2.4.134-dev ×2, +375 KiB
+[D.] libdvdcss                 1.4.3, 1.5.0 -> 1.5.0 ×2, -36.4 KiB
+[U.] libdvdread                6.1.3, <unchanged> -> 7.0.1, <unchanged>, +199 KiB
+[D.] libevent                  2.1.12, 2.1.13 -> 2.1.13 ×2, +28.4 KiB
+[D.] libexif                   0.6.25, 0.6.26 -> 0.6.26 ×2, +254 KiB
+[D.] libffi                    3.5.2, <unchanged> -> <unchanged>, -72.1 KiB
+[D.] libfido2                  1.16.0, <unchanged> -> <unchanged>, -991 KiB
+[D.] libgcrypt                 1.11.2-lib, <unchanged> -> <unchanged>, -1.75 MiB
+[D.] libgpg-error              1.55, <unchanged> -> <unchanged>, -860 KiB
+[U.] libgphoto2                2.5.32 -> 2.5.34, +750 KiB
+[D.] libjpeg-turbo             3.1.2, 3.2.1 -> 3.2.1 ×2, +327 KiB
+[D.] libmad                    0.15.1b, 0.16.5 -> 0.16.5 ×2, +168 KiB
+[D.] libmicrohttpd             1.0.2, <unchanged> -> <unchanged>, -260 KiB
+[D.] libmpg123                 1.33.2, 1.33.7 -> 1.33.7 ×2, +36.4 KiB
+[D.] libmysofa                 1.3.3, 1.3.5 -> 1.3.5 ×2, +111 KiB
+[D.] libnice                   0.1.22, 0.1.24 -> 0.1.24 ×2, +13.6 KiB
+[D.] libopenmpt                0.8.3, 0.8.10 -> 0.8.10 ×2, +431 KiB
+[D.] libopus                   1.5.2, 1.6.1 -> 1.6.1 ×2, +37.6 KiB
+[D.] libpciaccess              0.18.1, 0.19 -> 0.19 ×2
+[D.] libpng-apng               1.6.50, <unchanged> -> <unchanged>, -261 KiB
+[D.] libpsl                    0.21.5, 0.23.3 -> 0.23.3 ×2
+[D.] librsvg                   2.61.1, 2.63.4 -> 2.63.4 ×2, +161 KiB
+[D.] libseccomp                2.6.0-lib, <unchanged> -> <unchanged>, -194 KiB
+[D.] libselinux                3.8.1, <unchanged> -> <unchanged>, -687 KiB
+[D.] libsoup                   3.6.5, 3.8.1 -> 3.8.1 ×2, +88.5 KiB
+[D.] libsrtp                   2.7.0, 2.8.1 -> 2.8.1 ×2, +12.4 KiB
+[D.] libssh                    0.11.3, 0.12.2 -> 0.12.2 ×2, +113 KiB
+[D.] libtasn1                  4.20.0, 4.21.0 -> 4.21.0 ×2
+[D.] libthai                   0.1.29, 0.1.30 -> 0.1.30 ×2
+[D.] libtiff                   4.7.1, 4.7.2 -> 4.7.2 ×2, +33.0 KiB
+[D.] libtool                   2.5.4-lib, 2.6.2-lib -> 2.6.2-lib ×2
+[D.] libtpms                   0.10.1, <unchanged> -> <unchanged>, -1.13 MiB
+[D.] libunistring              1.3, <unchanged> -> <unchanged>, -1.97 MiB
+[D.] libusb                    1.0.29, 1.0.30 -> 1.0.30 ×2, +11.8 KiB
+[D.] libuv                     1.51.0, 1.53.0 -> 1.53.0 ×2, +25.3 KiB
+[D.] libva                     2.22.0, 2.24.1 -> 2.24.1 ×2, +16.6 KiB
+[D.] libva-minimal             2.22.0, 2.24.1 -> 2.24.1 ×2, +12.4 KiB
+[D.] libvpx                    1.15.2, 1.17.0 -> 1.17.0 ×2, +383 KiB
+[D.] libx11                    1.8.12, <unchanged> -> <unchanged>, -2.56 MiB
+[C.] libxcb                    1.17.0 ×3, <unchanged> -> 1.17.0 ×2, <unchanged>, -1.40 MiB
+[D.] libxcrypt                 4.4.38, <unchanged> -> <unchanged>, -128 KiB
+[D.] libxext                   1.3.6, <unchanged> -> <unchanged>, -93.7 KiB
+[D.] libxfixes                 6.0.1, 6.0.2 -> 6.0.2 ×2
+[C.] libxkbcommon              1.11.0-dev, 1.11.0, 1.13.2 -> 1.13.2-dev, 1.13.2 ×2, +108 KiB
+[D.] libxml2                   2.14.6, 2.15.4 ×2 -> 2.15.4 ×3
+[D.] libxmlb                   0.3.24-lib, <unchanged> -> <unchanged>, -236 KiB
+[D.] libxpm                    3.5.17, 3.5.20 -> 3.5.20 ×2
+[D.] libxrandr                 1.5.4, 1.5.5 -> 1.5.5 ×2
+[D.] libxrender                0.9.12, 0.9.13 -> 0.9.13 ×2
+[D.] libxslt                   1.1.43, 1.1.45 -> 1.1.45 ×2, +12.1 KiB
+[D.] libxxf86vm                1.1.6, 1.1.7 -> 1.1.7 ×2
+[D.] libyaml                   0.2.5, 0.2.6 -> 0.2.6 ×2, +10.7 KiB
+[D.] lilv                      0.24.26, 0.28.0 -> 0.28.0 ×2, +12.6 KiB
+[D*] linux-pam                 1.7.1, <unchanged> -> <unchanged>, -1.84 MiB
+[D.] lttng-ust                 2.14.0, 2.15.1 -> 2.15.1 ×2, +118 KiB
+[D*] lvm2                      2.03.35-lib, <unchanged> -> <unchanged>, -414 KiB
+[U.] mbedtls                   3.6.4, <unchanged> -> 3.6.7, <unchanged>, +443 KiB
+[U.] mesa-libgbm               25.1.0, <unchanged> -> 26.1.3, <unchanged>
+[D.] mpg123                    1.33.2, 1.33.7 -> 1.33.7 ×2, +36.5 KiB
+[D*] ncurses                   6.5, <unchanged> -> <unchanged>, -3.62 MiB
+[D.] neon                      0.35.0, 0.37.1 -> 0.37.1 ×2, +79.2 KiB
+[U.] net-snmp                  5.9.4, 5.9.4-lib -> 5.9.5.2, 5.9.5.2-lib, +86.3 KiB
+[U.] nghttp2                   1.67.1-lib, <unchanged> -> 1.70.0-lib, <unchanged>, +16.1 KiB
+[D.] nghttp3                   1.11.0, 1.19.0 -> 1.19.0 ×2, +29.2 KiB
+[D.] ngtcp2                    1.15.1, 1.26.0 -> 1.26.0 ×2, +70.4 KiB
+[U.] nspr                      4.37, <unchanged> -> 4.40, <unchanged>, +16.0 KiB
+[D.] nss                       3.112.1, 3.125.1, <unchanged> -> 3.125.1 ×2, <unchanged>, +274 KiB
+[D.] ocl-icd                   2.3.4, 2.3.5 -> 2.3.5 ×2, +32.8 KiB
+[U.] openapv                   <unchanged> -> 1.1.2.0, <unchanged>, +846 KiB
+[D.] openexr                   3.3.5, 3.5.4 -> 3.5.4 ×2, +1.20 MiB
+[D.] openjpeg                  2.5.2, 2.5.4 -> 2.5.4 ×2, +53.6 KiB
+[D.] openssl                   3.5.2, <unchanged> -> <unchanged>, -8.72 MiB
+[D.] orc                       0.4.41, 0.4.44 -> 0.4.44 ×2, +518 KiB
+[D.] p11-kit                   0.25.5, 0.26.5, <unchanged> -> 0.26.5 ×2, <unchanged>, +772 KiB
+[D.] pango                     1.56.3, 1.58.2, <unchanged> -> 1.58.2 ×2, <unchanged>, +41.8 KiB
+[D.] pcre2                     10.46, <unchanged> -> <unchanged>, -1.97 MiB
+[D.] pcsclite                  2.3.0-lib, <unchanged> -> <unchanged>, -111 KiB
+[D*] perl                      5.40.0, 5.42.3, <unchanged> -> 5.42.3 ×2, <unchanged>, -1.73 MiB
+[D*] pipewire                  1.4.8, 1.6.12, <unchanged> -> 1.6.12 ×2, <unchanged>, +1.45 MiB
+[D.] poppler-glib              25.07.0, 26.11.0 -> 26.11.0 ×2, +635 KiB
+[U.] publicsuffix-list         0-unstable-2025-08-28, <unchanged> -> 0-unstable-2026-10-22, <unchanged>, +14.3 KiB
+[D.] python3                   3.13.7, <unchanged> -> <unchanged>, -106 MiB
+[D.] readline                  8.3p1, <unchanged> -> <unchanged>, -499 KiB
+[C.] rubberband                4.0.0 -> 4.0.0 ×2, +4.51 MiB
+[D.] sbc                       2.1, 2.2 -> 2.2 ×2
+[D.] sdl2-compat               2.32.56, 2.32.74 -> 2.32.74 ×2, +10.6 KiB
+[U.] sdl3                      3.2.22-lib, <unchanged> -> 3.4.20-lib, <unchanged>, +647 KiB
+[D.] serd                      0.32.4, 0.32.10 -> 0.32.10 ×2
+[D.] sord                      0.16.18, 0.16.22 -> 0.16.22 ×2
+[D.] soundtouch                2.4.0, 2.4.1 -> 2.4.1 ×2, +30.2 KiB
+[U.] sox                       <unchanged> -> 14.4.2-unstable-2021-05-09-lib, <unchanged>, +714 KiB
+[D.] sqlite                    3.50.4, <unchanged> -> <unchanged>, -3.77 MiB
+[D.] sratom                    0.6.18, 0.6.22 -> 0.6.22 ×2, +8.09 KiB
+[D.] srt                       1.5.4, 1.5.7 -> 1.5.7 ×2, -33.5 KiB
+[U.] svt-av1                   3.1.2, <unchanged> -> 4.1.0, <unchanged>, -525 KiB
+[D*] systemd                   257.9, <unchanged> -> <unchanged>, -39.4 MiB
+[D.] systemd-minimal           257.9, 262.2 -> 262.2 ×2, +3.99 MiB
+[D.] systemd-minimal-libs      257.9, <unchanged> -> <unchanged>, -1.89 MiB
+[D.] tinysparql                3.9.2, 3.12.0 -> 3.12.0 ×2, +263 KiB
+[D.] tpm2-tss                  4.1.3, <unchanged> -> <unchanged>, -3.19 MiB
+[D.] tzdata                    2025b, <unchanged> -> <unchanged>, -2.05 MiB
+[U.] unbound                   1.24.0-lib, <unchanged> -> 1.26.2-lib, <unchanged>, +85.9 KiB
+[D.] util-linux-minimal        2.41.1-lib, 2.41.1-login, 2.41.1-mount, 2.41.1-swap, 2.42.4-login, 2.42.4-mount, 2.42.4-swap, <unchanged> -> 2.42.4-login ×2, 2.42.4-mount ×2, 2.42.4-swap ×2, <unchanged>, -1.85 MiB
+[D.] v4l-utils                 1.30.1, 1.32.0 -> 1.32.0 ×2, +16.1 KiB
+[C.] vamp-plugin-sdk           2.10 -> 2.10 ×2, +1.88 MiB
+[D.] vid.stab                  1.1.1-unstable-2025-08-21, 1.1.2 -> 1.1.2 ×2
+[D.] vulkan-loader             1.4.321.0, 1.4.363.0 -> 1.4.363.0 ×2, +114 KiB
+[D.] wavpack                   5.8.1, 5.9.0 -> 5.9.0 ×2, +8.20 KiB
+[C.] wayland                   1.24.0-dev, 1.24.0, 1.26.0, <unchanged> -> 1.26.0-dev, 1.26.0 ×2, <unchanged>, +24.8 KiB
+[U.] wayland-protocols         1.45 -> 1.50, +63.6 KiB
+[U.] wayland-scanner           1.24.0 -> 1.26.0, +16.4 KiB
+[D.] wildmidi                  0.4.6, 0.5.0 -> 0.5.0 ×2, +129 KiB
+[U.] wine-wow64                10.15 -> 11.0, +21.4 MiB
+[D.] x264                      0-unstable-2025-01-03-lib, 0-unstable-2025-09-10-lib -> 0-unstable-2025-09-10-lib ×2, +21.9 KiB
+[D.] x265                      4.1, 4.3 -> 4.3 ×2, +1.88 MiB
+[D.] xgcc                      14.3.0-libgcc, <unchanged> -> <unchanged>, -197 KiB
+[D.] xkeyboard-config          2.45, 2.49 -> 2.49 ×2, +220 KiB
+[C.] xorgproto                 2025.1 -> 2025.1 ×2, +1.64 MiB
+[D*] xz                        5.8.1, <unchanged> -> <unchanged>, -838 KiB
+[D.] zenity                    4.1.90, 4.2.2 -> 4.2.2 ×2, +60.4 KiB
+[D.] zix                       0.6.2, 0.8.2 -> 0.8.2 ×2
+[D.] zlib                      1.3.1, <unchanged> -> <unchanged>, -129 KiB
+[D*] zstd                      1.5.7, <unchanged> -> <unchanged>, -1.16 MiB
+[D.] zvbi                      0.2.44, 0.2.46 -> 0.2.46 ×2, +32.6 KiB
+[U.] zxing-cpp                 2.3.0, <unchanged> -> 3.1.1, <unchanged>, +381 KiB
+
+REMOVED (14)
+[R.] cdparanoia-III            10.2, -367 KiB
+[R.] glibmm                    2.66.8, -4.22 MiB
+[R.] ldacBT                    2.0.2.3, -88.7 KiB
+[R.] libXScrnSaver             1.2.5, -32.6 KiB
+[R.] libXcomposite             0.4.6, -25.2 KiB
+[R.] libXdamage                1.1.6, -18.1 KiB
+[R.] libXft                    2.3.9, -152 KiB
+[R.] libXi                     1.8.2, -88.1 KiB
+[R.] libXinerama               1.1.5, -21.9 KiB
+[R.] libXtst                   1.2.5, -118 KiB
+[R.] libsigc++                 2.12.1, -42.0 KiB
+[R.] libxml++                  3.2.5, -300 KiB
+[R.] sox-unstable              2021-05-09-lib, -700 KiB
+[R.] tremor-unstable           2018-03-16, -133 KiB
+
+PATHS: 2532 -> 2457 (+269, -344)
+SIZE: 18.9 GiB -> 18.7 GiB (-221 MiB)
+
+NOTE: 64 hidden (--full to show)
+
+Host: fw12
+From: 306c680
+Activation: switch
+Generation: /nix/store/xlknp77h1h6f50y7lmc143m7xq8m774q-nixos-system-fw12-27.05.20261224.cdaea04
+Rebuilt-at: 2026-12-26T14:48:45+07:00
