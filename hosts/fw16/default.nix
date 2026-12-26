@@ -37,7 +37,14 @@
 
   networking.hostName = "fw16"; # Define your hostname.
 
-  boot.kernelPackages = pkgs.linuxPackages_latest;
+  # Not linuxPackages_latest: 7.4 lets NVMe requests grow past 128 KiB, and
+  # at 132 KiB the root drive, a Kingston NV2 (2646:5017), reads from
+  # addresses it was not given. Go back once the kernel lists the drive
+  # with NVME_QUIRK_DMAPOOL_ALIGN_512, or when 7.3 reaches its end of life:
+  # then the option is nvme.quirks=2646:5017:dmapool_align_512, which needs
+  # sysctl.vm.mem_profiling=0 beside it to boot.
+  # https://github.com/omacom/omarchy/issues/24197
+  boot.kernelPackages = pkgs.linuxPackages_7_3;
 
   # https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
   system.stateVersion = "26.05"; # Did you read the comment?
