@@ -1,0 +1,7 @@
+fw16: f6a2214 builds what's running; nothing to activate
+
+Host: fw16
+From: c227c63
+Activation: none
+Generation: /nix/store/4ms2rr8s0xcgabn3whrclca174css7dn-nixos-system-fw16-27.05.20261224.cdaea04
+Rebuilt-at: 2026-12-27T10:10:45+07:00
