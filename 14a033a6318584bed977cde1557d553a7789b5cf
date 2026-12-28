@@ -1,0 +1,44 @@
+fw16: boot to 14a033a
+
+<<< /nix/store/z7q6220w2vhph20d9fcy4g3fknrgvzzs-nixos-system-fw16-27.05.20261226.08188e7
+>>> /nix/store/c31vfiir5bzbwni027a59kvlsk96837g-nixos-system-fw16-27.05.20261226.08188e7
+
+CHANGED (1)
+[C*] steam-run        1.0.0.87, 1.0.0.87-bwrap, 1.0.0.87-fhsenv-rootfs, <unchanged> -> 1.0.0.87 ×2, 1.0.0.87-bwrap ×2, 1.0.0.87-fhsenv-rootfs ×2, <unchanged>, +8.88 MiB
+
+ADDED (22)
+[A.] assimp           6.0.5-lib, +14.0 MiB
+[A.] bedrock-on-linux 3.0.4, 3.0.4-fish-completions, +8.86 MiB
+[A.] libasyncns       0.8, +60.9 KiB
+[A.] minizip          1.4, +110 KiB
+[A.] pulseaudio       17.0, +8.69 MiB
+[A.] pyside6          6.12.0, +50.5 MiB
+[A.] qt3d             6.12.1, +20.5 MiB
+[A.] qtcharts         6.12.1, +5.91 MiB
+[A.] qtconnectivity   6.12.1, +2.81 MiB
+[A.] qtdatavis3d      6.12.1, +4.18 MiB
+[A.] qtgraphs         6.12.1, +6.72 MiB
+[A.] qthttpserver     6.12.1, +540 KiB
+[A.] qtlocation       6.12.1, +4.57 MiB
+[A.] qtpositioning    6.12.1, +2.64 MiB
+[A.] qtremoteobjects  6.12.1, +2.69 MiB
+[A.] qtsensors        6.12.1, +1.66 MiB
+[A.] qtserialbus      6.12.1, +1.46 MiB
+[A.] qtserialport     6.12.1, +306 KiB
+[A.] qtwebchannel     6.12.1, +655 KiB
+[A.] qtwebengine      6.140.1, +420 MiB
+[A.] qtwebview        6.12.1, +515 KiB
+[A.] shiboken6        6.12.0, +661 KiB
+
+PATHS: 2320 -> 2347 (+38, -11)
+SIZE: 21.2 GiB -> 21.8 GiB (+567 MiB)
+
+NOTE: 1 hidden (--full to show)
+
+Host: fw16
+From: 4a89167
+Activation: boot
+Activation-reason: initrd changed
+Activation-reason: firmware changed
+Generation: /nix/store/c31vfiir5bzbwni027a59kvlsk96837g-nixos-system-fw16-27.05.20261226.08188e7
+Rebuilt-at: 2026-12-28T10:29:30+07:00
