@@ -1,5 +1,26 @@
 {
   "nodes": {
+    "bedrock-on-linux": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798044177,
+        "narHash": "sha256-Sz7vFyPckcVMKwOvNCjmq/n4hEWb8NG0dnn5p3vc3ug=",
+        "owner": "Wyze3306",
+        "repo": "BedrockOnLinux",
+        "rev": "5c189895ac62d705b08291fa93a387c74b96fe8e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Wyze3306",
+        "ref": "v3.0.4",
+        "repo": "BedrockOnLinux",
+        "type": "github"
+      }
+    },
     "claude-desktop": {
       "inputs": {
         "flake-parts": "flake-parts",
@@ -654,6 +675,7 @@
     },
     "root": {
       "inputs": {
+        "bedrock-on-linux": "bedrock-on-linux",
         "claude-desktop": "claude-desktop",
         "devshell": "devshell",
         "disko": "disko",
