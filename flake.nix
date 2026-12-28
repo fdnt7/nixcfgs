@@ -4,6 +4,13 @@
   inputs = {
     # catppuccin.url = "github:catppuccin/nix";
 
+    # On a release, as the default branch is in development; its own updater
+    # cannot replace a store path, so change the tag here.
+    bedrock-on-linux = {
+      url = "github:Wyze3306/BedrockOnLinux/v3.0.4";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # Anthropic's own .deb, repackaged for Nix and bumped with each release.
     claude-desktop = {
       url = "github:aaddrick/claude-desktop-debian";
