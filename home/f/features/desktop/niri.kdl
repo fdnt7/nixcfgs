@@ -97,6 +97,7 @@ window-rule {
     match app-id="^steam$"
     match app-id=r#"^steam_app_\d+$"#
     match app-id=r#"^org\.prismlauncher\.PrismLauncher$"#
+    match app-id="^bedrock-on-linux$"
     match app-id="(?i)minecraft"
     match app-id="^osu!"
     open-on-workspace "games"
