@@ -38,9 +38,11 @@
     }
 
     // Games rarely hold 165 fps; with a fixed refresh their frames land
-    // unevenly. Steam games are "steam_app_<id>".
+    // unevenly. Steam games are "steam_app_<id>"; Bedrock Edition, under
+    // Wine, is named after its .exe.
     window-rule {
         match app-id=r#"^com\.mojang\.minecraft$"#
+        match app-id=r#"^minecraft\.windows\.exe$"#
         match app-id=r#"^steam_app_\d+$"#
         variable-refresh-rate true
     }
