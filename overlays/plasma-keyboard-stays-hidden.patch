@@ -1,0 +1,54 @@
+--- a/src/inputlisteneritem.cpp
++++ b/src/inputlisteneritem.cpp
+@@ -67,10 +67,23 @@
+         }
+ 
+         if (hasContext) {
++            // Map the window directly: QInputMethod only becomes visible once the
++            // window has focus, and the window only gets focus once it is mapped.
++            window()->setVisible(true);
+             QGuiApplication::inputMethod()->update(Qt::ImQueryAll);
+             QGuiApplication::inputMethod()->show();
+         } else {
+             QGuiApplication::inputMethod()->setVisible(false);
++            window()->setVisible(false);
++        }
++    });
++    // KWin tracks a single input panel, so opening the overlay drops the keyboard
++    // window. Map it anew once the overlay is gone, or it could not be shown again
++    // until the text field loses focus.
++    connect(m_overlayController, &OverlayController::overlayVisibleChanged, this, [this] {
++        if (!m_overlayController->overlayVisible() && window() && window()->isVisible()) {
++            window()->setVisible(false);
++            window()->setVisible(m_input.hasContext());
+         }
+     });
+     connect(&m_input, &InputPlugin::surroundingTextChanged, this, [this] {
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -100,8 +100,7 @@
+             exit(1);
+         }
+ 
+-        window->requestActivate();
+-        window->setVisible(true);
++        // Rely on InputListenerItem to show the window once there is input context
+     });
+     view.load(QUrl(QStringLiteral("qrc:/qt/qml/org/kde/plasma/keyboard/main.qml")));
+ 
+--- a/src/qwaylandinputpanelsurface.cpp
++++ b/src/qwaylandinputpanelsurface.cpp
+@@ -51,7 +51,12 @@
+     }
+     }
+ 
+-    window()->display()->handleWindowActivated(window());
++    // The overlay never takes input focus. Qt keeps an activated window in its
++    // active list even while hidden, so activating the overlay would leave the
++    // keyboard window without focus, and QInputMethod refusing to show it.
++    if (role != InputPanelRole::OverlayPanel) {
++        window()->display()->handleWindowActivated(window());
++    }
+ }
+ 
+ QT_END_NAMESPACE

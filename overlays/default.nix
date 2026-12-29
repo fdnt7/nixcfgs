@@ -11,5 +11,18 @@
     # example = prev.example.overrideAttrs (oldAttrs: rec {
     # ...
     # });
+
+    # Holding a key on the physical keyboard opens the accent popup, which takes
+    # Qt's focus and never gives it back, so the on-screen keyboard stayed hidden
+    # until it was restarted. The first tap after login was lost as well. Drop
+    # this at Plasma 6.9, which reworks how the keyboard is shown (KDE bug
+    # 521775).
+    kdePackages = prev.kdePackages.overrideScope (
+      _: kde: {
+        plasma-keyboard = kde.plasma-keyboard.overrideAttrs (old: {
+          patches = (old.patches or [ ]) ++ [ ./plasma-keyboard-stays-hidden.patch ];
+        });
+      }
+    );
   };
 }
