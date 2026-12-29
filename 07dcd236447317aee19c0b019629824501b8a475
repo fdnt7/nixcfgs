@@ -1,0 +1,28 @@
+fw16: switch to 07dcd23
+
+<<< /nix/store/zrjqzmsviky4byc2jgjkcji71qya1gc3-nixos-system-fw16-27.05.20261226.08188e7
+>>> /nix/store/x4zvg3h6hc56d388plfrz243zn1rihni-nixos-system-fw16-27.05.20261228.c4761e9
+
+CHANGED (5)
+[U.] f2fs-tools                                                         1.16.0, 1.16.0-lib -> 1.17.0, 1.17.0-lib, +152 KiB
+[U.] fzf                                                                0.76.0 -> 0.77.0, +105 KiB
+[U.] mupdf                                                              1.28.5 -> 1.28.7
+[U.] nerd-fonts-jetbrains-mono                                          3.5.0+2.304, 3.5.0+2.304-fish-completions -> 3.5.1+2.304, 3.5.1+2.304-fish-completions, +3.54 MiB
+[U.] nixos-system-fw16                                                  27.05.20261226.08188e7 -> 27.05.20261228.c4761e9
+
+ADDED (1)
+[A.] osuinstall-sha256-GPrr047U1aXIM5M1Ljv02                            9DanNOFXpQGn5Qz41H-Q4=.exe, +4.33 MiB
+
+REMOVED (1)
+[R.] osuinstall-sha256-ja3NsJC7d9jaUzBR4BBVrPX9fr7PTDubXvvTLQ6zi4o=.exe <none>, -4.33 MiB
+
+PATHS: 2347 -> 2347 (+152, -152)
+SIZE: 21.8 GiB -> 21.8 GiB (+4.53 MiB)
+
+NOTE: 4 hidden (--full to show)
+
+Host: fw16
+From: ad3675d
+Activation: switch
+Generation: /nix/store/x4zvg3h6hc56d388plfrz243zn1rihni-nixos-system-fw16-27.05.20261228.c4761e9
+Rebuilt-at: 2026-12-29T18:39:57+07:00
