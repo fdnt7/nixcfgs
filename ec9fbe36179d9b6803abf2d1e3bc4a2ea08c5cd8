@@ -1,0 +1,38 @@
+fw12: boot to ec9fbe3
+
+<<< /nix/store/gwlrm7v3x65grayg7mpazay6m3saincf-nixos-system-fw12-27.05.20261224.cdaea04
+>>> /nix/store/j79dbl0wvfrp4i5h2wfd6d66nfqy95ig-nixos-system-fw12-27.05.20261228.c4761e9
+
+CHANGED (13)
+[U.] claude-desktop             20.3155.1, <unchanged> -> 20.3155.2, <unchanged>, -408 KiB
+[U.] f2fs-tools                 1.16.0, 1.16.0-lib -> 1.17.0, 1.17.0-lib, +152 KiB
+[U.] freerdp                    3.34.2 -> 3.35.0, +212 KiB
+[U.] fzf                        0.76.0 -> 0.77.0, +105 KiB
+[U.] ktextaddons                2.3.0 -> 2.3.1, +235 KiB
+[U.] libcerf                    3.9 -> 3.10
+[U.] linux-firmware             20261124-zstd -> 20261224-zstd, -91.4 MiB
+[U.] nerd-fonts-jetbrains-mono  3.5.0+2.304, 3.5.0+2.304-fish-completions -> 3.5.1+2.304, 3.5.1+2.304-fish-completions, +3.54 MiB
+[U.] nixos-system-fw12          27.05.20261224.cdaea04 -> 27.05.20261228.c4761e9
+[U.] openvpn                    2.6.23 -> 2.6.24
+[C.] source                     +1.17 MiB
+[U.] sox                        14.8.1-lib, <unchanged> -> 14.9.0.1-lib, <unchanged>
+[U.] thin-provisioning-tools    1.3.4 -> 1.3.5, +8.55 KiB
+
+ADDED (1)
+[A.] python3.14-dasbus          1.7-unstable-2022-11-10, +619 KiB
+
+REMOVED (1)
+[R.] python3.14-dasbus-unstable 11-10-2022, -618 KiB
+
+PATHS: 2457 -> 2457 (+386, -386)
+SIZE: 18.7 GiB -> 18.6 GiB (-86.1 MiB)
+
+NOTE: 8 hidden (--full to show)
+
+Host: fw12
+From: 3f0baca
+Activation: boot
+Activation-reason: initrd changed
+Activation-reason: firmware changed
+Generation: /nix/store/j79dbl0wvfrp4i5h2wfd6d66nfqy95ig-nixos-system-fw12-27.05.20261228.c4761e9
+Rebuilt-at: 2026-12-29T19:11:27+07:00
