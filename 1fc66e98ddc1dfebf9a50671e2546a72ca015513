@@ -1,0 +1,16 @@
+fw16: switch to 1fc66e9
+
+<<< /nix/store/x4zvg3h6hc56d388plfrz243zn1rihni-nixos-system-fw16-27.05.20261228.c4761e9
+>>> /nix/store/lj45vl9lpm5wpm8dwv22q8lg761birzs-nixos-system-fw16-27.05.20261228.c4761e9
+
+CHANGED (1)
+[C*] niri 1a827e2, 1a827e2-fish-completions -> 916ab0a, 916ab0a-fish-completions, -15.9 KiB
+
+PATHS: 2347 -> 2347 (+37, -37)
+SIZE: 21.8 GiB -> 21.8 GiB (-16.1 KiB)
+
+Host: fw16
+From: 07dcd23
+Activation: switch
+Generation: /nix/store/lj45vl9lpm5wpm8dwv22q8lg761birzs-nixos-system-fw16-27.05.20261228.c4761e9
+Rebuilt-at: 2026-12-30T02:52:05+07:00
