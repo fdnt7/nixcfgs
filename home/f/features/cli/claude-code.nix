@@ -6,6 +6,8 @@
     # Claude Code saves its own preferences (model, theme) to settings.json,
     # so declared settings are merged into that file instead of owning it.
     mutableSettings = true;
+    # No desktop notifications. The default sends them to kitty, also over SSH.
+    settings.preferredNotifChannel = "notifications_disabled";
     # The user-level CLAUDE.md, the same for every user and host.
     context = ./claude-code.md;
   };
