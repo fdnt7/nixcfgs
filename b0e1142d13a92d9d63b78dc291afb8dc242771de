@@ -1,0 +1,7 @@
+fw16: b0e1142 builds what's running; nothing to activate
+
+Host: fw16
+From: 53d35d3
+Activation: none
+Generation: /nix/store/fir7pswcap00vgk5fdwsc7nhlk4lqn3h-nixos-system-fw16-27.05.20261228.c4761e9
+Rebuilt-at: 2026-12-30T15:37:52+07:00
