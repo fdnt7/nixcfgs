@@ -1,0 +1,19 @@
+fw12: switch to 0fd8222
+
+<<< /nix/store/j79dbl0wvfrp4i5h2wfd6d66nfqy95ig-nixos-system-fw12-27.05.20261228.c4761e9
+>>> /nix/store/2qz90j1c6ndjyiz83cpghcmi888yl9if-nixos-system-fw12-27.05.20261228.c4761e9
+
+CHANGED (1)
+[U.] claude-desktop            20.3155.2, <unchanged> -> 20.10192.0, <unchanged>, +9.36 MiB
+
+ADDED (1)
+[A.] claude-code-settings.json <none>
+
+PATHS: 2457 -> 2458 (+20, -19)
+SIZE: 18.6 GiB -> 18.6 GiB (+9.36 MiB)
+
+Host: fw12
+From: ec9fbe3
+Activation: switch
+Generation: /nix/store/2qz90j1c6ndjyiz83cpghcmi888yl9if-nixos-system-fw12-27.05.20261228.c4761e9
+Rebuilt-at: 2026-12-30T16:10:43+07:00
