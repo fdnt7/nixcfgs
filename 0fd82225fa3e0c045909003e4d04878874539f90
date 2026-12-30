@@ -1,0 +1,13 @@
+fw16: switch to 0fd8222
+
+<<< /nix/store/fir7pswcap00vgk5fdwsc7nhlk4lqn3h-nixos-system-fw16-27.05.20261228.c4761e9
+>>> /nix/store/xh1f6a66b3h3npcnphb8zbhv6gq4clg3-nixos-system-fw16-27.05.20261228.c4761e9
+
+PATHS: 2347 -> 2347 (+6, -6)
+SIZE: 21.8 GiB -> 21.8 GiB (+56 bytes)
+
+Host: fw16
+From: 91ce3e0
+Activation: switch
+Generation: /nix/store/xh1f6a66b3h3npcnphb8zbhv6gq4clg3-nixos-system-fw16-27.05.20261228.c4761e9
+Rebuilt-at: 2026-12-30T16:07:09+07:00
