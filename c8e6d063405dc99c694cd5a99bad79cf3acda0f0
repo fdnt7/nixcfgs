@@ -1,0 +1,16 @@
+fw12: switch to c8e6d06
+
+<<< /nix/store/8397833vgr3vgrqrdvfaqql72284x8zb-nixos-system-fw12-27.05.20261229.0a961f2
+>>> /nix/store/52f7b1pjlah4p7n2gn0mzz0s49kag5ib-nixos-system-fw12-27.05.20261229.0a961f2
+
+CHANGED (1)
+[U.] claude-desktop 20.10192.0, <unchanged> -> 20.10192.1, <unchanged>
+
+PATHS: 2458 -> 2458 (+17, -17)
+SIZE: 18.6 GiB -> 18.6 GiB (-3.29 KiB)
+
+Host: fw12
+From: 4c33dc4
+Activation: switch
+Generation: /nix/store/52f7b1pjlah4p7n2gn0mzz0s49kag5ib-nixos-system-fw12-27.05.20261229.0a961f2
+Rebuilt-at: 2026-12-31T12:14:57+07:00
