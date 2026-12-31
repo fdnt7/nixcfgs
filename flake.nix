@@ -59,14 +59,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # The release itself until nixpkgs has it, for a memory leak while the
-    # screen is off: https://github.com/niri-wm/niri/issues/3295
-    # The tag is fixed here, as every update compiles niri.
-    niri = {
-      url = "github:niri-wm/niri/v26.12";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     # nixd.url = "github:nix-community/nixd"; # using binary cache
 
     nixos-hardware.url = "github:NixOS/nixos-hardware/master"; # no nixpkgs
