@@ -8,6 +8,9 @@
     mutableSettings = true;
     # No desktop notifications. The default sends them to kitty, also over SSH.
     settings.preferredNotifChannel = "notifications_disabled";
+    # Keep sessions for a year. By default, those untouched for 30 days are
+    # deleted without notice.
+    settings.cleanupPeriodDays = 365;
     # The user-level CLAUDE.md, the same for every user and host.
     context = ./claude-code.md;
   };
