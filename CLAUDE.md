@@ -89,3 +89,13 @@ Scripts, logs and `nix build --out-link` links for the user to run go in
 Pushing `main` needs no asking, as long as nothing outgoing identifies `k`.
 Before every push, grep `git log origin/main..HEAD -p` (messages included) for
 `k`'s real name, emails and ID numbers, and refuse to push on any hit.
+
+## Known upstream bugs
+
+Affecting every host; remove an entry once a deployed version fixes it.
+
+- `man: command exited with status 8` after quitting the pager early: harmless.
+  groff 1.24+ counts SIGPIPE as a failure and man-db (2.13.3) does not expect
+  it. Not caused by nixpkgs' groff patch. Reported as
+  <https://gitlab.com/man-db/man-db/-/work_items/57>; leave it unpatched until
+  the maintainer replies.
