@@ -1,0 +1,27 @@
+fw12: switch to 4c33dc4
+
+<<< /nix/store/2qz90j1c6ndjyiz83cpghcmi888yl9if-nixos-system-fw12-27.05.20261228.c4761e9
+>>> /nix/store/8397833vgr3vgrqrdvfaqql72284x8zb-nixos-system-fw12-27.05.20261229.0a961f2
+
+CHANGED (10)
+[U.] fastfetch               2.72.0, 2.72.0-fish-completions, 2.72.0-man -> 2.73.1, 2.73.1-fish-completions, 2.73.1-man
+[U.] fastfetch-unwrapped     2.72.0, 2.72.0-man -> 2.73.1, 2.73.1-man, +48.7 KiB
+[U.] intel-compute-runtime   26.40.40196.8 -> 26.44.40734.8, +1.35 MiB
+[U.] intel-graphics-compiler 2.42.6 -> 2.43.9, -4.20 MiB
+[U.] libcpuid                0.8.1 -> 0.8.2, +12.0 KiB
+[U.] nixos-system-fw12       27.05.20261228.c4761e9 -> 27.05.20261229.0a961f2
+[U*] orca                    51.1, 51.1_fish-completions -> 51.2, 51.2_fish-completions, +297 KiB
+[C.] ripgrep                 -1.81 MiB
+[U.] squashfuse              0.6.5 -> 0.6.6
+[U.] vte                     0.84.1 -> 0.84.3
+
+PATHS: 2458 -> 2458 (+158, -158)
+SIZE: 18.6 GiB -> 18.6 GiB (-4.13 MiB)
+
+NOTE: 1 hidden (--full to show)
+
+Host: fw12
+From: 0fd8222
+Activation: switch
+Generation: /nix/store/8397833vgr3vgrqrdvfaqql72284x8zb-nixos-system-fw12-27.05.20261229.0a961f2
+Rebuilt-at: 2026-12-31T12:07:07+07:00
