@@ -1,0 +1,30 @@
+fw16: switch to 4c33dc4
+
+<<< /nix/store/43izp0v165zpf729v8zz0vwr5nhafhvg-nixos-system-fw16-27.05.20261228.c4761e9
+>>> /nix/store/g6k71n6hm2z324vagx75l89vh1nvrqlk-nixos-system-fw16-27.05.20261229.0a961f2
+
+CHANGED (13)
+[U.] fastfetch           2.72.0, 2.72.0-fish-completions, 2.72.0-man -> 2.73.1, 2.73.1-fish-completions, 2.73.1-man
+[U.] fastfetch-unwrapped 2.72.0, 2.72.0-man -> 2.73.1, 2.73.1-man, +48.7 KiB
+[U.] glycin-loaders      2.2.3 -> 2.2.6
+[U.] libcpuid            0.8.1 -> 0.8.2, +12.0 KiB
+[U.] libglycin           2.2.3 -> 2.2.6
+[U.] libglycin-gtk4      2.2.3 -> 2.2.6
+[U.] libgsf              1.14.60 -> 1.14.61, +22.4 KiB
+[U.] nautilus            51.1 -> 51.2
+[C*] niri                916ab0a, 916ab0a-fish-completions -> 26.12, 26.12-fish-completions, 26.12-doc, +3.04 MiB
+[U.] nixos-system-fw16   27.05.20261228.c4761e9 -> 27.05.20261229.0a961f2
+[C.] ripgrep             -1.81 MiB
+[U.] squashfuse          0.6.5 -> 0.6.6
+[U.] vte                 0.84.1 -> 0.84.3
+
+PATHS: 2347 -> 2348 (+127, -126)
+SIZE: 21.8 GiB -> 21.8 GiB (+1.48 MiB)
+
+NOTE: 1 hidden (--full to show)
+
+Host: fw16
+From: b3dd3db
+Activation: switch
+Generation: /nix/store/g6k71n6hm2z324vagx75l89vh1nvrqlk-nixos-system-fw16-27.05.20261229.0a961f2
+Rebuilt-at: 2026-12-31T09:33:52+07:00
