@@ -1,0 +1,25 @@
+fw12: switch to 684d19f
+
+<<< /nix/store/53zsysgmkyg86wq7gk0yf4f472zlml46-nixos-system-fw12-27.05.20261229.0a961f2
+>>> /nix/store/rw6l0d1610rxfz5l520bzscin9fk5abg-nixos-system-fw12-27.05.20261231.11059ad
+
+CHANGED (7)
+[U.] claude-desktop    20.10192.1, <unchanged> -> 20.12914.0, <unchanged>, +2.36 MiB
+[U.] delta             0.25.0, 0.25.0-fish-completions -> 0.26.3, 0.26.3-fish-completions, +1.17 MiB
+[U.] jaq               3.2.0 -> 3.3.0, +110 KiB
+[U.] libdatachannel    0.25.0 -> 0.25.1, -17.0 KiB
+[U.] libgit2           <unchanged> -> 2.0.0-lib, <unchanged>, +1.88 MiB
+[U.] nixos-system-fw12 27.05.20261229.0a961f2 -> 27.05.20261231.11059ad
+[U*] tailscale         1.106.6 -> 1.106.7
+
+PATHS: 2459 -> 2460 (+130, -129)
+SIZE: 18.6 GiB -> 18.6 GiB (+5.59 MiB)
+
+NOTE: 5 hidden (--full to show)
+
+Host: fw12
+From: 2d1ef5c
+Activation: switch
+Restarted: tailscale-systray.service
+Generation: /nix/store/rw6l0d1610rxfz5l520bzscin9fk5abg-nixos-system-fw12-27.05.20261231.11059ad
+Rebuilt-at: 2027-01-02T02:15:23+07:00
