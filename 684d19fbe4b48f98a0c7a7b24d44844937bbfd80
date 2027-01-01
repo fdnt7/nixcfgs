@@ -1,0 +1,29 @@
+fw16: switch to 684d19f
+
+<<< /nix/store/0iznf74a8g95aq1a4sbh6kaq9vfyq3xq-nixos-system-fw16-27.05.20261229.0a961f2
+>>> /nix/store/v1g92669kkpx9ycczvwfl94qfzazp7ws-nixos-system-fw16-27.05.20261231.11059ad
+
+CHANGED (8)
+[U.] delta             0.25.0, 0.25.0-fish-completions -> 0.26.3, 0.26.3-fish-completions, +1.17 MiB
+[U.] dux-qt-runtime    0.4.86 -> 0.4.93, +274 KiB
+[U*] dux-shell         2.2.0 -> 2.2.2, +1.24 MiB
+[U.] jaq               3.2.0 -> 3.3.0, +110 KiB
+[U.] jellyfin-ffmpeg   8.1.3-2-bin, 8.1.3-2-data, 8.1.3-2-lib -> 8.1.4-1-bin, 8.1.4-1-data, 8.1.4-1-lib, +9.04 KiB
+[U.] libgit2           <unchanged> -> 2.0.0-lib, <unchanged>, +1.88 MiB
+[U.] nixos-system-fw16 27.05.20261229.0a961f2 -> 27.05.20261231.11059ad
+[U*] tailscale         1.106.6 -> 1.106.7
+
+ADDED (1)
+[A.] hm_perfconfig     <none>
+
+PATHS: 2348 -> 2350 (+87, -85)
+SIZE: 21.8 GiB -> 21.8 GiB (+4.83 MiB)
+
+NOTE: 2 hidden (--full to show)
+
+Host: fw16
+From: 7227805
+Activation: switch
+Restarted: tailscale-systray.service
+Generation: /nix/store/v1g92669kkpx9ycczvwfl94qfzazp7ws-nixos-system-fw16-27.05.20261231.11059ad
+Rebuilt-at: 2027-01-02T01:58:48+07:00
