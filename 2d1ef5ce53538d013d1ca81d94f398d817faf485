@@ -1,0 +1,16 @@
+fw12: switch to 2d1ef5c
+
+<<< /nix/store/ikkdm11y96vm72aki780rgxbhp1v5idh-nixos-system-fw12-27.05.20261229.0a961f2
+>>> /nix/store/53zsysgmkyg86wq7gk0yf4f472zlml46-nixos-system-fw12-27.05.20261229.0a961f2
+
+ADDED (1)
+[A.] hm_perfconfig <none>
+
+PATHS: 2458 -> 2459 (+17, -16)
+SIZE: 18.6 GiB -> 18.6 GiB (+808 bytes)
+
+Host: fw12
+From: 27c2ba8
+Activation: switch
+Generation: /nix/store/53zsysgmkyg86wq7gk0yf4f472zlml46-nixos-system-fw12-27.05.20261229.0a961f2
+Rebuilt-at: 2027-01-02T01:19:31+07:00
