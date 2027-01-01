@@ -17,6 +17,7 @@
     ./nix-index.nix
     ./nix-your-shell.nix
     ./npm.nix
+    ./perf.nix
     ./rbld.nix
     ./ripgrep.nix
     ./ssh.nix
